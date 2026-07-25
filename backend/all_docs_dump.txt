@@ -1,0 +1,2505 @@
+1 | Electricity_Bill | conf=0.286 | 3334597_3334597_lms_20260618174546959.jpeg
+   text: 5:44 tl 5G G): + pgi.billdesk.com a TATA POWER Lighting up Lives! Transaction Acknowledgment Your Payment Request has been successfully recorded. Plea
+
+2 | Salary_Slip | conf=0.523 | 3574517_3574517_20260618161034.jpg
+   text: ey ége SONIC BIOCHEM EXTR edad Corp. Off.: 38, Patel Sees es © Indore . 452 001, India SURESH CHOUHAN EMPLOYEE ID 00900522 PAN DESIGNATION Sr. Excise 
+
+3 | Unclassified | conf=0.0 | 3601168_3601168_20260619072148.jpg
+   text: bee THIS HAS REFERENCE TO YOUR INQUIRY REGARDING PURCHASE OF LAPTOP, DESKTOP, PRINTER, ETC.WE ARE PLEASED TO QUOTE OUR LOWEST POSSIBLE PRICE AS UNDER:
+
+4 | Aadhaar | conf=0.303 | 3682098_3682098_20260619113848.jpg
+   text: | बिल shea १9५७0 खाता सख्या. 401 है જમવા 01191200904 મીઠાં (౮410176 श्रेणी/सप्लाई प्रकार ட 4/10; स्वीकृत 2 ಗೆ दिनाक 2 त 23:02:25 ப்‌ 30 दिन 02/2025 10
+
+5 | Gas_Bill | conf=0.519 | 3695642_3695642_20260619095742.jpg
+   text: HP/Any Time Ca we Antine ey 9964023406 For Gas Leakage beyond working Hrs. & on General Holidays: 1906, 9945943399 HP GAS %E SRI RAGHAVENDRA AGENCIES 
+
+6 | Gas_Bill | conf=0.7 | 3703331_3703331_lms_20260618153709557.pdf
+   text: DEWESH INDANE SERVICE (0000177127) Address:: Siwan Road, Chainpur, Distt: Siwan (Bihar), Siwan, Sewan, Bihar(10)-841203 GSTIN:: 10AJMPK1047N1Z9 Phone 
+
+7 | Aadhaar | conf=0.303 | 3703331_3703331_lms_20260618154015687.pdf
+   text: " शू(cid:586) िबल / Zero Bill " नॉथ(cid:330) िबहार पावर िड(cid:720)(cid:332)ी(cid:623)ूशन कंपनी िलिमटेड (cid:733)ाट(cid:330) (cid:366)ीपेड िवधुत िबल (
+
+8 | Electricity_Bill | conf=0.286 | 3743035_3743035_20260618202955.jpg
+   text: 4:40@ all 5G Ey i o™ es ; < (xsee ) Kerala Electricity (KSEB) oy : Ne Bharat Connect @ Home v New reward earned Tap to discover Received > 23 May, 9:1
+
+9 | Unclassified | conf=0.0 | 3753490_3753490_20260619090132.jpg
+   text: 40. 00 TOTAL Bilt SD ARREARS PREY ARREARS GIG ARREARS UND. OFF
+
+10 | Unclassified | conf=0.0 | 3778135_3778135_20260618224839.jpg
+   text: TI B661/S0/Se Ride te WJRwUMy ehofy 2A decrere H 5 f 8 J
+
+11 | Bank_Statement | conf=0.293 | 3779003_3779003_20260618174503.jpg
+   text: தமிழ்நாடு மின்‌ பகிர்மானக்‌ கழகம்‌ லிமிடெட்‌ மின்‌ கட்டணம்‌ ரசீது பெயர்‌ : E JAMELA BANU மின்‌. இ. எண்‌: 01025014232 கட்டண முறை: 8116૨1 BILL PAYMENT S
+
+12 | Electricity_Bill | conf=0.519 | 3797042_3797042_20260618221224.jpg
+   text: betterment of collect this Tatest energy WASEDIL QUARTERLY ELECTRICITY SPOT OLLL ULWARE OF FRADULENT SHS/CALLS: VASEDCL never calls or asks through SH
+
+13 | Electricity_Bill | conf=0.286 | 3914749_3914749_20260618143230.png
+   text: 2:31 © @ SB tl 5G wil Tamil Nadu Power (TNPDCL) @ Completed 4 Jun 2026, 11:57am Bill date Due date May 15, 2026 Jun 4, 2026 Bill number Bill period NA
+
+14 | Unclassified | conf=0.0 | 3946581_3946581_20260618175922.jpeg
+   text: uc» aie aa ti aie = 7985-77
+
+15 | Electricity_Bill | conf=0.7 | 3951511_3951511_20260619124810.jpg
+   text: 12:01 @ © © e "G5 () 5Gu il il pal 150843562-7 BSES Date of Print Out: 12.06.2026 wane 5 ‘ea - ae ‘amuna Power Ltd. Bill of Supply for Electricity ECS
+
+16 | Telecom_Bill | conf=0.7 | 3969433_3969433_lms_20260619102545135.pdf
+   text: POSTPAID Wi-Fi MONTHLY STATEMENT Anahita Meherwan Irani Total Amount Payable: Due Date: A-201,Parsi Colony,Near Mount Carmel School,Lullnagar,,Pune,Ma
+
+17 | Electricity_Bill | conf=0.7 | 4028146_4028146_lms_20260619113859689.pdf
+   text: BUSINESS PARTNER N0. 5000216621 INVOICE NO.: 180003686143 Bill Date : 26.05.2026 चालान संखया : िबल की ितिथ : NAME : SUMIT BHAT INVOICE TYPE: Retail Du
+
+18 | Unclassified | conf=0.0 | 4039558_4039558_lms_20260619114449552.jpeg
+   text: wiuuguqou Ada «i.| 93-SOUTH 2026-27 JAGMAL SING ANTANI 144264 Aad atte? 4 40106203695 __ 4, VEDIKA HAPPY VALLEY , NA,KUDA\ Gandhinagar a. we 382419 Re
+
+19 | Telecom_Bill | conf=0.7 | 4046125_4046125_lms_20260619105536984.pdf
+   text: Scan & Pay Mr. J A Valantine Walter Jio Number : 7989187614 S/o J Anthony Dass Late H No 3-16-695 Account Number: 400041161317 Tirumalagiri Old Dairy 
+
+20 | Unclassified | conf=0.0 | 4056687_4056687_lms_20260618160438305.jpeg
+   text: » 400612. AY HOLIDAY IAS BEEN DONE hane m. SUND: ail mumbra,T _ - 6.00 P- or your $a Mobile App
+
+21 | Rent_Agreement | conf=0.7 | 4080248_4080248_lms_20260618170211298.pdf
+   text: Certificate No. Certificate Issued Date Account Reference Unique Doc. Reference Purchased by Description of Document Property Description Consideratio
+
+22 | Electricity_Bill | conf=0.7 | 4080248_4080248_lms_20260618175654663.pdf
+   text: BESCOM GSTN No: 29AACCB1412G1Z5 Office of the Asst. Executive Engineer (Ele.), C, O&M Sub-division - S13 ELECTRONIC CITY RR No. Account ID Bill No. Bi
+
+23 | Electricity_Bill | conf=0.7 | 4088467_4088467_lms_20260619123023391.pdf
+   text: +1104/2026, 11:14 tgsouthernpower.orgiops/DuplicateBll4Login jsp?etscno=101597333 TGSPDCL Gruha Jyothi Revised ‘0’ Bill DATE: 03-04-2026 TIME: 15:03 B
+
+24 | Gas_Bill | conf=0.286 | 4097005_4097005_lms_20260619112918363.jpeg
+   text: g REFILL BOOKIN iat 7748012345, 7718032045 ‘ Sen OYE LPG SEND TO 87938 @ FOR 24 HOURS. oR SHB BOOKING TYPE PRAKASH HOME APPLIANGES ini SDD PAVIOS SPAT
+
+25 | Gas_Bill | conf=0.286 | 4097005_4097005_lms_20260619113041646.jpeg
+   text: g REFILL BOOKIN iat 7748012345, 7718032045 ‘ Sen OYE LPG SEND TO 87938 @ FOR 24 HOURS. oR SHB BOOKING TYPE PRAKASH HOME APPLIANGES ini SDD PAVIOS SPAT
+
+26 | Telecom_Bill | conf=0.7 | 4099848_4099848_lms_20260618135942909.pdf
+   text: Mr. Nitin Pramod Manjarekar Jio Number : 912231715408 A-b/10 A-b/10,indrayani 1/b Account Number : 411026726849 Soc55998 Indrayani Chs Shivdarshan Nag
+
+27 | Electricity_Bill | conf=0.519 | 4103773_4103773_lms_20260619122751403.jpeg
+   text: rEL ANGANA 105200 LT-ELECTRICITY BILL-CUM NOTIGE કડ આત ડાડા સાહ வ வால ઝાડ கால ડડ வவ ગાડા ತಾತಾ கல સ ગઇ 01: ౪2/66/2026 11:85:50 3111 wo:11193 ERO: SIBDI
+
+28 | Electricity_Bill | conf=0.286 | 4104240_4104240_lms_20260618142928464.pdf
+   text: (यहिबलकेवलसामा खपतके िलएहै ­ पने ा ी / सतकत ाइकाईसेसंबंिधतवसूलीहते ुपथृ कफॉम िनधा रतहै|) छ ीसगढ़ टे पॉवरिड ी ूशनकपं नीिलिमटेड,िवधुतदये क (िन दाबहते ु) 
+
+29 | Unclassified | conf=0.0 | 4105041_4105041_20260618173645.jpg
+   text: 46, 17:35 @O ©) G&D Profile S Cleaning @ Active Account 4 Receive Instant jobs r @ SR Teams View All > Cleaning-Service-Mumbai-1 Active > Service ®) S
+
+30 | Electricity_Bill | conf=0.7 | 4107443_4107443_lms_20260618162532799.pdf
+   text: Eastern power Section Name MORAMPUDI Meter Number 4806386 Unique Service Number 21195938 DASARITATARAO, V.L.PURAM, V.L.PURAM, ERO RAJAHMUNDRYTOWN, Pha
+
+31 | Telecom_Bill | conf=0.7 | 4107443_4107443_lms_20260618162548576.pdf
+   text: Mr. Polinati Sai Nagendra Jio Number : 778542545814 56-36-12 56-36-12,row House 56-36 Account Number : 410694574285 Bhaskar Nagar 1st Street 533102 St
+
+32 | Gas_Bill | conf=0.7 | 4110051_4110051_20260618190652.Gmail
+   text: ES Indian Oil QV ray of India ndmark Equipment/Qty Quota No.44, Pozhichalur Main Road, Pammal, Chennai IVRS : 7718955555 Order (DBC) 36496/75( 1000468
+
+33 | Electricity_Bill | conf=0.286 | 4112641_4112641_20260618180212.jpg
+   text: @e Ba ese Fil ull prosenjet D... 4, 2 s 10/09/2025, 5... moet Due Date > JA KICHU CHAI, TUK KORE PAAI Wy Get up to 7400 Cashback on your First Electri
+
+34 | Gas_Bill | conf=0.7 | 4113721_4113721_lms_20260618161003537.jpeg
+   text: Phone : 286 451052, 8888823456 IME < Waxy 99640234! Consumes Namey sy TNAY ERM SHA BE Tax Invoice Consumer No, : 666492 LPD ID » 29110 9597 0004 4687 
+
+35 | Electricity_Bill | conf=0.519 | 4113721_4113721_lms_20260618161040990.jpeg
+   text: (510 No: 29AACCH 14126125 O00. AEE(El@.) E4-WHITEFIELD ४४०11९7२६4) ৭০৬ ४०८७०८७ लंठद्छा 0 0०८०७ బిద్యుతో ಬಿಲ್‌ / ELECTRICITY BILL Account Details ಆರ್‌.
+
+36 | Shopping_Bill | conf=0.233 | 4116401_4116401_lms_20260618180526161.jpeg
+   text: “ 043 int, OM Layout, Nox to CMR College, Banasawadi, Ban galore 560 2456 1379 25456408 For 24 Hrs Rofill Booking IVRS No»!77450 12345 / 77180 42345 £
+
+37 | Electricity_Bill | conf=0.519 | 4116401_4116401_lms_20260618180845725.jpeg
+   text: eS AS Idaove soso aaband Dex / ELECTRICITY BILL tn hee No: 29AACCB1412G125 Account detajis EE(EI@.) E11-RAMMUATHY NAGAR Gee No reEn6750 Bs, oe i 66166
+
+38 | Gas_Bill | conf=0.7 | 4117041_4117041_lms_20260618153420467.pdf
+   text: KOUNDINYASA ENTERPRISES (0000125325) Address:: H.No 1-1-321, Near Post Office, Prashanth Nagar, Ku-100 Feet Road, Kazipet, Hanamkonda District, Kazipe
+
+39 | Electricity_Bill | conf=0.7 | 4117041_4117041_lms_20260618153500210.pdf
+   text: TGNPDCL Electricity Bill cum Notice Dt: 06/06/2026 Time 18:11 BillNo: 1615 MRID 9573332869 ERO ERO/KAZIPET(2136) Sec KAZIPET SCNo. 12204-164201 USC No
+
+40 | Electricity_Bill | conf=0.519 | 4119988_4119988_lms_20260619120136283.pdf
+   text: BAGNAN-II CUSTOMER CARE CENTER, PHONE No - , CALL CENTER PHONE No - 19121(TOLL FREE), TAN: CALW05053G ANIRBAN PAUL Invoice No. : 432020928675 MUGKALYA
+
+41 | Unclassified | conf=0.0 | 4120351_4120351_20260618192430.jpg
+   text: 
+
+42 | Gas_Bill | conf=0.519 | 4120543_4120543_20260619101902.jpg
+   text: न 5092 2 ந்‌ है બ જશ. |“ [ ತ್ರೆ ivi kbd, નજક “ಇರು 11101২1২011 દ గీ लि ૦૪/૪૦ “టు గ ళ్‌ గ్గ 4 bys Py గగ કઝ ಗ್‌ ನ लैंडमार्क उपकरण / मात्रा ' कोटा | Subsi
+
+43 | Unclassified | conf=0.0 | 4122306_4122306_20260618144752.jpg
+   text: 
+
+44 | Unclassified | conf=0.0 | 4124272_4124272_20260618175213.jpg
+   text: PE A ren i oh ey ee Ie at Rear Risers aoe
+
+45 | Unclassified | conf=0.0 | 4124363_4124363_20260618143704.jpg
+   text: 
+
+46 | Receipt | conf=0.247 | 4125123_4125123_20260618171648.jpg
+   text: 11:31 Y¥ A@ ° €  1-651314807350.. Mr. Ignatius Ashish Boipai FlatNo G1102 Modem Zephyr,kharadi,Kharadi Total Amount Payable: Due Date: hed Jamshedpur 
+
+47 | Invoice | conf=0.495 | 4125610_4125610_lms_20260618170846502.png
+   text: a pRISES YAN NAGAR [AR A Nn uy sMIZL Yrder pe ; - Order Ty : Tax Invoice + 5 Cons No/ID : Tax Invoice Date NES : Nancy H Booking No : EN 04-2026 Addre
+
+48 | Aadhaar | conf=0.303 | 4125715_4125715_lms_20260618161848579.pdf
+   text: नॉथ(cid:330) िबहार पावर िड(cid:720)(cid:332)ी(cid:623)ूशन कंपनी िलिमटेड िवधुत िबल (cid:366)मंडल : CHAPRA(W) अवर­ (cid:366)मंडल : BANIYAPUR (cid:366)शा
+
+49 | Unclassified | conf=0.0 | 4126212_4126212_20260619085659.png
+   text: M G Bakers PVT LTD IND BUILD UP PLOT NO B-29, NDUSTRIAL AREA, PHASE 3, SAS Nagar Punjab 160055 India SALARY STRUCTURE Employee Name Designation Narind
+
+50 | Electricity_Bill | conf=0.7 | 4126288_4126288_lms_20260619101035148.jpeg
+   text: SRP. Sanjiv Go YOUR ELECTRICITY BILL Group Please refer to our website www.ce aI No 52014042011 / 04263 e G n aguwoo RAY CHOWDHURY” i a LP.4/12/3 M GI
+
+51 | Electricity_Bill | conf=0.7 | 4127616_4127616_20260619125918.pdf
+   text: PUNJAB STATE POWER CORPORATION LIMITED Electricity Bill MR. SUNNY . . Category:SAP‐SBM‐DS Bill Cycle:8 Bill No‐53807545936 DOMESTIC FOR DPC ‐ 0‐. S/O 
+
+52 | Aadhaar | conf=0.55 | 4127616_4127616_20260619130333.pdf
+   text: I-Process Services (India) Ltd. Centre Point, Unit No 602, Salary Slip for Oct-2025 6th Floor, Andheri Kurla Road, Andheri (East) Mumbai - 400059, Mah
+
+53 | Gas_Bill | conf=0.7 | 4127669_4127669_20260619071112.jpg
+   text: . me \ Indian Oil PREMA AGENCIES = Re Ecen Oy hit Sp47, New No 11, Third Street, 1st Sector, K.k.nagar, indian Oil Order Type : Refill Order (SBC) Tax
+
+54 | PAN | conf=0.55 | 4127872_4127872_lms_20260618154750876.pdf
+   text: BBllaacckk MMoonntthhllyy SSttaatteemmeenntt PRASHANT NAIK Registered Email: prashantnaik357@gmail.com Total Amount Payable: Due Date: Registered Tele
+
+55 | Telecom_Bill | conf=0.7 | 4127872_4127872_lms_20260618155105563.pdf
+   text: POSTPAID Wi-Fi MONTHLY STATEMENT PRASHANT NAIK Total Amount Payable: Due Date: 144 Kanak Pura main road Bangalore , 1st Main Road, Raghuvanahalli, Ind
+
+56 | Unclassified | conf=0.0 | 4128031_4128031_20260619112557.jpg
+   text: 
+
+57 | Unclassified | conf=0.0 | 4128197_4128197_lms_20260618214455985.jpeg
+   text: UN26/07/06/2026 09:57:08 \EN_OM_KISHANGARH 17150104 1101110050! Saat a HI | Bahadur Singh 6.304 ai eT AN ff ent fecp aft) 31 fad 30 fier
+
+58 | Water_Bill | conf=0.286 | 4128197_4128197_lms_20260618214524631.jpeg
+   text: C fo} 68 WV Name/Consumerkey/ConsumerName _ TransactionNo Amount(Rs.) PHED/Phed Water Bill/010510105556-01051-01-05556-05-20260M1g, ate 260772450239 5
+
+59 | Electricity_Bill | conf=0.519 | 4129181_4129181_lms_20260618161558711.pdf
+   text: 001601438298 001601438298 BILL OF SUPPLY FOR THE MONTH OF - ²îõÆî-2026 CB 6.3.6 EB BILL NO.(GGN): 000003372783538 GSTIN:27AAECM2933K1ZB ¬¬îîèîèîÙÙ´´øø
+
+60 | Electricity_Bill | conf=0.7 | 4129361_4129361_20260618204711.jpg
+   text: RESIDENTIAL Active 18 40-10-2025 NECTION DATE SANCT 42-08-2025 0.20 PRESENT READING LT 1(8) 08-10-2025 TION N BiLLino STATUS Chembur/Chembur North/18/
+
+61 | Electricity_Bill | conf=0.7 | 4130335_4130335_lms_20260618173432567.pdf
+   text: E-BILL Name: MR. HASAN HABEEBS/O Mohd. SHARIF . Sanctioned Load (KW/KVA) 3.00/ CA No. 60026081806 Contract Demand Energisation Date 22/03/2019 Billing
+
+62 | Electricity_Bill | conf=0.7 | 4130990_4130990_lms_20260618154924579.jpeg
+   text: Due Date Disc Date Last Paid Date Tine 18:51 Bil No: 938 MARIO: 10437 ERO: KUKATPALLY(320) UMA MAHESWARA RAO 17 Mobile ; 9441031001 Email iD: SD AVAIL
+
+63 | Telecom_Bill | conf=0.7 | 4130990_4130990_lms_20260618155028159.pdf
+   text: Ms. Mugalchad Shalini Jio Number : 914035942917 First Floor First Floor ,plot No - 417/a Account Number : 410602394627 Kukatpally Allwyn Colony Phase 
+
+64 | Unclassified | conf=0.0 | 4131200_4131200_20260619094958.jpg
+   text: 
+
+65 | Electricity_Bill | conf=0.286 | 4131366_4131366_20260619114908.jpg
+   text: VOW WY, S VOwoew soda) VababS Neb 6 De / ELECTRICITY BILL GSIN No: 29AACCB1412G125 0/0.AEE(Ele.) £8-BANASWADI Account Details C906 0% Boas / RA No 8SE
+
+66 | Rent_Agreement | conf=0.7 | 4131944_4131944_lms_20260618161551201.pdf
+   text: 8 , eT SN » jo | | afts fefte Prftern at, vitter anit, nt fat fer :- aefter /gar/aifir gurl agar Ber dahl ceed ate goatee Subject:~ Registered entry f
+
+67 | Electricity_Bill | conf=0.286 | 4131944_4131944_lms_20260618161607790.jpeg
+   text: RS Fok teastonieen Aer Has] BILL OF SUPPLY FOR THE MONTH OF - 9-206 BIL NO.(GGN). 000003356280254 mee spare 2029470788559 istga/gta MR. NAMDEO MOHITE 
+
+68 | Unclassified | conf=0.0 | 4132050_4132050_lms_20260618160736386.jpeg
+   text: F-403,7 Star Residency Behind Rajwadi Party Plot TRIMS : seq we: stag AA gla SNR aise Ada shy zsla 5 ea ‘ad lle eltertl ger 26 (Att mei ot HU el ALR L
+
+69 | Electricity_Bill | conf=0.7 | 4132050_4132050_lms_20260618160850373.pdf
+   text: 6/18/26, 4:07 PM DGVCL Smart Meter Electricity Bill Dakshin Gujarat Vij Company Limited Reg. Office : Urja Sadan, Nana Varachha Road, Kapodara, SURAT-
+
+70 | Unclassified | conf=0.0 | 4132236_4132236_lms_20260618145815132.pdf
+   text: 
+
+71 | Electricity_Bill | conf=0.519 | 4132279_4132279_lms_20260619114359910.pdf
+   text: Print Bill (As Per APERC REG.NO.5 of 2005) CIRCLE GUNTUR BILL DATE 05-JUN-2026 BILL NUMBER 3248 NAME V L NARAYANA USC NO 4733415000027 SECTION SEC-GUN
+
+72 | PAN | conf=0.55 | 4132339_4132339_20260618183624.jpg
+   text: 5:29 @ @- 56* fll wall § 59% & You Just now & t Tans TAX DEPARTMENT a om Permanent Account t umbe ' BGQPP3523A me | 7/Neme .- JRE PRAKASH iter Sr art-
+
+73 | Unclassified | conf=0.0 | 4133219_4133219_20260618204008.jpg
+   text: 
+
+74 | Invoice | conf=0.7 | 4133453_4133453_lms_20260618170647579.pdf
+   text: SRA ESTATES AND FACILITIES PRIVATE LIMITED PLOT NO. 114, SECTOR-44. , GURUGRAM-HR-122002 Phone No-: 0124-5059087 & Email - : atrium@sraestate.com MAIN
+
+75 | Bank_Statement | conf=0.526 | 4134008_4134008_20260618162447.jpg
+   text: 06:25 8 જાં ೨೦, यूनियन बँक (4) Union Bank Payment Summary Payment details General Transaction Details: Transaction Reference Name: -NIL- From Account:
+
+76 | Unclassified | conf=0.0 | 4134735_4134735_20260618145013.jpg
+   text: 4G* 0.10 antl KB/s 2:48 Me Ge) 4 €  allotmentletterp.. E] [Q a leadquarters ilet Engineer outh Westey PIN-goasag ommend clo 56 APO 2 \Jan 2023 (Indl c
+
+77 | PAN | conf=0.55 | 4134790_4134790_lms_20260618180504943.pdf
+   text: BBllaacckk MMoonntthhllyy SSttaatteemmeenntt Vinay Kumar Total Amount Payable: Due Date: Registered Email: ₹1,984.12 Immediately jadaunvinay@gmail.com
+
+78 | Unclassified | conf=0.0 | 4134790_4134790_lms_20260618190738341.pdf
+   text: 
+
+79 | Unclassified | conf=0.0 | 4134790_4134790_lms_20260619104925639.pdf
+   text: 
+
+80 | Electricity_Bill | conf=0.519 | 4134910_4134910_20260618161633.jpg
+   text: WITSs TL QUARTERLY FEE CTHICTIY SPut wiih BEWARE OF FRADULENI SMS/CALLS: uesepet never calls OF aSks theaugh SMS/Whats app to contact anyone related t
+
+81 | Driving_License | conf=0.533 | 4135319_4135319_lms_20260618155355782.jpeg
+   text: , KAO9 20180104425 DOI : 26/09/2018 HARSHAVARDHAN N V [See Rule 16(2}] 11/08/1896 25/09/2038{NT) ° 3 z 100: ai-das-9 eey -< encing Authority
+
+82 | Unclassified | conf=0.0 | 4135321_4135321_20260618193647.jpg
+   text: SSN EUOCU| Peay lH, ddesyey pue Prerv <—=— OOSL JOQUINN SUlIeEWS 194g anes J9quinu aiqow peseysiBey ano uo ddysyeym uo sapuijAs anoh 404 Keg 9 yoog Mo
+
+83 | Electricity_Bill | conf=0.519 | 4135365_4135365_20260618203937.jpg
+   text: 8:39 M ae IN all all! 4 &) e S PaytM | Besrnect Pay Electricity Bill whe Sumitra Bisht 3043980000 - Dakshin Haryana Bijli Vitran (DHBVN) Amount to Pay
+
+84 | Electricity_Bill | conf=0.519 | 4135365_4135365_20260618203943.jpg
+   text: 8:39 M ae IN all all! 4 &) e S PaytM | Besrnect Pay Electricity Bill whe Sumitra Bisht 3043980000 - Dakshin Haryana Bijli Vitran (DHBVN) Amount to Pay
+
+85 | Electricity_Bill | conf=0.519 | 4135365_4135365_20260618204007.jpg
+   text: 8:39 M ae IN all all! 4 &) e S PaytM | Besrnect Pay Electricity Bill whe Sumitra Bisht 3043980000 - Dakshin Haryana Bijli Vitran (DHBVN) Amount to Pay
+
+86 | Electricity_Bill | conf=0.519 | 4135365_4135365_20260618204011.jpg
+   text: 8:39 M ae IN all all! 4 &) e S PaytM | Besrnect Pay Electricity Bill whe Sumitra Bisht 3043980000 - Dakshin Haryana Bijli Vitran (DHBVN) Amount to Pay
+
+87 | Electricity_Bill | conf=0.286 | 4135585_4135585_20260618231730.jpg
+   text: 10:20 * @@ 3 - y \ <€ You Ih 13/11/25, 10:02 am . fF DU? FE, RAMNAGAR, KANKER KH tiie, Vt ® MEERUT, MEERUT 250001 ae R ho CMV) O.UU READINGS KWH UNITS
+
+88 | PAN | conf=0.55 | 4135747_4135747_20260618213537.jpg
+   text: ‘vioreet eretera Riga se, ser SIG ferger susiver Pree ( susiteer wie. ) apratterar tat a; 180-180-1607 AEN_F_Vi_MUHANA_ MANDI PAN NO:-AABCJ6373K, GSTI
+
+89 | Electricity_Bill | conf=0.519 | 4137648_4137648_20260619082312.jpg
+   text: INDRAPRASTHA GAS ‘(Alolnt Venture of GAILIndla) Lid, BPCL & Govt of NCT Dein) Roiga, (0.P) 20130 D-31 INDRAPRASTHA GAS BUSINESS PARTNER NO. 7000128649
+
+90 | Unclassified | conf=0.0 | 4138160_4138160_20260618221920.jpg
+   text: 
+
+91 | Unclassified | conf=0.0 | 4138185_4138185_lms_20260619120109150.png
+   text: +91 99324 31822 Give me 3000 ,,.34 11:48 + @ Typeamessage Today O- @ if uneed any time call me or message me ok 12:46 7 maximun i give U 5000 esiteg 1
+
+92 | Aadhaar | conf=0.7 | 4138202_4138202_20260619091934.jpg
+   text: a — T-N\\. Goverment nda AADHAAR WoOS DEES aid / INFORMATION Government of India fm ocn0F och ondoAd, Og eden wa, Bmmodd dent Uo, chvodan aypedd ddeob
+
+93 | Electricity_Bill | conf=0.7 | 4138240_4138240_lms_20260619135126130.jpeg
+   text: 4X | foi WAST SAP seer oe ge Reeves eee orate eel _Cnrasrommevossocraes BILL OF SUPPLY FOR THE MONTH OF ~ “haay-2025 BILL NO (GGN), 000003098285681 37
+
+94 | Certificate | conf=0.7 | 4138252_4138252_lms_20260618185323490.pdf
+   text: INDIA NON JUDICIAL Government of Gujarat Certificate of Stamp Duty Certificate Issued Date Account Reference Unique Doc. Reference Purchased by Descri
+
+95 | Telecom_Bill | conf=0.7 | 4138472_4138472_lms_20260618172530490.pdf
+   text: POSTPAID Wi-Fi MONTHLY STATEMENT Prashant Anand Total Amount Payable: Due Date: Flat No 575,6th Cross CK Nagar,Near SLV Provision Store,Hosa Road,,Ban
+
+96 | Electricity_Bill | conf=0.519 | 4138472_4138472_lms_20260618172829450.jpeg
+   text: 4 3 Dabeab $ Sedy a Derk / ELECTRICITY BILL NNo. POAACCRIANIGN ‘atonal, AA ASL5448t 1 1640295001 Pew r 14011627 itt 1KW+OH a 02/08/2026 - 02/06/2026 C
+
+97 | Electricity_Bill | conf=0.7 | 4139107_4139107_lms_20260618160919961.pdf
+   text: KERALA STATE ELECTRICITY BOARD LIMITED DEMAND CUM DISCONNECTION NOTICE (As per Regulation 122 & 123 of Kerala Electricity Supply Code 2014) Section [4
+
+98 | Electricity_Bill | conf=0.286 | 4139374_4139374_lms_20260619102536822.jpeg
+   text: raspocl pevecTRcny ent CUM NOTICE ownage ayn 7078 cine wrip 04985 Rill No: 644 FRO BANJARA MILL s(o1t) SD AVAILABLE : 605. Cat 1B(1) Domestic Contract
+
+99 | Electricity_Bill | conf=0.7 | 4139917_4139917_20260618213858.jpg
+   text: Dt: 04/05/2025 Bill No: 1555 ERO: GACHIBOWLI(015) Sec: NALLAGANDLA Area: 12004 - GACHIBOWLI SC No. 12004 03650 USC No. 112435551 Name: B SATISH KUMAR 
+
+100 | Unclassified | conf=0.0 | 4140037_4140037_lms_20260618160109637.pdf
+   text: Madhya Pradesh Madhya Kshetra Vidyut Vitran Company Ltd. NISHTHA PARISHAR GOVINDPURA BHOPAL (Wholly Owned by Govt. of M.P.) GSTNo.23AADCM6799G2Z4 CINN
+
+101 | Certificate | conf=0.467 | 4140153_4140153_20260618174029.jpg
+   text: Certificate Issued Date Account Reference Unique Doc. Reference Purchased by Description of Document, Property Description Consideration Price (R Firs
+
+102 | Gas_Bill | conf=0.7 | 4140373_4140373_20260618190525.jpg
+   text: <  Invoice.pdf a . ws TEJASWI INDANE (0000292159) f Address:: Door No, 1-7-1/1, S.No. 393, Rajendra Nagar Main Road,Hyderabad, RR Dist. (T | RR. Dist,
+
+103 | Unclassified | conf=0.0 | 4140473_4140473_lms_20260618182729584.jpg
+   text: 
+
+104 | Unclassified | conf=0.0 | 4140485_4140485_20260618154416.jpg
+   text: 
+
+105 | Electricity_Bill | conf=0.286 | 4140502_4140502_20260618143713.jpg
+   text: | To) Guus) ade z | BILL OF SUPPLY FOR THE MONTH OF = 71-2026 eee GSTIN 27AAECM20334 126 288x058 man feat DEOKAR OR MEOAGE NG.CHUNCH NASHIK 4 06-06-20
+
+106 | Electricity_Bill | conf=0.286 | 4140502_4140502_20260618143748.jpg
+   text: | To) Guus) ade z | BILL OF SUPPLY FOR THE MONTH OF = 71-2026 eee GSTIN 27AAECM20334 126 288x058 man feat DEOKAR OR MEOAGE NG.CHUNCH NASHIK 4 06-06-20
+
+107 | Unclassified | conf=0.0 | 4140512_4140512_lms_20260618185658540.png
+   text: 
+
+108 | Electricity_Bill | conf=0.286 | 4140621_4140621_lms_20260618175201142.jpeg
+   text: 104 : 1970372005 20/04 2025 + 0472025 + 05/06/2025 * 20/05/2025 + EDD. MOHANPUR ‘ MOHANPUR-PREMNA NANE » fips PREETI RANS $/0,W/0,C/0 SUB) DIVISION G 
+
+109 | Electricity_Bill | conf=0.519 | 4140754_4140754_20260618144257.heic
+   text: லே power ಆಟಾ  ઝ- ગીગા સીસ વાસા આક ગાળા am — — ELECTRICITY BILL SHV : 4.5 (క Reading Made : (| | ~ ண: 0700-2020 1100 :04:15 pr પે 615620751085 GRE: (| 
+
+110 | Rent_Agreement | conf=0.7 | 4140762_4140762_lms_20260618151434669.pdf
+   text: Aent GAH cfter iru g ALA housi enta) st at WITTNESS AS FOLLOWS: TW eh pe rer se ea nts a ta is v et sh ,e a t dme ir nm is s tL rE atS oS rO sR a na d
+
+111 | Telecom_Bill | conf=0.7 | 4140762_4140762_lms_20260618151527769.pdf
+   text: POSTPAID Wi-Fi MONTHLY STATEMENT Pranav Namboothiri Total Amount Payable: Due Date: Flat no 304, Opposite to KFC, Vmaks Icon , Kammasandra ,Bangalore,
+
+112 | Telecom_Bill | conf=0.7 | 4140762_4140762_lms_20260618185903967.pdf
+   text: POSTPAID Wi-Fi MONTHLY STATEMENT Pranav Namboothiri Total Amount Payable: Due Date: Flat no 304, Opposite to KFC, Vmaks Icon , Kammasandra ,Bangalore,
+
+113 | Gas_Bill | conf=0.519 | 4141338_4141338_20260619094926.jpg
+   text: ye ae ashMe ‘3 ™ SIVASHAKT! GAS JAaNCy Stop, Colony, #267, nena Paya SMT Be 08 2208iNEE 09 Tel: ~ 2328 ESC No.: © Zi en Oh SS282455, 2° TIN: 22AAMPN63
+
+114 | Gas_Bill | conf=0.286 | 4141389_4141389_lms_20260618155303836.jpeg
+   text: 10:27 இ February 23 છડે? ?% ಹಾ) सिलेंडर उपयोग 6 છ ૮ Share Favorite Edit न Google Lens று Delete
+
+115 | Unclassified | conf=0.0 | 4141608_4141608_20260618160833.jpg
+   text: Ncici Bank Asha
+
+116 | Certificate | conf=0.7 | 4141651_4141651_20260619092707.png
+   text: 12:30 PM WW 9,90 vo 46 4) Yo. RAG) (iam) eks construction feel the happiness in your Home _ Eks CONSTRUCTIONS Professional Givil onstruction & Site Su
+
+117 | Gas_Bill | conf=0.519 | 4141767_4141767_20260619075047.jpg
+   text: SS Indianow WwRS Order Type Cons NowiD Landmark Cutegory/Area Equipment/Qty Quom » 7207819740, KALPANA PYDARE G&S AGE SCY (QO0GL1737 1 UT. 33 RVC, REM
+
+118 | Gas_Bill | conf=0.519 | 4142071_4142071_lms_20260619135645666.pdf
+   text: LPG & SEND TO: SAI RAJ GAS AG Fae Evershine City, Vasai (East) - 401 208 AGE4246466 1185309749 1918530378879 E-mail: sairajgasagency@omallc GST INVOIC
+
+119 | Gas_Bill | conf=0.286 | 4142131_4142131_lms_20260618172414130.jpeg
+   text: ») re ga SeeD CALL BOOKING No. : 77109 55555 (NVvorel LHVNGZe ADEE GSTIN : 33AEKPU6729C1ZC IRS BOOKING No, : 771 77450 12945 / 77180 12345 oer cw eipe
+
+120 | Unclassified | conf=0.0 | 4142131_4142131_lms_20260618173434452.jpeg
+   text: DECC ITER Tami BLUE IRS, BOOKING Ho. : No, 17150 02845 1 ! 778 {2045 ane: oe Cant whey Nau! wnlige oy eee tntergninainare weed ebharalopy COM - bie Ga
+
+121 | Electricity_Bill | conf=0.286 | 4142186_4142186_lms_20260618144655919.pdf
+   text: 6/18/26, 2:45 PM DGVCL Smart Meter Electricity Bil DGVCL > Dakshin Gujarat Vij Company Limited =_s Reg. Office : Urja Sadan, Nana Varachha Road, Kapod
+
+122 | Gas_Bill | conf=0.7 | 4142186_4142186_lms_20260618144752800.jpeg
+   text: FOR 24 FOR cms. Boone FILL BOOKING DIAL | 77159 12345 STVPE LpG & SEND J 77180 1250 AS AGEN nga ICHAVAT OFFICE, ANKLESHWAR a T IN @bharatgas.in Timing
+
+123 | Electricity_Bill | conf=0.7 | 4142341_4142341_lms_20260618165136258.pdf
+   text: 6/18/26, 4:50 PM tgsouthernpower.org/ops/DuplicateBill4Login.jsp?ctscno=111260345 DATE: 01-06-2026 TIME: 15:44 Bill No.: 21438 MRID: ERO: MEDCHAL (317
+
+124 | PAN | conf=0.55 | 4142583_4142583_lms_20260618163127190.pdf
+   text: BBllaacckk MMoonntthhllyy SSttaatteemmeenntt Nandarapu Lokesh Total Amount Payable: Due Date: Registered Email: ₹1,281.22 16 Jun 2026 nandarapulokeshr
+
+125 | Electricity_Bill | conf=0.519 | 4142583_4142583_lms_20260618163153382.pdf
+   text: ৬ જ వదత ಬಿಲ್‌ / ELECTRICITY BILL (১100 2300 (80412012% ১৮০ পুন ట్య ಖುತೆ ಸಂಖ್ಯೆ 00 5876050 ০ দান) ಮ ಬೂ 28 વ 0053 1140೯ 500. 903 Tait on యం ગા 1005 1೪೬೦
+
+126 | PAN | conf=0.55 | 4142754_4142754_20260618225410.png
+   text: MEGHBELA CABLE & BROADBAND SERVICES PVT. LTD. [ An ISO 9001 : 2015 Certified Company | Regd. Office : 358/1B, Raja Naba Krishna Street, Kolkata - 7000
+
+127 | PAN | conf=0.55 | 4142974_4142974_lms_20260618144924931.pdf
+   text: NEWTOWN-III CUSTOMER CARE CENTER, PHONE No - 7604005246 NEWTOWN, CALL CENTER PHONE No - 19121(TOLL FREE), TAN: CALW05053G AMIT KUMAR Invoice No : 4800
+
+128 | Rent_Agreement | conf=0.233 | 4142974_4142974_lms_20260618145137651.pdf
+   text: oer te ney Ogres 2008 seston 0 any = ‘coven ona MER Pag, WIERERS the UCENSOR wom net oo ner mee ee 3869 ie crt Hob 72886 se nr scan owing oop cy Aen A
+
+129 | Aadhaar | conf=0.55 | 4143125_4143125_lms_20260618150159386.pdf
+   text: LEAVE AND LICENSE AGREEMENT Particulars Amount Paid GRN/Transaction Id Date Stamp Duty Rs. 754.00/- MH017354523202526P 17/02/2026 DHC Rs. 300/- 022617
+
+130 | Electricity_Bill | conf=0.286 | 4143152_4143152_20260618145130.jpg
+   text: i hing ole For any OL, Sut { 1ai2/Gontact out 1d v1S1 on. tal Bortyad aa} SUSE TO dh woot! ELECTRICITY BILL SSIN No: 29AACC Bt 4126125 > Age (Ele ) W3
+
+131 | Gas_Bill | conf=0.7 | 4143512_4143512_lms_20260618160424505.jpeg
+   text: er 4:00PM (G ©) Bw « OrderHistory DEVI MOOKAMBIKA GAS AGENCY DISTRIBUTOR CODE: 41015214 Address 2 266/53, 259/370 1 NEDUNGUNDRAM VILLAGE _PEERLANKARAN
+
+132 | Gas_Bill | conf=0.7 | 4143512_4143512_lms_20260618160501818.jpeg
+   text: 4:00pm (5 © B 4PAY Refill Order History Refill Order Ref. 1260937800055570 Booking No: 616877 Order Date: 27/04/2026 15:39:00 Cash MemoNo: 1174758 Del
+
+133 | Gas_Bill | conf=0.286 | 4143512_4143512_lms_20260618160528791.jpeg
+   text: 4:00pm (5 © & APAY Profile My Profile My LPG Profile iw] Consumer Consumer Name Consumer Number Mobile Number Consumer Address Email Id Distributor Na
+
+134 | Rent_Agreement | conf=0.7 | 4143512_4143512_lms_20260618160812715.pdf
+   text: ay os\oy, os\o5 Job Name: CMRL PH ECV 01 | Asaxcorsaneiey Airnms398001- j nonce penco ‘TOTAL NOOF ROOMS & MENBERS ‘AcCOMODATEDIF BACHELOR GUEST HOUSE 
+
+135 | Invoice | conf=0.7 | 4143515_4143515_lms_20260619130921770.pdf
+   text: TAX INVOICE Excitel Broadband Pvt. Ltd. 1-8-229/14 and 14/1, 4th Floor, Natarajan Colony, P.G Road. Secunderabad, Telangana- Invoice No.: 35-TSINV/348
+
+136 | Unclassified | conf=0.0 | 4143616_4143616_20260618135440.jpg
+   text: e(Awr yor at ia |G {ix- Ua” b. ey, ha, dm siapmre “Le and So ee ae |
+
+137 | Unclassified | conf=0.0 | 4143616_4143616_20260618135449.jpg
+   text: e(Awr yor at ia |G {ix- Ua” b. ey, ha, dm siapmre “Le and So ee ae |
+
+138 | Unclassified | conf=0.0 | 4143616_4143616_20260618135513.jpg
+   text: e(Awr yor at ia |G {ix- Ua” b. ey, ha, dm siapmre “Le and So ee ae |
+
+139 | Telecom_Bill | conf=0.7 | 4143702_4143702_lms_20260618144429702.pdf
+   text: BBllaacckk MMoonntthhllyy SSttaatteemmeenntt Harmeet Singh Total Amount Payable: Due Date: Registered Email: ₹3,465.92 6 Jun 2026 Harmeetsingh6691@gma
+
+140 | Electricity_Bill | conf=0.7 | 4143713_4143713_20260618135349.jpg
+   text: €  BILL_1733911576 Printed On: 9/6/2026 07:36:52 PM eafafa/DueDate : — 11-JUN-2026 \ PASHCHIMANCHAL VIDYUT VITRAN NIGAM LIMITED oct) ieamion oferta fe
+
+141 | Unclassified | conf=0.0 | 4143892_4143892_20260618221227.jpg
+   text: sed to confirm your appointment as Loadman at Shri Pranav Textiles, 08/2025. Your salary will be 13,000 per month. Shri Pranav
+
+142 | Gas_Bill | conf=0.7 | 4143902_4143902_lms_20260618144329143.jpeg
+   text: D.No. : 5-95, TPG. Mo") office GSTIN : 37AAEHP4 v WP ANYTIME ggggg234se | WhatsPe 9222201122 Missed 949360 “or Emergency : 9703 010 020 Tax Invoice rc
+
+143 | Electricity_Bill | conf=0.286 | 4143964_4143964_20260618140657.jpg
+   text: uF oft Tinh My) on the i} if. QUARTERLY ELCCTRICHTY SPOT BILL BEWARL OF FRANULENT SNS/LALLS = VOSEDCL never LaTls OF asks through SNS/Whatsare to cont
+
+144 | Receipt | conf=0.481 | 4143979_4143979_20260618141134.jpg
+   text: To BHERUJI ENTERPRISES 23,240 @ Completed 6 Jun 2026, 3:48pm spas | Yes Bank 1258 UPI transaction ID 615727296604 To: BHERUJI ENTERPRISES PhonePe + 93
+
+145 | Electricity_Bill | conf=0.286 | 4143996_4143996_20260618140346.jpg
+   text: v% M. RAN). g, ORE. 93 Tapjy Eo, Dato Sane / 09d q wala *9 0/8 p Poawg Avera COay'¢ Entitlem mth 35, 5 ®. 090% 066969 811) pg “ “ TROT Sos 5s =. SPBOn
+
+146 | Electricity_Bill | conf=0.286 | 4143996_4143996_20260618140406.jpg
+   text: v% M. RAN). g, ORE. 93 Tapjy Eo, Dato Sane / 09d q wala *9 0/8 p Poawg Avera COay'¢ Entitlem mth 35, 5 ®. 090% 066969 811) pg “ “ TROT Sos 5s =. SPBOn
+
+147 | Electricity_Bill | conf=0.286 | 4143996_4143996_20260618140429.jpg
+   text: v% M. RAN). g, ORE. 93 Tapjy Eo, Dato Sane / 09d q wala *9 0/8 p Poawg Avera COay'¢ Entitlem mth 35, 5 ®. 090% 066969 811) pg “ “ TROT Sos 5s =. SPBOn
+
+148 | PAN | conf=0.55 | 4144036_4144036_lms_20260618144512366.pdf
+   text: AUROBINDANAGAR CUSTOMER CARE CENTER, PHONE No - 25416858 217,S.B.ROYCHOWDY RD, CALL CENTER PHONE No - 19121(TOLL FREE), TAN: CALW05053G MILON KUMAR DA
+
+149 | Unclassified | conf=0.0 | 4144049_4144049_20260618143750.jpg
+   text: ane oF S50 IL nil
+
+150 | Invoice | conf=0.261 | 4144064_4144064_20260618135627.jpg
+   text: 7 it Shri Ganeshaya Namah It ‘Jurisdiction GSTIN. O8IXWPS7A24H1ZE Satine. DOwPS743H ‘ni Subject to CHOMU CT GST INVOICE SHREE GANPATI COMMUNICATION DH
+
+151 | Unclassified | conf=0.0 | 4144188_4144188_20260618140019.jpg
+   text: 
+
+152 | Electricity_Bill | conf=0.7 | 4144201_4144201_20260618135751.jpeg
+   text: exis sts. DAKSHIN MW IRAY ALIA BIJLI VITRAN NIGAM BILL ID ' 353011 400 late & | ne 2025 09:52:03 i Montty/ 02 1Or Acco . 76s6oU 000 KNo: “G32rD185701 
+
+153 | Invoice | conf=0.495 | 4144211_4144211_20260618140015.jpg
+   text: 13:39 @a ea - xf il 2 ll ED < Se ® @Q: ©) Motion photo v ¢ SREEM S 87B/1B, Raja S ANE) DISTRIBUTORS ta - 700 047 e Phone : 033 430 49 55555 © WhatsApp
+
+154 | Aadhaar | conf=0.537 | 4144224_4144224_20260618140016.jpg
+   text: weer cae Avisek Ghosh ‘Srey / DOB ; 23/08/1988 [a/ Male
+
+155 | Bus_Ticket | conf=0.7 | 4144240_4144240_20260619052615.jpg
+   text: 0.56 _ nee " 7 ! nee) @ 4G tl CY 25% 537 @ w) € Confirmtkt Hyderabad uy Bhubaneswar 19:15 > 06 Jun,Sat 16:45 * O7 Jun,Sun Bus Partner Seat No shree Ma
+
+156 | Electricity_Bill | conf=0.7 | 4144260_4144260_lms_20260618144830139.jpeg
+   text: of TELANGANA TGSPDCL LT-ELECTRICITY BILL-CUM NOTICE Dt 02/04/2026 7 1me:09:54 Bill No:e549 ERO: BANJARA HILLS(O12) Sec: reuua REDDY GUDA AREACODE:- 88
+
+157 | Electricity_Bill | conf=0.7 | 4144272_4144272_20260618140127.jpg
+   text: 10:24 Qe $a O Wesel ull E € 153725448 APR-26 4 BILL OF SUPPLY adani | GS rapido Electricity The power of service ANIL PRATAP SINGH BILL DATE METER STA
+
+158 | Bank_Statement | conf=0.7 | 4144276_4144276_20260618140511.jpg
+   text: 12:21 © tes > all 8 € ADHOC190320261126... < Account Statement IndusInd Bank 158766224253 NIKESH KUMAR Date: 19 Mar 2026 S/O GIRISH KUMAR, L 2 D/56 A,
+
+159 | Unclassified | conf=0.0 | 4144278_4144278_lms_20260618174826493.jpeg
+   text: oy VON rag, Seat wdevoss dot yhoo Det a6 Hest/Electricity Bl SSTiy-sonapcm70291124 pee wor Sub Division gg bi 9. odes mye Code yee SSF. 8808. Boat /RR
+
+160 | Electricity_Bill | conf=0.7 | 4144291_4144291_20260618142953.png
+   text: fSaSses ECS Customer Bill of Supply for Electricity Sanctioned Load 15.00 Biling Address S/O SH TIRATH SINGH SAHNI J-51 UPPER GROUND Contract Damand F
+
+161 | Unclassified | conf=0.0 | 4144326_4144326_20260618140426.jpg
+   text: OW 461 F 59% 38 10 Oro N ANT1 d1dH ASNUNOL Add¥H JWVeAASNVYL LON SLODOEEIOI VAUANIW O1 DAS WHI Se sea, PHeacecce ASVNIGIO ALTO Lv Taquiny BOTATAaS 769
+
+162 | Unclassified | conf=0.0 | 4144326_4144326_20260618140433.jpg
+   text: OW 461 F 59% 38 10 Oro N ANT1 d1dH ASNUNOL Add¥H JWVeAASNVYL LON SLODOEEIOI VAUANIW O1 DAS WHI Se sea, PHeacecce ASVNIGIO ALTO Lv Taquiny BOTATAaS 769
+
+163 | Electricity_Bill | conf=0.7 | 4144386_4144386_20260618140651.jpg
+   text: Date of Print Out: 09.03.2026 BSES Y. P Lid td. BSES Bill of Supply for Electricity cad lela GSTIN : OTAABCC8569N1Z0 Name : Mr. DINESH MISHRA Billing 
+
+164 | Electricity_Bill | conf=0.286 | 4144388_4144388_20260618142411.jpg
+   text: LIBTO Wer 2 HudsHl ood vAtorcrs sys LANE suilyprsr® ius O wipe ueknorens wip leit &tLeworid Tes Qui: R.KATHIRAVAN ABsir. (9). erstir: 020660021219 6CL
+
+165 | Unclassified | conf=0.0 | 4144390_4144390_20260618141551.jpg
+   text: 
+
+166 | Electricity_Bill | conf=0.7 | 4144423_4144423_20260618141455.jpg
+   text: A227 | AZ270770 /10968 aeaytieia] alzo2 ulde + - = Vinzol 69 digezu uz fe) r re n T.No. 3000383169 Gudea Aare: . Binngmode, _ (60days SMaads ova 2 fae
+
+167 | PAN | conf=0.55 | 4144423_4144423_lms_20260618150700196.pdf
+   text: BBllaacckk MMoonntthhllyy SSttaatteemmeenntt dhruv arvindbhai gajjar Total Amount Payable: Due Date: Registered Email: ₹729.24 Immediately iddhruvgajj
+
+168 | Unclassified | conf=0.0 | 4144431_4144431_lms_20260618152257398.jpeg
+   text: Medd aba wwwdom doadecd Bwdaty ey edgondd don, . yuo avdaadd each ; yp Jagadaosh H bea urthy 8 a Late M$ Parauhiva Murthy : 291 Sribasaveshvara Block 
+
+169 | PAN | conf=0.55 | 4144431_4144431_lms_20260618152352127.pdf
+   text: BBllaacckk MMoonntthhllyy SSttaatteemmeenntt Shobha M N Total Amount Payable: Due Date: Registered Email: ₹1,265.56 22 Jun 2026 shaba656852992@gmail.c
+
+170 | Unclassified | conf=0.0 | 4144437_4144437_20260618141302.jpg
+   text: ARREARS; Lda Secur ity Depos it Interest(a); 0.00 TOS on, Secur Ity-Interesten)- y ne OUE DATE SURCHARGE : 244 PAYABLE Af TER Due DATE: 8714 | You can
+
+171 | Unclassified | conf=0.0 | 4144446_4144446_20260618141521.jpg
+   text: 
+
+172 | Driving_License | conf=0.3 | 4144519_4144519_20260618141700.jpg
+   text: Provisional Appointment lor Learner Licence Test ASST.RTO, DEORIA Application WID $447005191 10383 Date 26-Noy 2021 4109975021 ane bm Ae ay ae Dear Mr
+
+173 | Telecom_Bill | conf=0.467 | 4144527_4144527_20260618145051.jpg
+   text: DIGITAL + + LIFE* + Billing Cycle Date: 11-JUN-2026 Mr. Nitin Statement Number : 348525062798 —_ Jio Number H.no 78 H No 78 Pathankot Gali No 2 Nehru 
+
+174 | Telecom_Bill | conf=0.467 | 4144527_4144527_lms_20260618160738289.pdf
+   text: Billing Cycle Date : 11-JUN-2026 Mr. Nitin Statement Number : 348525062798 Jio Number : 911867963488 H.no 78 H No 78 Account Number : 410410960137 Pat
+
+175 | Unclassified | conf=0.0 | 4144528_4144528_20260618142513.jpg
+   text: 
+
+176 | Unclassified | conf=0.0 | 4144608_4144608_20260618143552.jpg
+   text: 
+
+177 | Unclassified | conf=0.0 | 4144621_4144621_20260618142132.jpg
+   text: 
+
+178 | Aadhaar | conf=0.7 | 4144682_4144682_20260618142616.jpeg
+   text: . pn < Guvemmentat India AADHAAR AIAG ANGI qe! / INFORMATION Government of India AMA 6LAG AAGAR EA, SIIACS! FU EG IATA GEST EF GAA AMA CARTE FA Clim G
+
+179 | Electricity_Bill | conf=0.519 | 4144700_4144700_20260618153514.jpg
+   text: Wortwaud etsy ist SOooem dowd dabdbys Och, ist dex ELECTRICITY BILL’ GSIN No: 29AA( CB1At26175 0/0. AEE(Ele.) C4. ‘MATHIKERE Account Details 0%. 90% P
+
+180 | Electricity_Bill | conf=0.519 | 4144716_4144716_20260618150701.jpg
+   text: PAS महावितरण oe ग ILL OF SUPPLY FOR THE 010100. * [1142026 ૮0૬21 ભલભલા ન 5111 2744601/2933%120. ணட அண] न 0129 SOU NEELA AMBADAS VIBHUTE ட்‌ ர்க 20-12-
+
+181 | Attendance_Report | conf=0.7 | 4144734_4144734_20260618161728.jpg
+   text: MIS Punch Report from 16/06/2026 to 17/06/2026 SrNo.|Paycode [Employee Name Department Shift Date In Punch | Status 1 [ooo7 Govind Chaurasia Electrica
+
+182 | Telecom_Bill | conf=0.7 | 4144741_4144741_20260618143957.jpg
+   text: Mr. Arjun vio Number : 4213553737 78 78,house ‘Account Number : 410686477977 Arumuththapalayam Muniyappa Nagar 641687 Statement No. : 443512180853 Tir
+
+183 | Electricity_Bill | conf=0.286 | 4144745_4144745_20260618144440.jpg
+   text: ELECIRICHTY fatty "TP SPR oe "4s iw " san Rave jp HBG / FOG tail © A Tifa lieth fe Hy. | eu’ is +} . i, /} Mh Wh/ Ve y - tae 4 GR MAL a j ft af Reiss 
+
+184 | Bank_Statement | conf=0.526 | 4144758_4144758_20260618143437.png
+   text: 2:32 @ € DOC-20260616-WA0010. [Q PREPAID Wi-Fi MONTHLY STATEMENT Gopalkrushna Arvindrao Takalkar D-Wing, Flat No. 101,Shri Ram Apartment, Padegaon,Nea
+
+185 | Electricity_Bill | conf=0.7 | 4144765_4144765_lms_20260618181425655.jpeg
+   text: INDRAPRASLITTLA ¢ (Ajoint Vs of aPct 31. Bhawa' 4000894454 2 NO SYLVESTER EKKA RD F 2 BLOCK A wg OOR GALI AYA NAGAR PHASE 1 GHITORNI NEW DELHI 110047 
+
+186 | Electricity_Bill | conf=0.7 | 4144770_4144770_20260618145204.jpg
+   text: Rs iro] —] ° ob a@ = 25 Noida, (U8) - 207801 4 hr IGL EMERGENCY NO DRAPRASTHA GAS BUSINESS PARTNER NO. 7000126416 INVOICE NO.: 110006384895 Bill Date 
+
+187 | Aadhaar | conf=0.303 | 4144786_4144786_20260618144233.jpg
+   text: PON REEVES en FY fay 49 aro nELdco ax PT nroliment No 1190/62 174/02087 Tes Sidharth Gorakanath Patil feed Vasord antes 4 S/O Goraknath Patil oO B-349
+
+188 | Electricity_Bill | conf=0.286 | 4144805_4144805_20260618144640.jpg
+   text: JE LANGANA P TSsePdEL LRECEc TRIG) Ww BILL CUM NOTICE Dt: 03/05/2026 Time: 1471 6 4 Bill No: 602 MRID: 23832 ERO: SAINIKPURI(312) Sec; CHERLAPALLY-| A
+
+189 | Electricity_Bill | conf=0.286 | 4144886_4144886_20260618144251.jpg
+   text: 808 /Tarilf > Sone load i 48 Averag ye (FY22. 23) e/ENite nent Unils BeBons Bxvo. Ring. Date er toa, Bill No aeFav Jeto/Consumption Detail @0BA sboasa
+
+190 | Electricity_Bill | conf=0.7 | 4144922_4144922_20260618144227.png
+   text: GST No. 23AADCM6175E2ZM — CIN No. U40109MP2002SGC15120 Call Centre No. 1912 (Wholly Owned by Govt. of M.P.) Madhya Pradesh Poorv Kshetra Vidyut Vitran
+
+191 | Electricity_Bill | conf=0.286 | 4144927_4144927_20260618150026.jpg
+   text: 2:49 @ Esl! « < Mahavitaran - Maharashtra Electricity (MS... °3,/10 Bill date Feb 24, 2024 Bill period 2402 Consumer number 000072250281 DTC Code 95 B
+
+192 | Unclassified | conf=0.0 | 4144993_4144993_20260618144726.jpg
+   text: 
+
+193 | Unclassified | conf=0.0 | 4145032_4145032_20260618145450.jpg
+   text: 
+
+194 | Unclassified | conf=0.0 | 4145033_4145033_20260618144736.jpg
+   text: 12:34 & x 3 ED < ORDER DETAILS x HELP Order #294159747582554944 > IS 30 Pieces 8mm Blue Round Resin Tu... r) aA Free Size » Cash $84 All issue easy re
+
+195 | Electricity_Bill | conf=0.286 | 4145042_4145042_20260618150210.jpg
+   text: — HP & SRI LALITHA ¢ GAS | Se welOPwa be sanU CHALMALKAJGIRI DIST SST No; 3gamPPVv94 Minsatl ¢ all ¢ NookiniNo. ™ Whatsapp Booking No, Consumer Name :
+
+196 | Telecom_Bill | conf=0.233 | 4145047_4145047_20260618145402.jpg
+   text: RBH / Abnormal Report Of Receiver Uplift & Shift SP BERL) / Analysis Description Basic Details : 1 Qty Failure Found In Assembly Due To Receiver Conne
+
+197 | Telecom_Bill | conf=0.233 | 4145047_4145047_20260618145447.jpg
+   text: RBH / Abnormal Report Of Receiver Uplift & Shift SP BERL) / Analysis Description Basic Details : 1 Qty Failure Found In Assembly Due To Receiver Conne
+
+198 | Telecom_Bill | conf=0.233 | 4145047_4145047_20260618145524.jpg
+   text: RBH / Abnormal Report Of Receiver Uplift & Shift SP BERL) / Analysis Description Basic Details : 1 Qty Failure Found In Assembly Due To Receiver Conne
+
+199 | Electricity_Bill | conf=0.7 | 4145053_4145053_lms_20260618164345165.pdf
+   text: UTTAR GUJARAT VIJ COMPANY LIMITED ADDRESS : VISNAGAR ROAD,MEHSANA-384001 WEBSITE : www.ugvcl.com EMAIL : corporate@ugvcl.com HELPLINE No : 18002331553
+
+200 | Receipt | conf=0.247 | 4145087_4145087_20260618145013.jpg
+   text: IndianOil PC PAI CO IOCL DEALER UJIRE=574240 PH-08256-236236 STN. 29AA Fe : May -182208+ ORGNL 0000000000 137494 Receipt:No Receipt Vehi .No:NotEntere
+
+201 | Electricity_Bill | conf=0.7 | 4145097_4145097_20260618195845.jpg
+   text: TELANGANA TGSPDCL LT-ELECTRICIT\ BILL-CUM NOTICE 0t:06/04/2026 Time: id:29 Bill No:1495 ERO: RP NILAYAN(016) Sec? MARKT AREAL APP.VER: 02.20 1 1d 8004
+
+202 | Receipt | conf=0.247 | 4145146_4145146_20260618145314.jpg
+   text: 14:55 ત છે ९ છે < 10101032373 Wi-Fi+TV Monthly Statement shiv prasad Atma Ram Total Amount Payable: Due Date ૨421.15 22 Jun 2026 shivprasad69@gmail.co
+
+203 | Electricity_Bill | conf=0.7 | 4145147_4145147_20260618145503.jpg
+   text: A) TATA POW oS ‘A POWER DELHI DISTRIBUTION LIMITED — Wwerw Lata CANO. + 60020761635 Date: 16/06/2016 Name : MS. SONWATI . W/O Mr. MOHAN LAL ~, aapelem
+
+204 | Electricity_Bill | conf=0.7 | 4145182_4145182_20260618150712.jpg
+   text: 3 Monite WHATSAPP ea “4yr Ei BYPL conn eS) Simply say “HI” & a5), Os fet BSE 91-8745999808 Wnload 4 s oa send it to +.91-8 Paya hn Yamun co 1928 re es
+
+205 | Electricity_Bill | conf=0.519 | 4145200_4145200_20260618151601.jpg
+   text: TGNPDC| 0678808 Dato i12<Junsg026 ym io Pr NO: 9609 WAIL th ; ERO SUR -ERO/RAMAG IND ANY Wd) sag SEC) MEDIPALLY (NTPC (IR) ' ft @ SCN050420-00939 ay ,
+
+206 | Gas_Bill | conf=0.519 | 4145202_4145202_20260618175931.jpg
+   text: HP ANYTIME - 24 Hr For Emergency (Only Leaka GSTIN : 36AAXFB7174M1ZJ For All Suggestions & Complaints 8am - 5pm HP GA sh a 040 - 23541724 Whatsapp Boo
+
+207 | Aadhaar | conf=0.303 | 4145240_4145240_20260618145827.jpeg
+   text: ue (यह बिल केवल सामान्य खपत के लिए है - पेनाल्टी / सतर्कता इकाई से संबंधित वसूली हेतु पृथक फॉर्म निर्धारित है|) छत्तीसगढ़ स्टेट पॉवर கவின कंपनी fares 
+
+208 | Electricity_Bill | conf=0.7 | 4145386_4145386_20260618151128.png
+   text: “This bill for power supply cannot be treated or utilised as proof that the premises for which the power supply has been granted is an authorised stru
+
+209 | Gas_Bill | conf=0.286 | 4145427_4145427_20260618205132.jpg
+   text: ತ प्रति પિ कोड ; 113483 at లీ aust ೧ னன்ன பு ला गैस ૪ ಹ್ಯಾ 1 भं WHATSAPP BOOKING NUMBER 1800224344 SSTINVOICE ೦೧%. 114365 15/03/28 GSTIN: 0886 [289446
+
+210 | Electricity_Bill | conf=0.7 | 4145434_4145434_20260618151509.jpg
+   text: ax महा वितरण னாடி faye fe ಳಿ શિ 011 ౮401091142008860 183845. BILL OF SUPPLY FOR THE MONTH OF - एप्रीलिं-2026 BILLNO (36%) 000003207155766 ग्राहक क्रमा
+
+211 | Medical_Report | conf=0.282 | 4145440_4145440_20260618151406.jpg
+   text: ISO 9001 : 2015 Cambay ‘www.cambaygemmologicallab.com ‘Address Gujrat (Khambhat): Ranjtrai Shashtri Complex, Ground Floor, Opp. Gopal Talkies, Khambha
+
+212 | PAN | conf=0.55 | 4145456_4145456_20260618151543.jpg
+   text: INCOME TAX DEPARTMENT Se GOVT. OFINDIA Permanent Account Number Card AGRPW1926C
+
+213 | Receipt | conf=0.247 | 4145495_4145495_20260618151906.jpg
+   text: 15180 © @M -::: wt @ cat! GO 2 Airtel Black cy 10101011581516 AMOUNT PAYABLE 2,753.86 Bill Generated On Due Date 18 Jun 2026 28 Jun 2026 Bill Cycle Bi
+
+214 | Unclassified | conf=0.0 | 4145517_4145517_20260618151928.jpg
+   text: 
+
+215 | Electricity_Bill | conf=0.519 | 4145553_4145553_20260618153223.jpg
+   text: PGNPD GL Mectricity 8111 Cup Notice a Vapsion: 26.06.0904 ie 97/06/2026 Time: 10:95 BT) No: 1869. MRID,A2844 46a Ekg: ERU/ RURAL / IAGITYAL (3022) ‘ S
+
+216 | Electricity_Bill | conf=0.519 | 4145553_4145553_20260618153253.jpg
+   text: PGNPD GL Mectricity 8111 Cup Notice a Vapsion: 26.06.0904 ie 97/06/2026 Time: 10:95 BT) No: 1869. MRID,A2844 46a Ekg: ERU/ RURAL / IAGITYAL (3022) ‘ S
+
+217 | Gas_Bill | conf=0.7 | 4145565_4145565_20260618160622.jpg
+   text: (0000289096) 15-57, ond OF TASOHAY, Horscyho, sod S44, 531126 IVRS : 7718955555 GSTIN: 37AEPPG3103F1ZT = 3 IndianOu Order Type : Refill Order (SBC) Ta
+
+218 | Unclassified | conf=0.0 | 4145572_4145572_20260618152110.jpg
+   text: CARD SERIAL Ne. =" CUSTOMER No APYRBHARATGAS ENTERPRISES 64 D ROAD, 2 5 SMP LC NO TPR MAKE
+
+219 | Unclassified | conf=0.0 | 4145642_4145642_20260618152719.jpg
+   text: Sn el he te Pall et le hited 4 SRT @ AIGA SMS fa — 32M Rat Fax 9623224365 ore ERAN. a 2 ooleaalang oe 13-4)" a. me. of Pate (8.8.38.) S.V.NO_& DATE (D
+
+220 | Unclassified | conf=0.0 | 4145647_4145647_20260618153020.jpg
+   text: 
+
+221 | Electricity_Bill | conf=0.286 | 4145667_4145667_20260618152829.png
+   text: 3:28 94 iL eyem 39 | CESC Kolkata *2,200 Bill date Due date Jun 3, 2026 Jun 12, 2026 Bill number Bill period 02002074052 ASPRESENTED Account holder Cu
+
+222 | Water_Bill | conf=0.519 | 4145684_4145684_20260618153805.jpg
+   text: iq, eet afar, wa a arafaie, , BATT a) Public Healt Enaneeing Department, Haryana ne Water price / sewer sheet / sewer combination fee / water column f
+
+223 | Unclassified | conf=0.0 | 4145698_4145698_20260618153147.jpg
+   text: 
+
+224 | Receipt | conf=0.247 | 4145708_4145708_20260618154104.png
+   text: a Transaction Successful 17 June 2026 at 7:25 PM Received from ‘il DURGA CONSULTING SER... * * * KK *2913@hdfc Payment Details PhonePe Transaction ID 
+
+225 | Aadhaar | conf=0.303 | 4145741_4145741_20260618154034.jpg
+   text: 3:40 છ తగ @ છ e 11 keys 50 2/1 atl ৪ 39% டு @ chrome-native://pdfi/li + Z " शून्य बिल / Zero Bill " नॉर्थ बिहार पावर डिस्ट्रीब्यूशन कंपनी लिमिटेड विधु
+
+226 | Electricity_Bill | conf=0.7 | 4145747_4145747_20260618154316.heif
+   text: AVI BOLD — MmajUttatit rT VWvvsi a$0 600 cual a Vaccine + Mask + Washing hanas * Social Distancing = Victory over Covid Due Date(s ft): Bill of Supply
+
+227 | Unclassified | conf=0.0 | 4145809_4145809_20260618153612.jpg
+   text: 5 A a cote NIT Fosdabad co _ ep Any ee a me gwWNE os Pee CL Are « bn S Bee <<
+
+228 | Electricity_Bill | conf=0.7 | 4145817_4145817_lms_20260618171223342.pdf
+   text: BUSINESS PARTNER N0. 4002201827 INVOICE NO.: 120005322210 Bill Date : 25.04.2026 चालान संखया : िबल की ितिथ : NAME : MAST RAM INVOICE TYPE: Retail Due 
+
+229 | Telecom_Bill | conf=0.7 | 4145817_4145817_lms_20260618171256613.pdf
+   text: POSTPAID MONTHLY STATEMENT Mr. Rahul Kumar Tiwari Your Plan: Infinity Family 699 Plan H 43 2nd Floor Street No 4,Main Market StaTteomtaeln At mDoatuen
+
+230 | Electricity_Bill | conf=0.519 | 4145843_4145843_20260618155610.jpg
+   text: पुरवठा ¢ రాగాల দল, १९२, ar Feb-2026 ಜಾ கலக்க ri, 2 = 0/17 JAYRAM ನೂರ 799553 पाइक we, గె 7995 र ‘Mobile No: 17 చాన jc 700077317 Email ld: XXXxxxxz34@gm
+
+231 | Unclassified | conf=0.0 | 4145848_4145848_20260618161119.jpg
+   text: “it 1 Merri lee ur eoeooeoee#ee#?e@8#e#eee @
+
+232 | Electricity_Bill | conf=0.519 | 4145855_4145855_20260618195847.jpeg
+   text: 4X Hel ldenyy * Pee te ete, 7 fqn > ONUUOroOMHDOSSoC Ieee, do asl cara BILL OF SUPPLY FOR THE MONTH OF « walter-2026 Ob27¢ _BILLNO.(GGN): 000003310980
+
+233 | Aadhaar | conf=0.303 | 4145916_4145916_20260618155809.jpg
+   text: पता: Address: D/O: Mohan Vaski, HOUSE NO आत्मजा: मोहन वास्की, 81 A, KUNDAN NAGAR, Laxmi ર Nagar, East Delhi, हाउस न 81 ए, ped नगर, 2೬1 - 140062 लक्ष्म
+
+234 | Unclassified | conf=0.0 | 4145944_4145944_20260618155744.jpg
+   text: 
+
+235 | Supermarket_Bill | conf=0.467 | 4145987_4145987_20260618155425.jpg
+   text: AVENUE SUPERMARTS LTD CIN No ; 15190012000 me (128 ঢা ১3৪8০০১৪৭২1 5501 No | 1241801800102 DMART SALEM OLD RAMAN HYUNDAI SHOWROOM, 131/2 NARASOTHIPATTI
+
+236 | Electricity_Bill | conf=0.286 | 4145990_4145990_20260618155356.jpg
+   text: iT Oar >» છે O J 08496 consumer no, 62 121௪ [5] एसवी क्रै. और दिनांक SV NO & DATE सिलिडरो का प्रकार TYPE OF CYLINDER નનસાડ PRSR.NO. ௨ MAKE सिलिंडरो की
+
+237 | Telecom_Bill | conf=0.7 | 4146051_4146051_20260618160147.jpg
+   text: Every 3000 sheets of paper cost us a tree. LY Let's conserve. SMS ACTGOGREEN TO 199 (toll free) to get your bills on email only. bill vi Mr, Laxman Ma
+
+238 | Telecom_Bill | conf=0.7 | 4146051_4146051_lms_20260618162303278.pdf
+   text: Original for recipient / Duplicate for supplier 07 www.MyVi.in Every 3000 sheets of paper cost us a tree. Let's conserve.SMS ACTGOGREEN TO 199 (toll f
+
+239 | Gas_Bill | conf=0.286 | 4146058_4146058_20260618155102.jpg
+   text: सहायता के लिए डायल களி For Assistance Dial व्हाट्सएप नं Whats App No: 1912 8010968292 જ્ઞ ಜ್‌ ಇಸಾ ಷ್‌ नाम iName வைய எண்டும்‌ 5004143311 మ... स्वीकृत s
+
+240 | Unclassified | conf=0.0 | 4146069_4146069_20260618162851.jpg
+   text: 
+
+241 | Unclassified | conf=0.0 | 4146089_4146089_20260618155427.jpg
+   text: i te ie ‘, ie ag x Game hi bg beg t S Fam, nat > £ ®t
+
+242 | Aadhaar | conf=0.7 | 4146091_4146091_20260618155433.jpg
+   text: Alea A2Sl2 Government of India yaad claw 62% Vipulbhai Taraji Daraji %oH cg / DOB : 11/09/2001 Ygd / Male
+
+243 | Aadhaar | conf=0.7 | 4146091_4146091_20260618155459.jpg
+   text: Alea A2Sl2 Government of India yaad claw 62% Vipulbhai Taraji Daraji %oH cg / DOB : 11/09/2001 Ygd / Male
+
+244 | Electricity_Bill | conf=0.7 | 4146093_4146093_20260618155437.jpg
+   text: SRS Tat Sates fe a fas sare /fader afer 10: (UPCL) O5AAACU6007G1ZP ZS bd GST I (RTS-1 (ST-10.1),OTHER DOMESTIC LOAD UPTO 4KW) ° it Gla Ho: 4 SOTIS TAT
+
+245 | Unclassified | conf=0.0 | 4146104_4146104_20260618160636.jpg
+   text: 
+
+246 | Aadhaar | conf=0.55 | 4146126_4146126_20260618160041.jpg
+   text: 0411 1912 CUSTOMER CARE 24/7 1101 1. BILL DATE 06-26 BILL 80/11 330606: 261740591626 மு 1010001 ணு Aadhar ner પટ | 111000 104 SECTION Bill Method NO I
+
+247 | Electricity_Bill | conf=0.7 | 4146151_4146151_lms_20260618180945398.pdf
+   text: 4391 / K3 / 6 / 4 6 / 2535 / 1517 Meter No.:65-21481502 T No :3003648651 Distribution Franchisee Torrent Power Limited Distribution Licensee Nature Gl
+
+248 | Telecom_Bill | conf=0.467 | 4146168_4146168_20260618155830.jpg
+   text: 46. 18:50 &2O F of es 900 |S Q m& : <  HF2729100203178. POSTPAID Wi-Fi MONTHLY STATEMENT Gairtel Ms, Manisha Ohal Fiat no 19 GB ground floor 2st eross
+
+249 | Gas_Bill | conf=0.286 | 4146176_4146176_20260618155904.jpg
+   text: s Fs , 7 6080 Moves icy ot er / ELECTRIGHIG BILL GAIN No: 29AACCB14126125 0/0.AEE(E|8.) N4-PEENYA ils se a os 2f/ AR No PNLG64535 9903057000 and doaf 
+
+250 | Unclassified | conf=0.0 | 4146182_4146182_20260618155911.jpg
+   text: 
+
+251 | Unclassified | conf=0.0 | 4146189_4146189_20260618155939.jpg
+   text: 
+
+252 | Certificate | conf=0.7 | 4146224_4146224_lms_20260618172114443.pdf
+   text: AHMEDABAD GUJARAT STATE REG.NO.36778 EXPIRY DATÉ (3) 31-01-203n NOED ol REGNO 2 JAN 2003 EDABAD EGNO.36773 EIY DATE 141-010 (DENFHED BY ME ADVOCATE SA
+
+253 | Telecom_Bill | conf=0.7 | 4146256_4146256_lms_20260619122114921.pdf
+   text: POSTPAID Wi-Fi MONTHLY STATEMENT Mr. gopaldas gopaldas Total Amount Payable: Due Date: Ek - 319 Scheme no 54 Vijay Nagar,Indore, Madhya Pradesh, India
+
+254 | Unclassified | conf=0.0 | 4146256_4146256_lms_20260619122229437.pdf
+   text: Madhya Pradesh Paschim Kshetra Vidyut Vitran Company Ltd. G.P.H. Compound, Pologround, Indore (M.P.) (Wholly Owned by Govt. of M.P.) GSTNo.23AADCM7397
+
+255 | Invoice | conf=0.261 | 4146256_4146256_lms_20260619122437681.jpeg
+   text: ‘CIN No, U40109MP200286C015121 [Transaction History + View & Pay Energy Cl Consumer AIC Related Ser GPH Compound, Pologround, Indore 1B Help Desk M.P.
+
+256 | Receipt | conf=0.7 | 4146256_4146256_lms_20260619122806806.jpeg
+   text: jew Your Transaction History, History is A\ View Transaction Details Of ID Date and time Of Transaction Gateway Source Name Of Consumer Amount Paid me
+
+257 | Bank_Statement | conf=0.526 | 4146265_4146265_20260618162630.jpeg
+   text: Linked Cards @S8lcand ») astercard XXXX XXXX XXKX 9178 = 20158.04 Current Outstanding as on 18 JUN 2026 Statement Details View More > Statement Genera
+
+258 | Unclassified | conf=0.0 | 4146284_4146284_20260618161236.jpg
+   text: NZ27/NZ270817/19897 Zone Naranpura T.No. 3001565024 Billing mode 60 days Distributiondate 02/92/26 “ ae eg Sean 10 E0T0070 na MONE 1 BILL 2026 a E/04.
+
+259 | Unclassified | conf=0.0 | 4146340_4146340_20260619120350.jpg
+   text: [essa Ipé ay AIUPAAL 1") 002251 a 20¢/ wy pred qs] aA aI aed \8 ‘Ghb 8yeg an) \S° \ Junomy APL sane 00°0 THUNYApI sans 000 9202 v0 . ah 000 9202-£0-1F
+
+260 | Unclassified | conf=0.0 | 4146405_4146405_20260618161710.jpg
+   text: j \ wios"jueYyseid > aoueye ie Ajup Asuln pespunH 9vO puesnoy, Yel 00°0 | , ; a 00°06! 01 qunouly 99x [2701 769 S1'0S 00°0r WIA DWOY IVIOOLINY YS TODO
+
+261 | Unclassified | conf=0.0 | 4146409_4146409_20260618162557.jpg
+   text: SMe eeSS SRST SSTTRRTSNRSTEAS ETS S tht bliin hohe! meee ne eee eters eee eee it we teow stron, feepagftwrssayaey Address: H.No-RAJGARN ROAD, PANCH PE
+
+262 | Unclassified | conf=0.0 | 4146409_4146409_20260618162608.jpg
+   text: SMe eeSS SRST SSTTRRTSNRSTEAS ETS S tht bliin hohe! meee ne eee eters eee eee it we teow stron, feepagftwrssayaey Address: H.No-RAJGARN ROAD, PANCH PE
+
+263 | Unclassified | conf=0.0 | 4146409_4146409_20260618162616.jpg
+   text: SMe eeSS SRST SSTTRRTSNRSTEAS ETS S tht bliin hohe! meee ne eee eters eee eee it we teow stron, feepagftwrssayaey Address: H.No-RAJGARN ROAD, PANCH PE
+
+264 | Unclassified | conf=0.0 | 4146409_4146409_20260618162725.jpg
+   text: SMe eeSS SRST SSTTRRTSNRSTEAS ETS S tht bliin hohe! meee ne eee eters eee eee it we teow stron, feepagftwrssayaey Address: H.No-RAJGARN ROAD, PANCH PE
+
+265 | Gas_Bill | conf=0.7 | 4146409_4146409_lms_20260618181055893.jpeg
+   text: 18:09 & all atl & @ 75% SHAHEED SUKHCHAIN DEI DISTRIBUTOR CODE: 41029478 enna HP GAS @| © LUDHIANA.LUDHIANA.PAYAL 1 GAS] GSTIN: O3AELFSOSGGKIZS —Tel:2
+
+266 | Unclassified | conf=0.0 | 4146420_4146420_20260618165143.jpg
+   text: 
+
+267 | Unclassified | conf=0.0 | 4146469_4146469_20260618162704.jpg
+   text: ey, 4199 Beacove §=O7 Bhan WP ANMP C pant TANK am O 2ARADCMT7439H1ZE) | a DY ENG NARMADA Micd Su PN No DE —— (e CAT IIT BL NOS UNIT NOY Ses) NARMADA P
+
+268 | Gas_Bill | conf=0.7 | 4146492_4146492_20260618163857.jpg
+   text: AISHWARYA GAS AGENCY (7 A ‘ /1, LINGOJIGUDA, SAROO f PLOT NO.1-100/1, 5983, 2074928040, 7986220077 emorganey = 92 For Gas Leakage :9 Tax Invoice Consu
+
+269 | Receipt | conf=0.247 | 4146495_4146495_20260618161821.jpg
+   text: 11:25 @© +4 Q@® vous Tall tl GD < Zagid Ankit Lalaram C-48 Balaji Nagar society,India,Balaji Nagar Society, Waghodia Gujarat 39001 9,Nr =-778.22 03 Ap
+
+270 | Receipt | conf=0.7 | 4146559_4146559_20260618162125.jpg
+   text: Payment Receipt Distributor Name: Distributor Code: Transaction Date: Transaction ID: Order ID: Product: Transaction Amount: Consumer Code: Order Stat
+
+271 | Electricity_Bill | conf=0.519 | 4146563_4146563_20260618162110.jpg
+   text: jan: YY 60 ieee ae 4 ae PASCHIMANCHAL VIDYUT VITARAN NIGAM LT ELECTRICITY BILL r Pay your bi]] on] ine at "WWW .UPeNergy, in’ For complaints call on i
+
+272 | Gas_Bill | conf=0.7 | 4146567_4146567_20260618164814.jpg
+   text: GSTIN ; 07BFIPS596501ZB ; Ler pay) 1906 247) ane SAROJ ENTERPRISES (107285) CENTRE, VIKAS PURI, NEW DELHI -110018 ‘Shop No. H-10, 0.0.A, SHOPPING t ; 
+
+273 | Electricity_Bill | conf=0.286 | 4146572_4146572_20260618162203.jpg
+   text: KSB 1912 CUSTOMER CARE 24X7 Demand/Disconnection Notice (As par Reg-122 of Supply Code 2014 KSEBL - GSTIN:32AAECK2277NBZ Pattikad Section-8676 0487-22
+
+274 | Shopping_Bill | conf=0.467 | 4146581_4146581_20260618165716.jpg
+   text: 16:56 HOG - ¢ DOC-20260617-WA0O... PDF reader Billing Cycle Date Statement Number Mr. Aashish Gharsana Gharsana,3str Gharsana Gharsana 335707 Sriganga
+
+275 | Unclassified | conf=0.0 | 4146585_4146585_20260618162450.jpg
+   text: SH KUNDAN LAL SHARMA S/O BABU LAL P NO 112 SURYA NAGAR TONK ROAD food ot Giedamm om Tiften wet Ba faarar ce —RPDEC 25 “TT 25 -JAN 216 FEB-MAR 2026 Pat
+
+276 | Electricity_Bill | conf=0.7 | 4146609_4146609_20260618162446.jpg
+   text: & da 2ae weseten gen aren seréroaren Qwa srweat 2 Te / This electricity bill neither reflects a title nor is to be used as a proof of ownership of any
+
+277 | Unclassified | conf=0.0 | 4146620_4146620_20260618162912.jpg
+   text: e
+
+278 | Unclassified | conf=0.0 | 4146667_4146667_lms_20260618174507325.pdf
+   text: lkmFk fcgkj i‚oj fMLVªhC;w'ku dEiuh fyfeVsM fo|qr fcy çeaMy BIHTA/212 voj&çeaMy BIHTA/2121 ç'kk[kk BIHTA(2)/21212 uke]irk ,oa VsfyQksu la [kkrk la[;k 
+
+279 | Unclassified | conf=0.0 | 4146669_4146669_20260618163038.jpg
+   text: 
+
+280 | Receipt | conf=0.247 | 4146681_4146681_20260618163326.jpg
+   text: TELANGANA TGSPODCL PAYMENT . RECEIPT (ORIGINAL) MAC ID: 80042504069565 DT:28-05-2026 TI:09:26 SEC:15 CAT: 1 iva THIRUPATHI REDDY J Emp ID: 1064171 App
+
+281 | Electricity_Bill | conf=0.519 | 4146684_4146684_20260618163009.jpeg
+   text: aI YOUR'E ape LE 4 \< Ly Goenka Please refer to Tocur SITY BILL FOR id sae Te timing (04262K) (") C E S C fs Q Bill No 47048173010 / oq" conc coataag 
+
+282 | Electricity_Bill | conf=0.286 | 4146730_4146730_20260618164201.jpg
+   text: 9:48 Ba QS te “Ail 86% Last login: Mon, 16 Mar 2026 16:54:10 Welcome ponnalyan, aut Siaiee ome summary siotce Number ' | Add Service No | Please enter
+
+283 | Unclassified | conf=0.0 | 4146750_4146750_20260618163545.jpg
+   text: A site ibe: "G4 Het” tiers aula, = Amana www.dgvel.com aa : 30042000 | 4AABCDB912C1Z3 u40t DGNCL. aaa aiset oi 1860-289-300/19423 JUNJUL,25 eC : ; me 
+
+284 | Unclassified | conf=0.0 | 4146760_4146760_20260618232415.jpg
+   text: Me Aa), we eh ‘ GSIN Ne Acvount Delails SO¥ OE Soak RR No WIS Roads Ave Id ata. & VOSS MR Code SabvIe' ,. KNO #55 3-1 NALLURAHALLI VILL VTE CS DIO Veb
+
+285 | Unclassified | conf=0.0 | 4146762_4146762_20260618165532.jpg
+   text: pe =z = c =
+
+286 | Aadhaar | conf=0.537 | 4146806_4146806_20260618164125.jpg
+   text: ARI PAR Naresh Kumar arn fafay/DOB: 05/12/1984 qea/ MALE Mobile No: 9988855331 3775 6665 5349 VID : 9111 5325 7722 2179
+
+287 | Electricity_Bill | conf=0.286 | 4146812_4146812_20260618164113.jpg
+   text: PEL ANGANA (G@spock (T-ELECTRICIT* BILL Gl UH Nae mines eed UE FUnr20Eb Hil) Nes las EIU: a sees ANITE FIELY ARE AUUOE ¢ 002K eo — APP VERS (2. 2s Hor
+
+288 | PAN | conf=0.55 | 4146824_4146824_lms_20260618174301354.pdf
+   text: BBllaacckk MMoonntthhllyy SSttaatteemmeenntt Vinod Bendre Total Amount Payable: Due Date: Registered Email: ₹1,348.74 22 Jun 2026 bendre218@gmail.com 
+
+289 | Electricity_Bill | conf=0.519 | 4146825_4146825_20260618163813.jpeg
+   text: महाराष्ट्र राज्य विद्युत वितरण कंपनी मर्यादित CIN:U40109MH2005SGC153645 BILL OF SUPPLY.FOR THE MONTH OF BILL NO.(GGN): 000003222298484 ಊತ યાજ :1705616
+
+290 | Telecom_Bill | conf=0.7 | 4146825_4146825_lms_20260619121339525.pdf
+   text: BBllaacckk MMoonntthhllyy SSttaatteemmeenntt Swarali Ganesh Chavan Total Amount Payable: Due Date: Registered Email: ₹2,353.56 3 Jun 2026 swar.life@gm
+
+291 | Electricity_Bill | conf=0.519 | 4146825_4146825_lms_20260619122441159.pdf
+   text: 170561629393 170561629393 BILL OF SUPPLY FOR THE MONTH OF - ²îõÆî-2026 CB 6.3.6 EB BILL NO.(GGN): 000003376335997 GSTIN:27AAECM2933K1ZB ¬¬îîèîèîÙÙ´´øø
+
+292 | Unclassified | conf=0.0 | 4146827_4146827_20260618164950.jpg
+   text: 
+
+293 | Electricity_Bill | conf=0.7 | 4146845_4146845_20260618164114.jpg
+   text: 17:11 © wll TH ull ¢ € 154346627.pdf Q & : BSEGS Ont OZ Bestitnan reverted Play Store / App Store Bill of Supply for Electricity Name Mr. DHEERAJ KUMA
+
+294 | Unclassified | conf=0.0 | 4146854_4146854_20260619123613.jpg
+   text: 
+
+295 | Gas_Bill | conf=0.519 | 4146886_4146886_20260618164536.jpg
+   text: 2 Indianoit _ Nan “AS AGENCY (CHENNAD (0000117493) SF ws 10/34 LAI, GANAPAT VALAS ANNA SA ATHY NAGAR. 9087 “IVRS : SARAVAKKAMCH IR Al - 600 087, VALAS
+
+296 | PAN | conf=0.55 | 4146896_4146896_20260618165553.jpg
+   text: _ RP-Sanjiv Goenka ial? i aa i 4): Group (A Dis tribution Fr rH hisee of Jd CIN: Uag call; ee PAN: AABCW2481P Helpline 0141-353 sieie 9773004400! foe 
+
+297 | PAN | conf=0.55 | 4146923_4146923_20260618164713.jpg
+   text: € Gh Q “6 : Short on time? Try Generative summary 7459553013141725184 PDF Pairtel Bharti Airtel Limited payment receipt Thank you for choosing airtel 
+
+298 | Electricity_Bill | conf=0.7 | 4146943_4146943_20260618164819.jpg
+   text: Bill of Supply for Electricity Due Date (27 ff). 09-11-2023 Mr. S P SINGH Sanctioned Load — ; 4.00 (kW) @ Address « C300 DDA SLUM FLAT KAI KAH NEW Con
+
+299 | Electricity_Bill | conf=0.7 | 4146943_4146943_20260618164826.jpg
+   text: Bill of Supply for Electricity Due Date (27 ff). 09-11-2023 Mr. S P SINGH Sanctioned Load — ; 4.00 (kW) @ Address « C300 DDA SLUM FLAT KAI KAH NEW Con
+
+300 | Electricity_Bill | conf=0.7 | 4146943_4146943_20260618164829.jpg
+   text: Bill of Supply for Electricity Due Date (27 ff). 09-11-2023 Mr. S P SINGH Sanctioned Load — ; 4.00 (kW) @ Address « C300 DDA SLUM FLAT KAI KAH NEW Con
+
+301 | Electricity_Bill | conf=0.7 | 4146943_4146943_20260618164846.jpg
+   text: Bill of Supply for Electricity Due Date (27 ff). 09-11-2023 Mr. S P SINGH Sanctioned Load — ; 4.00 (kW) @ Address « C300 DDA SLUM FLAT KAI KAH NEW Con
+
+302 | Electricity_Bill | conf=0.7 | 4146943_4146943_20260618164937.jpg
+   text: Bill of Supply for Electricity Due Date (27 ff). 09-11-2023 Mr. S P SINGH Sanctioned Load — ; 4.00 (kW) @ Address « C300 DDA SLUM FLAT KAI KAH NEW Con
+
+303 | Electricity_Bill | conf=0.7 | 4146943_4146943_20260618164959.jpg
+   text: Bill of Supply for Electricity Due Date (27 ff). 09-11-2023 Mr. S P SINGH Sanctioned Load — ; 4.00 (kW) @ Address « C300 DDA SLUM FLAT KAI KAH NEW Con
+
+304 | Telecom_Bill | conf=0.7 | 4146943_4146943_lms_20260619104352735.pdf
+   text: POSTPAID MONTHLY STATEMENT Mr. Puneet Singh Your Plan: Infinity Family 699 Plan House No-16/1214 Budh Bazar Road,Ratiya StaTteomtaeln At mDoatuen:2t 7
+
+305 | PAN | conf=0.55 | 4146943_4146943_lms_20260619104430468.pdf
+   text: Bharti Airtel Limited payment receipt Thank you for choosing airtel service. Here is the payment receipt. Receipt No. 7464199962013851648 Customer Nam
+
+306 | Vehicle_RC | conf=0.7 | 4147024_4147024_20260618165941.jpg
+   text: REG.DATE CHASSIS.NO ENGINE.NO MFR OWNERNAME : S/W/D OF ADDRESS MODEL BODY MFGDATE FUEL REG/FC UPTO: REG NO : KA09JT4455 08-07-2024 O.SL.NO: 1 ME4JC85H
+
+307 | Unclassified | conf=0.0 | 4147048_4147048_20260618170050.jpg
+   text: 7s) < Vehicle search Vehicle Number TNO7BL6843 Owner Name Petey M Registering Authority ARANTHANGI UO, Tamil Nadu Vehicle Class Motor Car(LMV) Fuel Ty
+
+308 | Salary_Slip | conf=0.55 | 4147087_4147087_20260618172325.jpg
+   text: Friday, 5 Jun + 5:41pm Your A/C XXXXX159371 has credit for BY SALARY of Rs 12,351.00 on 05/06/26. Avi Bal Rs 15,296.63.-SBI 5:41 pm
+
+309 | Unclassified | conf=0.0 | 4147124_4147124_20260618170351.jpg
+   text: =. ’ baal “ , 90000000000 C0eesee ooo: cosceee PO CO°NCO OOO OOOO
+
+310 | Invoice | conf=0.261 | 4147154_4147154_20260618170609.jpg
+   text: € 10101017011910 May. Black Monthly Statement Pravakar Maharana Total Amount Payable: Due Date %824.82 22 May 2026 pravakarmaharana62@gmail.com 898453
+
+311 | Electricity_Bill | conf=0.286 | 4147159_4147159_20260618170159.jpg
+   text: 5:01 €O© Xf 2.1! EED Tamil Nadu Power (TNPDCL) %3,182 © Completed 30 Apr 2026, 11:33am Bill date Due date Apr 13, 2026 May 4, 2026 Bill number Bill pe
+
+312 | Unclassified | conf=0.0 | 4147186_4147186_20260618171709.jpg
+   text: 30 Apr, 8:13am Payment to Mukesh ¥9,000 @ Paid - 30 Apr > 30 May, 4:21pm Payment to Mukesh ¥9,000 @ Paid - 30 May > Payment to Mukesh FQN [i Add a cap
+
+313 | Electricity_Bill | conf=0.7 | 4147246_4147246_20260618171446.png
+   text: 17:13 < Files 14-BILL No-9835421... 288 5G 53 v PURVANCHAL VIDYUT VITRAN NIGAM LIMITED © ft ' f fi 8010968292 rf q o fag ats / Electricity Bill ‘aqage
+
+314 | Electricity_Bill | conf=0.286 | 4147279_4147279_20260618171128.png
+   text: 1:35 @€@®@a4 BILLPRINT_23140833.... < sravs ats: 2116310 sTaNs ara a oat Voy LTE 4G¢ < aa erat sh erent a. : 180-180-6507 artis wet a,: 1800-180-1607 
+
+315 | Electricity_Bill | conf=0.286 | 4147290_4147290_20260618171237.jpg
+   text: 3:37 ° SQ 42 46 all 71% © @ CESC Kolkata - West Bengal CEsC (Calcutta Electric Supply Corp... 02001167317 Customer Name : MD ALAUDDIN Bill Number > 02
+
+316 | Electricity_Bill | conf=0.286 | 4147290_4147290_20260618171333.jpg
+   text: 3:37 ° SQ 42 46 all 71% © @ CESC Kolkata - West Bengal CEsC (Calcutta Electric Supply Corp... 02001167317 Customer Name : MD ALAUDDIN Bill Number > 02
+
+317 | Unclassified | conf=0.0 | 4147311_4147311_20260618172319.jpg
+   text: 5:16 - 156 8 Ga ici] CG 4 <» Lakshadweep Electricity (Powerlak) 1,347 @ Completed 10 May 2026, 3:31pm Bill date Due date Apr 30, 2026 May 25, 2026 Bil
+
+318 | Bank_Statement | conf=0.293 | 4147328_4147328_20260618171616.jpg
+   text: cS ata Svgia er Sul abs MGVCL |e! snp la Ava div sy levis MEVEM POO ate. La Pe Wen fata Ud «Hel 5 4 ed ee 3 ' — soa b Laty ines el cork, CAM UAO1N2G O
+
+319 | Hotel_Bill | conf=0.233 | 4147340_4147340_20260618171653.jpg
+   text: ETAIL INVOICE R GRAND RESTAURANT 6/ 153 Take Away 4 eed Hotel Bill No.: 15690 a A TE Qty. Price Amount Ken Biryani 1 580.00 580,00 SubTotal 580.00 NS 
+
+320 | Bank_Statement | conf=0.526 | 4147355_4147355_20260618171623.png
+   text: © & @%...4 467 < 08:16 @ € AccountState. STATEMENT OF ACCOUNT Mr. Nand Kishore Shrivastav DURGA KUND,NEAR SAKET MANDAP VARANASI shrinkishore @ gmail.c
+
+321 | Certificate | conf=0.7 | 4147374_4147374_20260618173315.jpg
+   text: INDIA NON JUDICIAL Government of Uttarakhand TSN) dean elitr adele e-Stamp Certificate tssved Date : O4-Aug-2020 11:92 AM ae : Unique Doc. Reference _
+
+322 | Unclassified | conf=0.0 | 4147411_4147411_20260618171956.jpg
+   text: 
+
+323 | Bank_Statement | conf=0.293 | 4147476_4147476_20260618172420.jpg
+   text: GB बैंक ऑफ़ बड़ौदा Bank of Baroda Account Balance Balance For Savings Account ending with 2475 is * Available Balance: ₹ 1.50/- * Effective Balance: ₹
+
+324 | Unclassified | conf=0.0 | 4147523_4147523_20260618174157.jpg
+   text: 
+
+325 | Unclassified | conf=0.0 | 4147540_4147540_20260618173013.jpg
+   text: 
+
+326 | Unclassified | conf=0.0 | 4147573_4147573_20260618173602.jpg
+   text: nop NO: AE Tol: 2308 nrougn Wn SAIKPB7010K1zF GST NO 2986 (xy inetespe
+
+327 | Receipt | conf=0.481 | 4147586_4147586_20260618173339.17
+   text: JioFiber bill Amount paid Rs.470.82 Based on this email Correct? iw) cy notifications_jiofiber © «4 16 May tome v Dear Customer, Recharge of Rs.470.82
+
+328 | Unclassified | conf=0.0 | 4147608_4147608_20260618173807.jpg
+   text: 
+
+329 | Receipt | conf=0.247 | 4147615_4147615_20260618173513.jpg
+   text: GSTIN No. : O7AADCE9043K1ZF RISTIC CONVERGENCE SERVICES (OPC) PVT. LTD. A Unit of Excitel Broadband Pvt. Ltd. excite] FUTU oa anch Office Address : SC
+
+330 | Electricity_Bill | conf=0.286 | 4147632_4147632_20260618173858.jpg
+   text: dredbolee,0 Dib,2 dove Oro ScbaF Det / ELECTRICITY BILL GSIN No: 29AACCC6636P 121 PAN . AACCCO636P. \e90* 90% Joal,/ AR No CPVL25674 and Moa§./Acc Id 
+
+331 | Unclassified | conf=0.0 | 4147655_4147655_20260618181548.jpg
+   text: 
+
+332 | Receipt | conf=0.481 | 4147663_4147663_20260618173755.jpg
+   text: 8.79 5G+ 4:28 [¥| + KB/s NR | C+ Payment Successful 18 June 2026 at 04:28 PM SHIVAMMA paytm.s1c7h20@pty View Details < Share Receipt Ad
+
+333 | Electricity_Bill | conf=0.7 | 4147669_4147669_20260618174118.jpg
+   text: (aeaas, Ae Ma, Wala. 982, ae AMI, Fema, Fas -vo0 002 Electricity Bill for Month of May 2026 Bill For ;  May-2026 Date of Bill: 04/05/2026 Invoice No. 
+
+334 | Electricity_Bill | conf=0.7 | 4147714_4147714_20260618175021.jpg
+   text: BNI x RP-Sanjiv Goenka f IK Group Pleaso rofer to ot 51010030001 / 05255 51000024902 Owing Legacies on SRUINDRAJIT CHATTERJEE LTAGORE ROAD MITeo 7.73 
+
+335 | PAN | conf=0.55 | 4147737_4147737_20260618175059.jpg
+   text: 5:44 < 7463829541588856... Bharti Airtel Limited payment receipt Thank you for choosing airtel service. Here is the payment receipt. f airtel Receipt 
+
+336 | Electricity_Bill | conf=0.7 | 4147744_4147744_lms_20260619132439246.pdf
+   text: TAMILNADU POWER DISTRIBUTION CORPORATION LIMITED Registered Office : No:144, NPKRR Maaligai, Anna Salai, Chennai - 600 002 Tax Invoice for LT Current 
+
+337 | Unclassified | conf=0.0 | 4147767_4147767_20260618181014.jpg
+   text: 
+
+338 | Electricity_Bill | conf=0.519 | 4147803_4147803_20260618175041.jpeg
+   text: B COOK FOOD. SERVE LOVE. MAHANAGAR GAS LIMITED (A JOINT VENTURE OF BPCL & GAIL (I) LTD.) CIN: L40200MH1995PLC094844 Registered Office: 5th Floor, Make
+
+339 | Unclassified | conf=0.0 | 4147835_4147835_20260618181019.jpg
+   text: 
+
+340 | Electricity_Bill | conf=0.7 | 4147839_4147839_20260618181226.jpg
+   text: 4x वीज पुरवठा देयक महावितरण BILL OF SUPPLY FOR THE MONTH OF - जुन-2026 BILL NO.(GGN): 000003382822256 ग्राहक क्रमांक: 000330271574 'मोबाईल/ईमेल 80௦000
+
+341 | Aadhaar | conf=0.7 | 4147844_4147844_20260618175609.jpg
+   text: oTgT FTA Fi Atul Kumar Singh Saersyx / DOB : 20/04/1999 363 / MALE : 5269 7096 348° . 4 23/09/2013
+
+342 | Aadhaar | conf=0.303 | 4147857_4147857_20260618181719.jpg
+   text: "౨:11 | ; कः अन्तर्गत जारी.. उत्तर प्रदेश शासन कार्यालय उप जिलाधिकारी द्वारा प्रदत्त सामान्य निवास प्रमाण पत्र जिला गौतम बुद नगर तहसील गौतम बुद्ध नगर 
+
+343 | Telecom_Bill | conf=0.233 | 4147877_4147877_20260618175752.jpg
+   text: 10:53 900 < Incident ID Operation Categorisation Tier 3 Site Impact Circle City RSU TT Reported Date Summary Node Name ERT Time Remedy UP Time Affecte
+
+344 | Receipt | conf=0.247 | 4147891_4147891_20260618175818.jpg
+   text: Hel : a 5650 00} rate 5660.00 App for UPI Payment 4-2026 at Fear eae Fre, fey ae} Orerdes INDIA’s BIFACIAL § I LEADING 4 AR PANEL MANUEAS APPROVED py 
+
+345 | Unclassified | conf=0.0 | 4147917_4147917_20260618180105.jpg
+   text: Te hans Pyle andl g 20/6 hs ie CYoss Maras shed a th Pon Boh ie yi os hy ck 2 Os > oa f a
+
+346 | Unclassified | conf=0.0 | 4147957_4147957_20260618180215.jpg
+   text: VOLTA IIIS a Electricity HILL NO 5207006 260U0047M8734 OT L0-US uty HW 46 OITV: UED UAL A SUB DIV. SDU KHUN TA SEC? ESO HADASSAH SC. NO b2ee U1 1682 A
+
+347 | Unclassified | conf=0.0 | 4147968_4147968_20260618180003.jpg
+   text: 
+
+348 | Unclassified | conf=0.0 | 4147989_4147989_20260618190311.jpg
+   text: Tae TS PaRy ec. wane es sccrpemeenemetiemeaicmiemienn RUPEES | ap t TAS ET PETE a fe Bee eT smar, wae A— 207. a1e—1. wae a ta, Teast Heike Vs ATI AH N
+
+349 | Driving_License | conf=0.533 | 4148003_4148003_20260618180326.jpg
+   text: 0.1KB/s Zo 63 at! Gd NAME License No. Authorization to Drive Date of Issue DOB S/W/D BLOOD GROUP Date of Expiry Permanent Address Present Address Tap 
+
+350 | Unclassified | conf=0.0 | 4148023_4148023_20260618180549.jpg
+   text: 
+
+351 | Unclassified | conf=0.0 | 4148045_4148045_20260618182711.jpg
+   text: 5510260405329 5871935 ‘SANKUNNY N P- MAMPADATHU,MAMPUZ HAKAR DOMESTIC Mawasoicornjes: RE. 2955 ImMVaMe Rs. 1831.00 (BBPS2) aes dt:24-02-2026 é y a ert
+
+352 | Electricity_Bill | conf=0.519 | 4148123_4148123_20260618183237.jpg
+   text: jhe Bill Payment Successful 01:44 PM on 05 May 2026 Electricity bill paid e West Bengal Electricity 7965 (WBSEDCL) - Bill Payment 212356183 (=) _ Bill
+
+353 | Electricity_Bill | conf=0.7 | 4148186_4148186_20260618182811.jpeg
+   text: | Ialoatie a Theta aie Dt TaeeoCL SP LT-ELECTRICITY BILL-cum NOTICE oo @ S866 bb us 7. = Dt 04 799/20p6 Time: 10:55 B11) No:e7a, ERD: AZAMABAD (004) S
+
+354 | Electricity_Bill | conf=0.286 | 4148268_4148268_20260618220847.jpg
+   text: a WRSFDIL QUARTERLY ELECTRICITY SPOT BILL oo — oe oe Oe eS OO a ee ey ae me a SO he me can me Om eo ae Se a ee oe ake ee ne ee BEWARE OF FRM LEN! SMS/
+
+355 | Electricity_Bill | conf=0.519 | 4148304_4148304_20260618183437.jpg
+   text: | SOLAR AGREEMENT DATE 17-06-2025 1 न क्रम 58638 सुरक्षा ठेव जमा (જી 1035517 मार्ग-क्रम/डि. ટી. सी. :2/21/7160/0520/4684164 रिडिंग दिनांक 09-05-2026 च
+
+356 | Unclassified | conf=0.0 | 4148325_4148325_20260618185329.jpg
+   text: Sogn eet ame 3,49 fan-y ft spri oiIvision « aggg/SANGHV! SUB-ON/PINER DT | 90W.T | Res 1-Phase 1024630201 saan s1nne242/tro" rea AMA6S 108 ee ge ora, 
+
+357 | Aadhaar | conf=0.55 | 4148328_4148328_20260618183210.jpeg
+   text: Mr. Rushikesh Sadanand Hariyan 6/607 Vighanesh Co-op Hsg Rangari Bori Chawl Jacob Circle Sane Guryji Marg Mumbai West Mumbai Maharashtra India 400011 
+
+358 | Gas_Bill | conf=0.7 | 4148378_4148378_20260618183304.jpg
+   text: Tax Invoice CUSTOMER DETAILS LPG ID: 2 9110 5443 0003 3507 é ORDER DETAILS Order No: 970380 Consumer Number: [esta Consumer Name: | RAJESWARI Order Re
+
+359 | Aadhaar | conf=0.55 | 4148403_4148403_20260618183126.png
+   text: € DOC-20260616-WA0000 Mrs. Ippili Kalyani 392 Bathupuram 00 Registered Mobile : +919346342414 Bathupuram Srikakulam Andhra Pradesh India 532219 / Vv J
+
+360 | Electricity_Bill | conf=0.286 | 4148414_4148414_20260618190520.jpg
+   text: ve oi na a von wf! " i Bia ho iz dash Le ae 45211130168 05 NOMESTIC (A) OS. 14 sue CAL:O PH =! ‘WH ‘WAH 0 OLARKWH 0.0 0 ILD MIR KWH 0 LD MIR KVAH 0 BI
+
+361 | Electricity_Bill | conf=0.7 | 4148431_4148431_20260618183558.jpg
+   text: | GIST परवठा Gach | 5 i ৮ ಭದ್ರ ಚುರ টা ডে ও v 688129 रण BILL OF SUPPLY FOR THE MONTH ౧౮ - आगस्ट-2025 मर्यादित 6Q68B83008776552 File No 41/400-D পালন A 
+
+362 | Electricity_Bill | conf=0.286 | 4148449_4148449_lms_20260619105050469.jpeg
+   text: 1 4 ae Days AHWo BoSBA YQOMHS & hy zat Dex / ELECTRICITY BILL GSTN No: 29AACCB1412G125 0/0. AEE(Ele.) E9-BANASWADI Account Details 0% cory ee pa oat a
+
+363 | PAN | conf=0.55 | 4148449_4148449_lms_20260619105139238.pdf
+   text: Black Monthly Statement Bala Ram Mahanthi Vidya Sagar Total Amount Payable: Due Date: Registered Email: ₹1,137.53 13 May 2026 vidya.sagar.409@gmail.co
+
+364 | Unclassified | conf=0.0 | 4148454_4148454_20260618184649.jpg
+   text: TtLA ANA 1TGaPoG! heLectmony mie ( tor uMnorne® wm noes) HOWL KO TARANAGAR Consumer Detalle No 11012 06499 USC No. 111804016 OLHILINGAMPALLY Name M/S 
+
+365 | Unclassified | conf=0.0 | 4148461_4148461_20260618184735.jpg
+   text: 
+
+366 | Government_Challan | conf=0.233 | 4148471_4148471_20260618183914.jpg
+   text: © Diet [ONAL INSITUTIONS) & Affiliated to JNTUK, Kakinada) SAS 18001:2007 Certified Institute Dadi Institute of Engineering & Technology (A UNIT OF SA
+
+367 | Electricity_Bill | conf=0.519 | 4148512_4148512_20260618184827.jpg
+   text: 12:06 vl Bl €&B < Electric bill S$ QQ =} Generative summary Continue xX Generative Al User Guidelines. QO WERKEDIL Lt QUARTERLY ELECTRICITY SPOT BILL 
+
+368 | Bank_Statement | conf=0.526 | 4148526_4148526_20260618184340.jpeg
+   text: ec pli ya Ty G i} 4 ap fee Hrvagqpare a | ) at B AMAAH BMT Hrearere Hay spiral Alot La \ CAH BBD GED HE WS. GAIANAN IMAGING PRINT SOLUTIONS CWO \y G9 
+
+369 | Electricity_Bill | conf=0.7 | 4148529_4148529_20260618190030.jpg
+   text: Consumer Number (CA No.): 9000 0108 0130 Name: Address :B 3, PANCHAGANGA RAHIVASI SEVA SANGH , NARESH KENI COMPOUND NEW LINK ROAD, DAANUCARSWAD), NR L
+
+370 | Aadhaar | conf=0.303 | 4148530_4148530_lms_20260618225415272.png
+   text: PaperLess Xml Report Aadhaar XML Details : Reference Id 958efa356ac24808a5 11666cbe79e040 Name Bharat Meena Dob 24-05-1989 Care Of C/O: Bairulal Meena
+
+371 | Electricity_Bill | conf=0.519 | 4148554_4148554_20260618185133.jpg
+   text: C= BR saan fy aor pin ferfres 3 ty) Ered de FSi. | eae GSTIN . oBAACCABSO2E1ZP, HSN CODE: 2716 v NH ULI) 109RJ2009SGC91642 BILL OF SUPPLY 9b728723(9ad
+
+372 | Unclassified | conf=0.0 | 4148574_4148574_20260618185520.jpg
+   text: 
+
+373 | Bank_Statement | conf=0.293 | 4148595_4148595_20260618190615.jpg
+   text: EMERGENCY GPAISA : >bsite/App Link for loan payments. Do not make direct ba DOCUMENTS UPLOAD Lets users upload and save documents securely for verific
+
+374 | Electricity_Bill | conf=0.519 | 4148625_4148625_20260618185426.jpg
+   text: beyond the due date. For L&MV agriculture ch rate will be nil for the first 3 consumers Su months of dgay and thereafter shall be 1% per month a ns Re
+
+375 | Aadhaar | conf=0.55 | 4148646_4148646_20260618185750.jpg
+   text: Caen, “i wb ORE Foes: Raecased soy Erecimem Na Te Ber oxen Boca Data OO Stenyar Cate Diarscterins Matumuctin Garjam Cxtiche - 7e1 028 SAABRON AD ORM L
+
+376 | Aadhaar | conf=0.303 | 4148647_4148647_20260618191447.jpg
+   text: (यह बिल केवल सामान्य खपत के लिए है - पेनाल्टी / सतर्कता इकाई से संबंधित वसूली हेतु पृथक फॉर्म निर्धारित है) छत्तीसगढ़ स्टेट पॉवर डिस्ट्रीब्यूशन कंपनी 
+
+377 | Unclassified | conf=0.0 | 4148661_4148661_20260618185552.jpg
+   text: 2:20 © RL wail wil S G4 € Withdrawal Details {> -$331.00 Pending Withdrawal Bank Bank of Baroda Order Number 1TTX2020260615607148 [) Creation Time 03:
+
+378 | Unclassified | conf=0.0 | 4148676_4148676_20260618185841.jpg
+   text: //Z6006186 ‘01 4 IY 3) qPABg bb 'O eatly jUaliAed BIUPApY INANd
+
+379 | Unclassified | conf=0.0 | 4148676_4148676_20260618190030.jpg
+   text: //Z6006186 ‘01 4 IY 3) qPABg bb 'O eatly jUaliAed BIUPApY INANd
+
+380 | Unclassified | conf=0.0 | 4148714_4148714_20260618220401.jpg
+   text: 2026/6/11 21:10
+
+381 | Certificate | conf=0.7 | 4148773_4148773_20260618190653.jpg
+   text: INDIA NON JUDICIAL Government of Karnataka aaa See o-Stamp IN-KA27214073946047X 09-May-2025 03;48 PM NONAGG (FI)/ kacrsfl08/ KORAMANGALA11/ KA-JY Cert
+
+382 | Gas_Bill | conf=0.519 | 4148800_4148800_20260618190458.jpg
+   text: Sito ly gd Prat ePlerigi.)! PhP eR ‘ tf » tif r us OA te hy MSC ETET CEN 112) : mit EP ingiangil es MGs gella, Au aia viade, wiv wl Dem We, SUr1ya, MA
+
+383 | Gas_Bill | conf=0.7 | 4148801_4148801_20260618192031.jpg
+   text: AG Mtel : all E © D c © s o — = E a ise) ne N = ai c S 5 oO - < HP ANYTIME 24x7 Consumer Name __: ANKITA ARUN BHAGAT Consumer No. : 692642 LPD ID : 2 
+
+384 | Electricity_Bill | conf=0.7 | 4148814_4148814_20260618191014.jpg
+   text: 32/28, 12:53 PM ౮7 ౬8॥ # है. महा वितरण महाराष्ट्र स्टेट इलेक्ट्रिसिटी डिस्ट्रीब्यूशन कंपनी लि. ૦૨૦૦ கனா வேலை ૦-૦ வவ वीज पुरवठा देयक माहे: ೯೯೫-2025 Web
+
+385 | Electricity_Bill | conf=0.7 | 4148820_4148820_20260618190827.jpg
+   text: Ye en wen -«@ e FRO WALK A \rewas ay Ser VASANTHAM™ fie Arere ?7e0411 SC No. 2804 21591 “26 7 - SOO 4: 455 USC No. 101987250 Nerme: T SHANKAR Ador: 10
+
+386 | Electricity_Bill | conf=0.7 | 4148826_4148826_20260618215625.jpg
+   text: KERALA STATE ELECTRICITY BOARD LIMITED DEMAND CUM DISCONNECTION NOTICE (As per Regulation 122 & 123 of Kerala Electricity Supply Code 2014) {Section ]
+
+387 | Gas_Bill | conf=0.7 | 4148838_4148838_20260618191645.jpg
+   text: $i De Ne 56* sul Y <_ Invoice (1) (1).pdf BONGAON DEBARNAB INDANE a (0000279006) re BONGAON DEBARNAB INDANE , Address: VILL - KALUPUR (ASANNAGAR),, P.
+
+388 | Unclassified | conf=0.0 | 4148880_4148880_20260618191106.jpg
+   text: cis (Bresib ww Z1a1Daar) sete 8 SoC, Bapsucrinevrmoeme - 600 Goi ¢ 224470, 227568 ( 2 Biset soos Bie, ) 1 DOMED HEPC UNIensemeor Heriiigs Ceoncnermiie
+
+389 | Unclassified | conf=0.0 | 4148881_4148881_20260618191445.jpg
+   text: 
+
+390 | Electricity_Bill | conf=0.286 | 4148905_4148905_20260618191259.jpg
+   text: p os son enemy age or Mack Latte par oan it aa Nowe doh) Ved bie eT ELECTRICITY BILL wort! a} Om Oe ACCU TAT 20125 PSTN No; ROAACCETA 0b AEE(Cl,) SO-B
+
+391 | Electricity_Bill | conf=0.7 | 4148910_4148910_20260618191533.jpg
+   text: 1:11 ue YO (G2 56 cul GP 4 80% OQ 2 bps.dgvel.co.in/BillD + & i: DAKSHIN GUJARAT ViJ COMPANY LIMITED ADDRESS : "Urja Sadan’ Nana Varachha Road, Kapoda
+
+392 | Unclassified | conf=0.0 | 4148924_4148924_20260618191632.jpg
+   text: @mbujq Marketing Maheshwar Kutir, Flat No. 203, Rajendra Nagar, Road No- 12, Patna - 800016 Mob.: 9308289444, 5979926566 GSTIN : 1OADAPAg861A12ZF Date
+
+393 | Unclassified | conf=0.0 | 4148928_4148928_20260618191510.jpg
+   text: @ wentty wih eeet gate aa > =
+
+394 | Telecom_Bill | conf=0.467 | 4148932_4148932_20260618191803.jpg
+   text: pl for the Recipient) Airtel Shop no 8 rudra telecom ganesh apartment taran talav Name: Naresh Bharat jorvar rd nashik rd nashik as apartment near kha
+
+395 | Electricity_Bill | conf=0.286 | 4148967_4148967_20260618192231.jpg
+   text: . = Vo 2.70 5G | 5G+ 7:22 = NR2 ke/s -e00D oath <* Paid Successfully Share Help Amount 25,311.67 @ Rupees Five Thousand Three Hundred Eleven and Sixty
+
+396 | PAN | conf=0.55 | 4148970_4148970_lms_20260619113103775.pdf
+   text: LEAVE AND LICENSE AGREEMENT Particulars Amount Paid GRN/Transaction Id Date Stamp Duty Rs. 349.50/- MH006541557202526P 02/08/2025 DHC Rs. 300/- 082502
+
+397 | Electricity_Bill | conf=0.519 | 4148970_4148970_lms_20260619113300616.pdf
+   text: 170520208308 170520208308 BILL OF SUPPLY FOR THE MONTH OF - ²îõÆî-2026 CB 6.3.6 EB BILL NO.(GGN): 000003381919236 GSTIN:27AAECM2933K1ZB ¬¬îîèîèîÙÙ´´øø
+
+398 | Gas_Bill | conf=0.7 | 4148971_4148971_20260618192712.png
+   text: OrderHistory JAYDEV GAS DISTRIBUTOR CODE : 41027516 ‘Address ‘SAMANTRAYPUR LEWIS ROAD BHUBANESWAR.KHURDA.BHUBANESWAR iS ‘your friendly gas HPANYTIME 8
+
+399 | Electricity_Bill | conf=0.7 | 4148987_4148987_20260618192521.png
+   text: 12:57 < Files < © FSC Search v TGSPDCL ELECTRICITY BILL-CUM NOTICE DT: 10-08-2024 Bill No: ERO : KANDUKUR(31) SEC : PAHADISHARIFF SC No. : 2741 05376 
+
+400 | Electricity_Bill | conf=0.519 | 4148998_4148998_20260618194359.jpg
+   text: BoriwWow Icy, Iduvew Bodo Yabebe a), af dex / ELECTRICITY BILL a ie GSIN No: 29AACCB1412G125 eee O/0.AEE(Ele.) $3-AUSTIN TOWN hag - Account Details Ca
+
+401 | Unclassified | conf=0.0 | 4149007_4149007_20260618192429.jpg
+   text: 
+
+402 | Unclassified | conf=0.0 | 4149033_4149033_20260618192731.jpg
+   text: ( etl SSile lel 2G : aa a (Rei land Eh gle Oxy (ord eer : Po oe ee ( -Bhy & Shee iz \z
+
+403 | Unclassified | conf=0.0 | 4149033_4149033_20260618192744.jpg
+   text: ( etl SSile lel 2G : aa a (Rei land Eh gle Oxy (ord eer : Po oe ee ( -Bhy & Shee iz \z
+
+404 | Unclassified | conf=0.0 | 4149033_4149033_20260618192953.jpg
+   text: ( etl SSile lel 2G : aa a (Rei land Eh gle Oxy (ord eer : Po oe ee ( -Bhy & Shee iz \z
+
+405 | Gas_Bill | conf=0.7 | 4149207_4149207_20260618193520.jpg
+   text: par ASHIAWAD,, pANCHAMRUT OP ane TT () , D |) A) we d, HP GAS ©& “oe Qiu tenis Whntsort Bookinw N° TIME BPANYTIME BBBBB2IGSE SIDDHANT MARUTL KRUDHARE 
+
+406 | Invoice | conf=0.7 | 4149229_4149229_20260618194234.jpg
+   text: Tae TAX INVOICE-CUM-RECEIPT ailTel'sHiSmeinternet RailTel Corporation of India Limited. GSTIN :08AABCR7176C1ZD PAN — : AABCR7I76C RailTel Corporation 
+
+407 | Shopping_Bill | conf=0.233 | 4149292_4149292_20260618194237.heic
+   text: G/4 ty : Gar rn aa RAR AY’ Bill No ‘2500442 ber te Aged Peri ih Sriog *01/01/20 Unique { | 126 To 31 FLAT No :¢/36 et (NatbleArana 615,00 Due D ate:31
+
+408 | Shopping_Bill | conf=0.233 | 4149292_4149292_20260618194243.heic
+   text: G/4 ty : Gar rn aa RAR AY’ Bill No ‘2500442 ber te Aged Peri ih Sriog *01/01/20 Unique { | 126 To 31 FLAT No :¢/36 et (NatbleArana 615,00 Due D ate:31
+
+409 | Electricity_Bill | conf=0.286 | 4149300_4149300_20260618200239.jpeg
+   text: A Electricity Bill Name Riku Mehta Consumer 170683862803 Number Billing Unit 4634 - HINJAWADI SUB-DN. PC 8 all Consumption 218 units Meter Status NORM
+
+410 | Electricity_Bill | conf=0.286 | 4149402_4149402_20260618195107.jpg
+   text: 320. @ Ot We Govendhappa Just. now >» Do §2Pi4at4 2745797000 14001057 ctw & Oded MA Code D DR VIX Name and Address eaos /‘Tariil LT3A {5KW+0HP sho. De
+
+411 | Gas_Bill | conf=0.286 | 4149405_4149405_20260618194907.jpg
+   text: Gr uha syothi ' Bill * CAKEERABAD MANNAPUR ODE: 0027 SATHHAR Mobile No Email 10: SD AVAILABLE: 100 Customer Charges Electricity duty Interest on ED Su
+
+412 | Unclassified | conf=0.0 | 4149431_4149431_20260618195013.jpg
+   text: OGL SUT C DOOFFUt 1d ‘GVEVSIGAR LON, <ddO FWLNIO WIND py ee ONEDY SV9 Fava,
+
+413 | Service_Receipt | conf=0.467 | 4149433_4149433_20260618195228.jpg
+   text: 9-2-2026 JOB SEQUENCE No: 559.55 | Order No (ak. a ‘, ee TB23260JBM IMEI lemzo260207000 260 J78M BIW Part Number “0101AAFO2840ND* jae swerve; TELE EAU
+
+414 | Unclassified | conf=0.0 | 4149435_4149435_20260618195404.jpg
+   text: 
+
+415 | Unclassified | conf=0.0 | 4149452_4149452_20260618195022.jpg
+   text: Tn ae 4) oeRev 5) ees Peis , emeabe ls es ~ \6000 — 21,000 ae ~ 6905. =7 10.282 - ooo > Gx —_> Joenon —y|2080~ sa IO) 7 Jo.000 —7 1300877 —
+
+416 | Unclassified | conf=0.0 | 4149476_4149476_20260618195145.jpg
+   text: ee - ok yueqs utehe sn qtsta eseetd non (ygt) T0FFO sserdxg ‘T aed ‘zo Lsos 8b BS S'2d LSOHoO ‘8s0T 90386 Oz0T- :qunoostd ‘e089 :TeIOL Gng AVS Tez7OL 
+
+417 | Unclassified | conf=0.0 | 4149511_4149511_20260618195652.jpg
+   text: 
+
+418 | Gas_Bill | conf=0.519 | 4149516_4149516_20260619120704.jpg
+   text: GEN 9.30 a.m, to 5 p.m. brent a, , BOOKING DIAL} Bug #4 | g 4 aes BOOKING TYPE LPG & SEND TO we 4 aa <2 = mina re w REVATHI x FOR SM ion Road, Hafeezp
+
+419 | Unclassified | conf=0.0 | 4149519_4149519_20260618195539.jpg
+   text: arnoven by ad
+
+420 | Unclassified | conf=0.0 | 4149609_4149609_20260618201059.jpg
+   text: 2026-2027 FEE QUOTE CLASS : ist STD (CHRYSALIS) NOTES & BOOKS, UNIFORM, SPORTS UNIFORM(2SET), BAG, LUNCH BAG, SHOE(2SET), SOCKS(SSET), ID CARD, DIARY,
+
+421 | Unclassified | conf=0.0 | 4149637_4149637_20260618200642.jpg
+   text: 
+
+422 | Unclassified | conf=0.0 | 4149755_4149755_20260618201303.jpg
+   text: 
+
+423 | Electricity_Bill | conf=0.286 | 4149798_4149798_20260618202050.jpg
+   text: 7:4 @@ae- € 01069034445 8.. 8a Fee ll oe ll 52% Ulett Soom TES KULANDAISAMY P 01069034445 PGIINB853561298 TNPDCL PAYMENT PORTAL 15/04/2026 23:49:49 23
+
+424 | Unclassified | conf=0.0 | 4149801_4149801_20260618201957.jpg
+   text: 
+
+425 | Electricity_Bill | conf=0.7 | 4149807_4149807_20260618201821.jpeg
+   text: BSES Date of Print Out: 10.04.2026 BSES Rajdhani P Lid Bill of Supply for Electricity apeNane NONE ECS and EBILL Customer GSTIN : 07AAGCS3187H2Z3 : Du
+
+426 | Certificate | conf=0.7 | 4149809_4149809_20260618201831.png
+   text: 8:1 SS LO ays 2 i A f FA z ci . f Zz 2 z g a f g & 3 = i] j & : g £ 8 i 3 E 7% al! 5G CD: YY Done Rental agreement_... ify Op Certificate No. Certific
+
+427 | Electricity_Bill | conf=0.286 | 4149818_4149818_20260618201709.jpg
+   text: PVVN PASCHIMANCHAI iOvYUT VITARAN NIGAM LTE FLEGIRIGHTY Bill ' wre bill online al wd. upenerdgy. omplalils eal on Hi me yo, 14) DATE: O° Ub- 2026 TIME
+
+428 | Gas_Bill | conf=0.7 | 4149863_4149863_20260618201527.jpg
+   text: 8:14 Gi © 246 sul atl @ HP Gas x wv ; lpgapps.hpcl.co.in GEMS RADIO AND ELCTRICAL GEN AGENCI DISTRIBUTOR CODE : 41012836 Address ‘TRUNK ROAD KAVALI KA
+
+429 | Electricity_Bill | conf=0.7 | 4149871_4149871_20260618201847.jpg
+   text: F /  USTOMER CA RE 24/7 APSPDCL Ps ge / Disconnect ion not ice per APERC Reg No.5 of 2004 ) GIReI E ILL DATE 3-06000 18:17 BILL NO57371030626181708162
+
+430 | Telecom_Bill | conf=0.7 | 4149873_4149873_20260618203901.png
+   text: io) Fiber ACCOUNT DETAILS Customer Name Aman Kumar Account Number 7023456789 Phone Number 9876543210 Email ID amankumar@email.com BILLING ADDRESS Aman
+
+431 | Gas_Bill | conf=0.7 | 4149880_4149880_20260618204853.jpg
+   text: ES (0000288995) BAMUNGACHI AGNIBINA INDANE BAMUNGACHI, NORTH 24 PARGANAS - - - 743248 GSTN :: 19BZBPS5845J2ZQ PH.NO :: 9874221047 E-mail :: agnibina33
+
+432 | PAN | conf=0.537 | 4149984_4149984_20260618202213.jpg
+   text: INCOME TAX DEPARTMENT & GOVT. OF INDIA Permanent Account Number Card 4 “4 ; a4 / Name DHAL SINGH faa ar =a! Father's Name SATYAPAL SINGH Dhol Shah. ‘a
+
+433 | Water_Bill | conf=0.286 | 4150004_4150004_20260618203333.jpg
+   text: els ied dang PSE HANGALORE WATER SUPPLY AND SEWERAGE BOARD 4USE AERATOR SAVE WAT Eh" {/ Bub Divisior §-139384 51369 Domestic §-139384120 07/12/2025 22
+
+434 | Unclassified | conf=0.0 | 4150021_4150021_20260618202608.jpg
+   text: yee ||| if il Par ee YOUR CAR app
+
+435 | Unclassified | conf=0.0 | 4150028_4150028_20260618203008.jpg
+   text: 
+
+436 | Gas_Bill | conf=0.7 | 4150036_4150036_20260618202553.jpg
+   text: | - AS AGENCY ~ HP GAS 9 2 EMM KAY GAS AGENT “staan OBBBBZIIGG | renee 9222201120) #804: 493602222 | "N80 233 3555 Tie rest ee LPG Emergency Cconsumer
+
+437 | Electricity_Bill | conf=0.286 | 4150061_4150061_20260618203003.jpg
+   text: 8:29 © & @ hv «Qn © 122 ve 444) GD Bharat ¢ Pay Connect sax) Kerala State Electricity Board Ltd... 1145666018861 Bill Details HIDE Customer Name > KUL
+
+438 | Electricity_Bill | conf=0.286 | 4150063_4150063_20260618203410.png
+   text: NA MOHALLA 90% 90% zical/ AR Ne NNL3431 a8 oul jAce id 1290295878 tD.L. 208 IA 34001012 sail shay Dv0-4/Nomo and Address N. SHANKARA NARAYAN, #49, K M
+
+439 | Unclassified | conf=0.0 | 4150115_4150115_20260618203119.jpg
+   text: 
+
+440 | Receipt | conf=0.247 | 4150122_4150122_20260618203349.jpg
+   text: x Y ::APSPDC... Ildesk.com < VIII LICULIUIly Wit Fr GAYytirerit Thank You! Your payment request has been successfully recorded. Please quote your tran
+
+441 | Bank_Statement | conf=0.526 | 4150142_4150142_20260618203610.png
+   text: Billing Date: May 5, 2018 Account Number: 1234567890 Customer Name: Valued Customer City of Tallahassee Your Own Utilities” Page 1 of 2 Call 891-4968 
+
+442 | Unclassified | conf=0.0 | 4150165_4150165_20260618203821.jpg
+   text: 
+
+443 | Unclassified | conf=0.0 | 4150187_4150187_20260618204109.jpg
+   text: 
+
+444 | Electricity_Bill | conf=0.286 | 4150192_4150192_20260618204137.jpg
+   text: BILL OF SUPPLY __ Het (®) fae Hig ES wrt SI AAR PT ey” =| 4 4 Hl 458s aba gq ar ateaget | Ej a E
+
+445 | Electricity_Bill | conf=0.286 | 4150203_4150203_20260619084826.jpg
+   text: KSZB Br So Vem, 1912 “USTOMER CARE 24x? linia ee Notice << of ‘Dply Code 2014) “SEBL - GSTiy *“AAECK2277NBZ} 4di Se \S per Reg-} 'rurang tlon-6578 24 
+
+446 | Unclassified | conf=0.0 | 4150203_4150203_20260619084834.jpg
+   text: 
+
+447 | Unclassified | conf=0.0 | 4150203_4150203_20260619084844.jpg
+   text: 
+
+448 | Electricity_Bill | conf=0.286 | 4150203_4150203_20260619084850.jpg
+   text: KSZB Br So Vem, 1912 “USTOMER CARE 24x? linia ee Notice << of ‘Dply Code 2014) “SEBL - GSTiy *“AAECK2277NBZ} 4di Se \S per Reg-} 'rurang tlon-6578 24 
+
+449 | Electricity_Bill | conf=0.286 | 4150203_4150203_20260619084906.jpg
+   text: KSZB Br So Vem, 1912 “USTOMER CARE 24x? linia ee Notice << of ‘Dply Code 2014) “SEBL - GSTiy *“AAECK2277NBZ} 4di Se \S per Reg-} 'rurang tlon-6578 24 
+
+450 | Gas_Bill | conf=0.519 | 4150208_4150208_20260618215117.jpg
+   text: Order Pype Cons No/ID Name \ddress Landmark Category/Area Equipment/Qty Quota f t y ba oe ee (! 0 i - ae ae - a} 1 we le ey fd (yp AUN IVRS : 7718955:
+
+451 | Electricity_Bill | conf=0.7 | 4150230_4150230_20260618204303.png
+   text: (\) meres (eh) tte)  BSES Rajdhani Power Limited ‘sand itto +91-88009 19123 [oa jal aa ‘pt or Ei & aun 100 Renard Ponts Cl 19123 /Esnal ot br customec
+
+452 | PAN | conf=0.55 | 4150245_4150245_20260618204645.jpg
+   text: €  BILLPRINT_18030130 sauus ats, 2114420 SauUs aT 2 var ‘Ghar Renee a. = 1800-180-6507 prefers wet a.: 1800-180-1607 AEN_D-I_ADARSH NGR PAN NO:-AABCJ6
+
+453 | Electricity_Bill | conf=0.519 | 4150262_4150262_20260618204719.png
+   text: € Se 2 D6 Sorielaw days SVCD soaie). doa? a 4) Sdyat Doe / ELECTRICITY BILE GSTWNo; Z9AACCBIAIZG1Z5 jo. AEE(Ele,} $13-ELECTRONIC CITY Account Details 
+
+454 | Unclassified | conf=0.0 | 4150268_4150268_20260618205727.jpg
+   text: Fa Sida, Behind Naqwars wv at WEL es Emalt No. : 77150 12345 | 77480 12345 AA from any Mobile to, by What BST INVOICE 12/25 INVNGB46 STATED!
+
+455 | Bank_Statement | conf=0.293 | 4150279_4150279_20260618205207.jpg
+   text: _” 6)e6o : 98425 62. - eresor. 4 | C (Ox Bank _ : The Federal Bank, Pallada AIC.No. : 17890200000391 IFSC: FORLOQO1789
+
+456 | PAN | conf=0.55 | 4150299_4150299_20260618210101.jpeg
+   text: YOU Broadband India Limited SUMANTH VARMA null GOTTUMUKKALA HYDERABAD,500050 Description YOU SUPER-JET 50 1800 GB 3 Months GST (CGST + SGST) Total Rel
+
+457 | Unclassified | conf=0.0 | 4150301_4150301_20260618210853.jpg
+   text: 
+
+458 | Gas_Bill | conf=0.7 | 4150334_4150334_20260618210133.jpg
+   text: Order Type Cons No/ID Name Address Landmark Category/Area Equipment/Qty Quota Indian Oil NDANE - TRUST OF GENERATIONS 4TH CROSS STREET DURGA COLONY SE
+
+459 | Receipt | conf=0.7 | 4150380_4150380_20260618211204.jpg
+   text: Paid securely on nm navi| Yer Payment successful for Southern Power Distribution Company of Telangana Limited Unique Service Number: 111410975 22,994 
+
+460 | Gas_Bill | conf=0.286 | 4150395_4150395_20260618215131.jpg
+   text: aA 45500118 | E-na cotemiamges: o-tte. 5 Bol ey — Re yi Dede Dies uit oh AEN | wé 4 Paheire:+ ea ys! c tic/ Pacshrwi With (Jus oo Ne ll iui | ome Amat
+
+461 | Unclassified | conf=0.0 | 4150415_4150415_20260618222446.jpg
+   text: E I E 4 E E E t F i ibs £ Eg i iN) Fh asta pirate op atah EERE RE
+
+462 | Shopping_Bill | conf=0.467 | 4150445_4150445_20260618212316.jpg
+   text: eto, ; 188 i 7 |S LONMENT GAS SU las co cy a ogi ‘'CANIP 1 U) Wi Ob 70028 ENE gan PANE REINA pean piesa a 8 i roeking VRS Call : 7749955555, Missed Ca
+
+463 | Gas_Bill | conf=0.7 | 4150509_4150509_20260618213935.jpg
+   text: GAYATRI BHARATGAS. at pyaar Stearn GST Invoice (Order Date: 27/05/2026 Invoice Date:28/05/2026 State Code: 20 ‘Order Number: 26099 Invoice Number: 336
+
+464 | Gas_Bill | conf=0.7 | 4150509_4150509_lms_20260619102144217.pdf
+   text: GAYATRI BHARATGAS EMERGENCY LEAKAGE TOLL FREE NUMBER: 1906 GAT.NO.822/3, NEAR SHREE SAI AT POST-NIPHAD - 422303 Contact Number: 9764651133 1. Pre deli
+
+465 | Unclassified | conf=0.0 | 4150559_4150559_20260618214715.jpg
+   text: 
+
+466 | PAN | conf=0.55 | 4150627_4150627_lms_20260619133400937.pdf
+   text: BBllaacckk MMoonntthhllyy SSttaatteemmeenntt Raj Vipulbhai Patel Total Amount Payable: Due Date: Registered Email: ₹1,471.71 Immediately rajpatel939@g
+
+467 | Aadhaar | conf=0.537 | 4150657_4150657_20260618220914.png
+   text: ఇ ೮೫5೫40 12 Jun > ಲು Back up now . ಶ್‌  પખારત सरकार — - ಡಾ AADHAAR Vivek Sachan 1995-08-10 Male  XXXXXXXX4491 Address: S/O: Vinay Prakash, sihupur, Ra
+
+468 | Unclassified | conf=0.0 | 4150675_4150675_20260618223120.jpg
+   text: 
+
+469 | Invoice | conf=0.7 | 4150689_4150689_20260618222021.png
+   text: 10:20 NX <4 Files €  Ravsbroadband v TAX INVOICE (original for the Recipient) Deekonda Ravalisri Registered Mobile 8374636481 Email Id ravalisri1998@g
+
+470 | Electricity_Bill | conf=0.519 | 4150700_4150700_20260618222956.jpg
+   text: 10:29 @AQ a @ NBUNR fas seth Gd < Bill Details SHAMIM AHMAD KHAN 102652214 RAJARHAT CCC Monthly bill details Invoice No. 450018566450 Due Date Amt Bef
+
+471 | Telecom_Bill | conf=0.7 | 4150700_4150700_lms_20260619105407337.pdf
+   text: One Airtel Monthly Statement SHAMIM AHMAD KHAN Total Amount Payable: Due Date: Registered Email: ₹1,708.64 6 Jun 2026 shamim_2180@rediffmail.com Regis
+
+472 | Gas_Bill | conf=0.7 | 4150736_4150736_lms_20260619123415590.jpeg
+   text: For V. M. GAS SERVICE 0000 0093 NASHI SANGH,. ON,RD.NO.28,. WAGLE ESTATE. > 9222201122 Tax Invoice 00 ae CYLINDER-LD(DBTL Booking Source Payment Order
+
+473 | Electricity_Bill | conf=0.286 | 4150738_4150738_20260618224122.jpg
+   text: miso by CESC 1300182503 SUPPLY AT i Neil MUTUAL FUND Due Date | 2109/24 Rebate is applicable only f payment within Due Date i 65.27 7/09/24 osjogre4 v
+
+474 | Electricity_Bill | conf=0.7 | 4150758_4150758_20260618223411.png
+   text: “This bill for power supply cannot be treated or utilised as proof that the premises for which the power supply has been granted is an authorised stru
+
+475 | Unclassified | conf=0.0 | 4150835_4150835_20260618225930.jpg
+   text: Driven to be the beat Formulation Development Analytical Solutions Kiran Wadile BD Manager Integrated Pharmaceutical Services SCIENTIFIC LABORATORIES 
+
+476 | Electricity_Bill | conf=0.7 | 4150845_4150845_20260618225809.png
+   text: 10:58 V9.4 @ TATA POWER DELHI DISTRIBUTION LIMITED por Kens TATAPOWER-DDL A Tata Power and Delhi Government Joint Venture 19124 www.tatapower-ddl.com 
+
+477 | Electricity_Bill | conf=0.7 | 4150915_4150915_20260618232330.jpg
+   text: Vol) LTE ¢> MADHYA PRADESH PASCHIM KSHETRA VIDYUT VITRAN COMPANY LTD. G.P.H. Compound, Pologround, Indore (M.P.) (Wholly owned by Govt. of M.P.) Websi
+
+478 | Unclassified | conf=0.0 | 4150916_4150916_20260619083931.jpg
+   text: 
+
+479 | Bank_Statement | conf=0.293 | 4150932_4150932_20260618233043.jpg
+   text: Orchid Greenfield Ti mygate None Owner : Smita Chhotubhai Vyas Receipt Number 15297 Tenant : Sonu Kumar Receipt Date : 06-04-2026 House : A8-62 Paymen
+
+480 | Electricity_Bill | conf=0.7 | 4150947_4150947_20260618233324.jpeg
+   text: TORRENT ai HreeAGAT GeTAT ATwIRT zg A / This electricity bill neither reflects a title nor is to be used as a proof of ownership of any property or pr
+
+481 | Unclassified | conf=0.0 | 4150992_4150992_20260618235240.jpg
+   text: 6:52 Res 0 & You 10/27/25, 9:28 AM 09-2024 *13-08-2024 rong rede omen Fo Toe SOY TS verag, _tireb We a q Hex > senaaeclel SAUTE) Mereem eam ALO] KATA 
+
+482 | Electricity_Bill | conf=0.519 | 4150998_4150998_lms_20260619113836420.pdf
+   text: 000316393292 000316393292 BILL OF SUPPLY FOR THE MONTH OF - Ëîú-2026 CB 6.3.5 EB BILL NO.(GGN): 000003340177355 GSTIN:27AAECM2933K1ZB ¬¬îîèîèîÙÙ´´øø ´
+
+483 | Invoice | conf=0.7 | 4151011_4151011_20260619000150.jpg
+   text: < Invoice #18502436 Sat, 20 Jun - Sat, 20 Jun PROCESSING Invoice Changarapu Karthik Kiran Bollaram , Hyderabad, Telangana - 500010 CIN No : NA Credit 
+
+484 | Electricity_Bill | conf=0.7 | 4151021_4151021_lms_20260619131224205.pdf
+   text: Mahavitaran - LT E-Bill 24/04/26, 12:31 PM . महाराष्ट्र स्टेट इलेिक्ट्रिसटी िडस्ट्रीब्यूशन कंपनी िल वीज पुरवठा देयक माहे: APR-2026 Website :www.mahadi
+
+485 | Unclassified | conf=0.0 | 4151030_4151030_20260619000414.jpg
+   text: 
+
+486 | Bank_Statement | conf=0.293 | 4151046_4151046_20260619000909.jpg
+   text: 0:08 GN ull Wes @ CZ & — Paytin Water Bill Paid Successfully @ 23 Apr, 7:34 PM View details Rajasthan PHED 140430721408 Paid 7447 Important: Rajasthan
+
+487 | Unclassified | conf=0.0 | 4151052_4151052_20260619001138.jpg
+   text: 
+
+488 | Unclassified | conf=0.0 | 4151069_4151069_20260619002227.pdf(1)
+   text: 
+
+489 | Bank_Statement | conf=0.293 | 4151145_4151145_20260619004344.jpg
+   text: 00:43 te “all GD € crunch 3/3 results found < FrOM HUFL Bank AVL 72181 To Rapido On 21/03/26 Ref 120385616441 Not You? Call 18002586161/SMS BLOCK UPI 
+
+490 | Electricity_Bill | conf=0.519 | 4151155_4151155_20260619004121.jpg
+   text: > Jonwed dak, s Adwove soad dada Piyat) BF eX / ELECTRICITY BILL GSIN No: 29AACCB1412G125 0/0. AEE(Ele.) K1-KENGERI Account Details 690%. e80* Boat / 
+
+491 | Electricity_Bill | conf=0.519 | 4151205_4151205_20260619010233.jpg
+   text: 12:46 © NR @ 5645 ea® - € BILL DETAILS APEPDCL Elect: y Bill SHAIKANSAR VALL RLY NEW COLONY, bests! sal RLY NEW COLONY, 112394T058306171 884022942149 
+
+492 | Electricity_Bill | conf=0.7 | 4151258_4151258_20260619010001.png
+   text: y TELANGANA TGSPDCL LT-ELECTRICITY BILL-CUM NOTICE Dt:02/06/2026 Time:17:4@ Bill No:e441 ERO: SANGAREDDY(067) SC: SANGAREDDY TOHN-11 AREACODE: 639018 
+
+493 | Unclassified | conf=0.0 | 4151263_4151263_lms_20260619134635184.png
+   text: Yo (@) + - o xX <€ @ — &%_web.whatsapp.com Sx s+ @ @ +91 85973 86372 x ENG nn FOO
+
+494 | Cheque | conf=0.467 | 4151312_4151312_20260619005004.jpg
+   text: 2s ara am At aftrr aiPeT BPA FE STHETS Be HA UE ST HI sett 8. Ensure safe custody of the pass book book is isued with nominal charge. eh qm al Ral /Ch
+
+495 | Bank_Statement | conf=0.293 | 4151329_4151329_20260619005313.png
+   text: 12:53 BWLD 4 91% ¢ Latest Bill +91-3331625023 ~706.82 @ Bill paid Bill details Bill cycle 01 May, 2026 - 31 May, 2026 Bill generated date 01 Jun, 2026
+
+496 | Electricity_Bill | conf=0.7 | 4151411_4151411_lms_20260619115518152.pdf
+   text: Date of Print Out: 05.06.2026 BSES Rajdhani Power Ltd. Bill of Supply for Electricity EBILL Customer GSTIN : 07AAGCS3187H2Z3 Due Date: Name : Mr. BALJ
+
+497 | Unclassified | conf=0.0 | 4151519_4151519_20260619010950.jpg
+   text: S30NIA 107 ¢ it # a ip Dive ip Phe ? Goerfe) ee I Sava S¥B0 40 ALu3aoud } aS 08~ Wau G3NIAOD STU 36 O00 MiO™ WIV ONVT jOVSSVe NOOO Ni LITO NWid 0330 3
+
+498 | PAN | conf=0.55 | 4151719_4151719_20260619012422.jpg
+   text: 1:24 ZB wal & Ge: < exitel invoice Q : TAX INVOICE GG exciter Excitel Broadband Pvt. Ltd. 7A, 8rd Floor, Kammanahalli Main Road, St. Thomas Town, near
+
+499 | Unclassified | conf=0.0 | 4151816_4151816_20260619012756.jpg
+   text: 
+
+500 | Unclassified | conf=0.0 | 4151816_4151816_20260619012802.jpg
+   text: 
+
+501 | Invoice | conf=0.7 | 4151816_4151816_20260619012807.jpg
+   text: ACOUSTIC ARTS TAX INVOICE SELLER ACOUSTIC ARTS PVT LTD K-1/110, 2ND FLOOR, CHITTARANJAN PARK, NEW DELHI - 110019. INDIA PH: 011-41603949 GSTIN NO,: O7
+
+502 | Unclassified | conf=0.0 | 4151816_4151816_20260619012810.jpg
+   text: 
+
+503 | Unclassified | conf=0.0 | 4151816_4151816_20260619012811.jpg
+   text: 
+
+504 | Unclassified | conf=0.0 | 4151844_4151844_20260619013213.jpg
+   text: 
+
+505 | Unclassified | conf=0.0 | 4151882_4151882_20260619014314.jpg
+   text: 
+
+506 | Unclassified | conf=0.0 | 4151983_4151983_20260619020523.jpg
+   text: 
+
+507 | Unclassified | conf=0.0 | 4152016_4152016_20260619020146.jpg
+   text: Your salary is enough. Your savings don't have to be. Why drain your savings when you can manage expenses smartly? Get a personal loan up to N that fi
+
+508 | Unclassified | conf=0.0 | 4152141_4152141_20260619021944.jpg
+   text: CN Chola XY Chola ene Pay your EMIs on time to avoid penalty charges!
+
+509 | Unclassified | conf=0.0 | 4152151_4152151_20260619022626.jpg
+   text: Shot on moto g85 5G e026, 1:21 am
+
+510 | Unclassified | conf=0.0 | 4152305_4152305_20260619024018.jpg
+   text: easy ee | aRare Pie4204-seala Oy 1g bred
+
+511 | PAN | conf=0.55 | 4152344_4152344_20260619024537.jpg
+   text: INCOME TAX DEPARTMENT  @a.-«=|- GOVT. OF INDIA rare aT AAT ATS = Permanent Account Number Card ZINZUVADIYA SUNIL HITESHBHAI AEBPZ1741G , > " ¥ 4 oy ee
+
+512 | Unclassified | conf=0.0 | 4152365_4152365_20260619030006.jpg
+   text: 
+
+513 | Electricity_Bill | conf=0.7 | 4152496_4152496_20260619102257.jpg
+   text: TELANGANA TGSPDCL UL T-ELECTRICITY BILL-CUM NOTICE Dt: 06/05/2026 Time:12:?1 Bill No:1691 ERO: MAHBOOB NAGAR (021) sec: TOWN -T AREACODE: 10015 APP.VE
+
+514 | Shopping_Bill | conf=0.233 | 4152605_4152605_20260619134832.jpg
+   text: ne es RA Ny AANA PinCode: 5800 Del. Partaer: #Gke Customer GSTIN:URP OrderDate 06 06 2026 09:98:07 Or der TO MGAR9O0 | 001 46K APS 16 +] 1 pment TH IM
+
+515 | Certificate | conf=0.233 | 4152655_4152655_20260619041517.jpg
+   text: Mul ll BD AJ Ww 4 INDIA NON JUDICIAL YAY te Government of National Capital Territory of Delhi e@-Stamp IN-DL27142382909179X IMBAL (Paty.only), 3.0 JUL
+
+516 | Unclassified | conf=0.0 | 4152671_4152671_20260619042228.jpg
+   text: 
+
+517 | Certificate | conf=0.7 | 4152679_4152679_20260619041140.jpg
+   text: INDIA NON JUDICIAL Government of Karnataka e-Stamp SSS contiicate No. ¢ IN-KA74736696209882Y ©) Certificate Issued Date 1 07-Feb-2026 02:53 PM ©) Acco
+
+518 | Electricity_Bill | conf=0.519 | 4152680_4152680_20260619041739.jpg
+   text: 417 = 020020415593 Voda LTEa wf i Tul 39% 4G & Cn  . BILL OF SUPPLY FOR THE MONTH OF - 34-2026 serena eer Png Peer sh a BILL NO.(GGN): 000003371316184
+
+519 | Electricity_Bill | conf=0.519 | 4152689_4152689_20260619041421.jpg
+   text: ok Be dex | ELECTRICITY BILL ) GSTN No; agAACCB14126125 0/0. AEE(E; -ROMMANAHALLY Account Details pauses €80% e905 o.a}/ RR No 8SL159490 M8 Goa$/Acc I
+
+520 | Electricity_Bill | conf=0.519 | 4152708_4152708_20260619042323.jpg
+   text: CYCLE N UMBER Orme CONNECTED Loay 0.69 mn PRESENT READ} NG 21-04-2026 DATE Current Month Bill 71694.55 13.93¢,¢ Previous Units : 179 wadi,Kurla West, 
+
+521 | Unclassified | conf=0.0 | 4152727_4152727_20260619043513.jpg
+   text: 
+
+522 | Receipt | conf=0.481 | 4152745_4152745_20260619043239.jpg
+   text: 9:406 eee S tae anil x WhatsApp © pgi.billdesk.com Transaction Acknowledgment Receipt Thank You! Your payment was received successfully. Your payment 
+
+523 | Electricity_Bill | conf=0.286 | 4152820_4152820_20260619050831.jpg
+   text: worwverd day, o soud0w JOB Havabe aed, a Dew | ELECTRICITY BILL GSIN No: 29AAC CB1412G125 0/0.AEE(Ele.) N9-SOLADEVANAHALLI Account Details Bo%.es0*. d
+
+524 | Unclassified | conf=0.0 | 4152915_4152915_20260619061208.jpg
+   text: mMiss 23492804 omam SAB ou Atl ASANDBA LT 2(u) mt O.1GKW UL 06 ozs 13: be-2023 Ole Charges 115.70 \ 79 38 Hes sod 1161.25 aod 1275.00 adsorda gecob gs
+
+525 | Gas_Bill | conf=0.7 | 4152953_4152953_20260619062425.jpg
+   text: _VWETHA ENTERPRISES » agh Hote! Road, Chemmanagiripeta, ‘am= 521 001. Ph : (08672) 222277, 223877 __GSTIN : STAAWEVG01SP1Z3 Soatnghia 9222201122 [pee 
+
+526 | Gas_Bill | conf=0.7 | 4152980_4152980_20260619084442.jpg
+   text: tea “nl *) OD 4 Scribd SRI SADGURU INDANE SERVICES (0000248037) ‘SRI SADGURU INDANE SERVICES Layout, Kodienixana. eserves Digna com TAX INVOICE ORDER 
+
+527 | Receipt | conf=0.247 | 4152991_4152991_20260619063949.jpg
+   text: PHARMA 239, Thicav GST NO: 2SAAMCPTISUMIZR, Phone SS: suming experedidamaped moms Se ¢ F - [Bach : = — — - = 15s 3 305 == 34 MONTEPRL LC KID ws rasos 
+
+528 | Aadhaar | conf=0.55 | 4153040_4153040_20260619070320.jpg
+   text: Jio Number 9360717647 Mr. Vishwanathan Rajendiran 600080515914 No 98a Raja Veethi, Gudiyatham Agcognt Number Erukkambattu Raja Veethi Gudiyatham Vello
+
+529 | Invoice | conf=0.7 | 4153085_4153085_20260619071117.png
+   text: y TAX INVOICE wy EXCITEL Excitel Broadband Pvt. Ltd. House No. 838, Kailash Colony, Rohtak, Rohtak, Haryana, 124001 Invoice No.: 6-HRINV/918634 PAN No
+
+530 | Gas_Bill | conf=0.519 | 4153087_4153087_20260619071721.jpg
+   text: aie aret are, < pity E-mail shipranand bhinder@bharatgas.in 718A 2399 46 liming <8 a Mm. fo § pA eae ai 3 o Pe . ., r ti af Ravn Ga ¥ ) STAT ark site 
+
+531 | Gas_Bill | conf=0.519 | 4153087_4153087_20260619071735.jpg
+   text: aie aret are, < pity E-mail shipranand bhinder@bharatgas.in 718A 2399 46 liming <8 a Mm. fo § pA eae ai 3 o Pe . ., r ti af Ravn Ga ¥ ) STAT ark site 
+
+532 | Gas_Bill | conf=0.519 | 4153087_4153087_20260619072607.jpg
+   text: aie aret are, < pity E-mail shipranand bhinder@bharatgas.in 718A 2399 46 liming <8 a Mm. fo § pA eae ai 3 o Pe . ., r ti af Ravn Ga ¥ ) STAT ark site 
+
+533 | Gas_Bill | conf=0.519 | 4153087_4153087_20260619073025.jpg
+   text: aie aret are, < pity E-mail shipranand bhinder@bharatgas.in 718A 2399 46 liming <8 a Mm. fo § pA eae ai 3 o Pe . ., r ti af Ravn Ga ¥ ) STAT ark site 
+
+534 | Gas_Bill | conf=0.519 | 4153087_4153087_20260619073134.jpg
+   text: aie aret are, < pity E-mail shipranand bhinder@bharatgas.in 718A 2399 46 liming <8 a Mm. fo § pA eae ai 3 o Pe . ., r ti af Ravn Ga ¥ ) STAT ark site 
+
+535 | Gas_Bill | conf=0.519 | 4153087_4153087_20260619073506.jpg
+   text: aie aret are, < pity E-mail shipranand bhinder@bharatgas.in 718A 2399 46 liming <8 a Mm. fo § pA eae ai 3 o Pe . ., r ti af Ravn Ga ¥ ) STAT ark site 
+
+536 | Gas_Bill | conf=0.519 | 4153087_4153087_20260619073632.jpg
+   text: aie aret are, < pity E-mail shipranand bhinder@bharatgas.in 718A 2399 46 liming <8 a Mm. fo § pA eae ai 3 o Pe . ., r ti af Ravn Ga ¥ ) STAT ark site 
+
+537 | Invoice | conf=0.7 | 4153116_4153116_20260619114529.jpg
+   text: Y TAX INVOICE FY EXCITEL Excitel Broadband Pvt. Ltd. 7 Plot No.48, Second Floor, Okhla Industrial Estate Phase III, South Delhi-110020 Invoice No.: DL
+
+538 | Gas_Bill | conf=0.7 | 4153140_4153140_lms_20260619102936707.jpeg
+   text: SREE VIGNESWARA GAS AGENCY . No. 14. Sree Vigneswara Shopping C pe 7751055, 2982132 259166 TRICHY - 621 216 emergency FOF OEST 055 Oiseicsnr” 1906 E C
+
+539 | Electricity_Bill | conf=0.7 | 4153140_4153140_lms_20260619105638382.pdf
+   text: TAMILNADU POWER DISTRIBUTION CORPORATION LIMITED Registered Office : No:144, NPKRR Maaligai, Anna Salai, Chennai - 600 002 Tax Invoice for LT Current 
+
+540 | Unclassified | conf=0.0 | 4153142_4153142_20260619072757.jpg
+   text: 
+
+541 | PAN | conf=0.55 | 4153163_4153163_lms_20260619112453307.pdf
+   text: BBllaacckk MMoonntthhllyy SSttaatteemmeenntt Pampana Uma Maheswararao Total Amount Payable: Due Date: Registered Email: ₹741.04 16 Jun 2026 mahesh5757
+
+542 | Gas_Bill | conf=0.286 | 4153163_4153163_lms_20260619122623650.jpeg
+   text: Always turn the Regulator “Off” When not in use. 8 a Hose for your Safely Incase of Emergency Dial 1906 / 9705506266 ‘You can book Cylinder at www.MyL
+
+543 | Electricity_Bill | conf=0.7 | 4153223_4153223_20260619074602.jpg
+   text: 0701 /0z01E710/ 40814 El Azoe uidz TORREN anee BZ sign we T.No. 3003841546, Guaeu Aaa: Distributiondate 06/05/26 —_[onsayntoessoroa70 Sapa emia _tuie 
+
+544 | Receipt | conf=0.247 | 4153226_4153226_20260619074204.jpg
+   text: 11:35 Ba Yt @® ll 56 cul < Sent Successfully Share Help Amount ~299.90 @ Rupees Two Hundred Ninety Nine and Ninety Paise Only 2LDavi [Y) 68 Money Tran
+
+545 | Insurance | conf=0.7 | 4153317_4153317_20260619080524.png
+   text: 8:10 => 6a < RenewalPremium_66456... Se eree LICSIMMpErVICeS | Collecting Branch: EPS1 Servicing Branch : BRANCH UNIT 11X NBCC PLAZA TOWER -4 IIND FLO
+
+546 | Receipt | conf=0.481 | 4153319_4153319_20260619080327.png
+   text: 4% if ato Waar eae TLS Deal BILL OF SUPPLY FOR THE MONTH OF ~ 97-2026 cB6a6E8 BILL NO(GGN) ahy-2000008361830246 GSTIN:27AAECM2933K1ZB aleb sah — : 000
+
+547 | Telecom_Bill | conf=0.7 | 4153319_4153319_lms_20260619113942938.pdf
+   text: POSTPAID Wi-Fi MONTHLY STATEMENT Sagar Bharat Kadu Total Amount Payable: Due Date: Flat no. 2307 T4,Puranik City,Thane West, Mumbai,Puranik city reser
+
+548 | Receipt | conf=0.481 | 4153319_4153319_lms_20260619114157903.png
+   text: 4% if ato Waar eae TLS Deal BILL OF SUPPLY FOR THE MONTH OF ~ 97-2026 cB6a6E8 BILL NO(GGN) ahy-2000008361830246 GSTIN:27AAECM2933K1ZB aleb sah — : 000
+
+549 | Electricity_Bill | conf=0.519 | 4153325_4153325_20260619080951.jpg
+   text: = onal 7 fei tee =—_ - Saad wer ieee Ot: 06/05/2026 1 ' ee lll No:99934 Sa ahd RO: « a “i SAE NGAR ( 628) Ct SHADNAGAR Ri AREACODE : C017 ee APP VER: 
+
+550 | Unclassified | conf=0.0 | 4153335_4153335_20260619080310.jpg
+   text: x es @ a ,
+
+551 | Aadhaar | conf=0.303 | 4153350_4153350_20260619080432.png
+   text: Details as on: 31/05/2026 eser6 DOW: s/O Crspsog 230) 3065 HGS - 5162 Address: S/O Ramachandra, jandra palli, Dappepalle, PO: Lakkireddy Palli, DIST: 
+
+552 | Certificate | conf=0.467 | 4153352_4153352_20260619081743.jpg
+   text: VISWAKARMA SERVICE SOCIETY Reg. No. K 15/1968, Act. X1I/1955 (Affiliated to Akhila Bharathiya Viswakarma Maha Sabha) ERNAKULAM TOWN Br. No. 4 Ref: Dat
+
+553 | Electricity_Bill | conf=0.286 | 4153359_4153359_20260619080755.jpg
+   text: Son Wed 0YAF Snow Goda) Wabahe Paves SET Sd ex / ELECTRICITY BIL f) GSIN No 29AACCB141261725 0/0. AEE(Ele ) 83-AUSTIN TOWN Account Delails avod Boas,/
+
+554 | Unclassified | conf=0.0 | 4153367_4153367_20260619081620.jpg
+   text: hs Por APéRD REGLMI-S of 2004) r BILL MIMBER oun Aid 150 0 AeA Su 10, RACHINE OE DIR code INKAE POAZEAD- T0601 N D MIR KA AD Mik Ka PERKOFTPEAK UNIT B
+
+555 | Gas_Bill | conf=0.286 | 4153390_4153390_20260619081941.jpg
+   text: i oa 474 4 7 # 2 LIIt g / 3 y 4 2} 2 7 % te7 3 2AT GAS AGENCY Medal Laviruntnuinedlinn hate ater fl lll Rectal leeds Seltdll dando os (2 4 \ com \ n G
+
+556 | Insurance | conf=0.282 | 4153412_4153412_20260619082409.jpg
+   text: ಬು | પ \\ ঙ પ પ గ్ర ३ 2b પ 1110511 {CHILD mohivpunRoad ५ న 01. ಹೋ ಯ किवा व Age/Sex..L 11. al tl க்களில்‌ 0 ક Date... 7-10 6126 VS ' एवं प्रसूति रोग- a
+
+557 | Certificate | conf=0.467 | 4153429_4153429_20260619082149.jpg
+   text: Is collaborative, has innovative ideas and plans. Has excellent grasp of work A Is innovative and gets involved in work activities. Is ready to assist
+
+558 | Unclassified | conf=0.0 | 4153442_4153442_20260619132359.jpg
+   text: 
+
+559 | Gas_Bill | conf=0.7 | 4153509_4153509_20260619082944.jpg
+   text: Ar all al (923) fm) 26 Ipgapps.hpcl.co.in/L MOOKAMBIKA GAS AGENCIES ‘Address :PUTTUR - UPPINAGADI ROAD, HARA. ( PUTTUR PUTTUR.DAKSINA KANNADA.PUTTUR G
+
+560 | Telecom_Bill | conf=0.7 | 4153514_4153514_lms_20260619115302788.pdf
+   text: POSTPAID Wi-Fi MONTHLY STATEMENT Devesh Mishra Total Amount Payable: Due Date: Tower D Flat No -4030,14th Avenue Gaur City 2,14th Avenue, Gaur City 2,
+
+561 | Unclassified | conf=0.0 | 4153548_4153548_20260619083837.gif
+   text: % Please enter the following text in the box belo' Captcha value doesn't match. Unable to read the above image? Try another!
+
+562 | Unclassified | conf=0.0 | 4153594_4153594_20260619090424.jpg
+   text: JKH SAGAR CMPLX, FLT-2A, 1021 Order 0 AKSHINDARI ROAD, SHREEBHUMI. KOLKATA. Cas * 4 : , 22/01/2026 4 a3tt o: % 837. 20. 20.98 $79.00 0.00 872.00 JON-S
+
+563 | Unclassified | conf=0.0 | 4153613_4153613_20260619085019.jpg
+   text: 
+
+564 | Electricity_Bill | conf=0.7 | 4153613_4153613_lms_20260619113525513.pdf
+   text: TAMILNADU POWER DISTRIBUTION CORPORATION LIMITED Registered Office : No:144, NPKRR Maaligai, Anna Salai, Chennai - 600 002 Tax Invoice for LT Current 
+
+565 | PAN | conf=0.55 | 4153613_4153613_lms_20260619113549686.pdf
+   text: BBllaacckk MMoonntthhllyy SSttaatteemmeenntt Raja Sivaasubramanian Total Amount Payable: Due Date: Registered Email: ₹1,511.23 22 Jun 2026 raja.sivam0
+
+566 | Unclassified | conf=0.0 | 4153635_4153635_20260619085108.jpg
+   text: $.0)) L-20. Lalwanl tower Hamidia Road Bhopal ( pI 755) by: 30029 CVS VISAY SALES orem) ph, (07592 )- 234310 Fax; o75v2-204901 temall: vijaysalesvds@g
+
+567 | Invoice | conf=0.495 | 4153704_4153704_20260619085639.jpg
+   text: GLOBAL TRADING € OMPANY Jt MAIN NALA ROAD Mis.VARUN T! MAIN ROAD GOKULPURI. RADERS 11-24 GR@OUND FLOO * DELHI-110094 fy METRO PILI og! Ph.No.: GAN@A V
+
+568 | Aadhaar | conf=0.303 | 4153706_4153706_20260619085703.jpg
+   text: ‘Service TyPe soy aR NET METERING SERVICE ‘CONSUMER NAMECHANDRASEKARAN, (CONSUMER NUMBER: 09264672978 Reso OOAICHEEPURAM ae a susie lm 00Souh1 sncri o
+
+569 | Unclassified | conf=0.0 | 4153720_4153720_20260619085710.jpg
+   text: 
+
+570 | Electricity_Bill | conf=0.286 | 4153721_4153721_20260619085757.png
+   text: Electricity Mobile: 98°16 PAN: aD 3) 1s 3 0s 105 90 7s 60 30 5 Me | 20, APR MAY uN METER DETAILS 3 meter Present 2 Number Reading 7 "30796 a9672.09 3 
+
+571 | Electricity_Bill | conf=0.7 | 4153734_4153734_20260619090023.jpg
+   text: 14:54 3 © oh a 8 Gl al < N2602034268 4% « Z Madhya Pradesh Madhya Kshetra Vidyut Vitran Company Ltd. NISHTHA PARISHAR GOVINDPURA BHOPAL (Wholly Owned 
+
+572 | Unclassified | conf=0.0 | 4153756_4153756_20260619090452.jpg
+   text: ",
+
+573 | Electricity_Bill | conf=0.7 | 4153804_4153804_20260619100916.jpg
+   text: BSES°* WHATSAPP Moone Simply say “Hi & ovonsston send to +91-88009 19128, Bill of Supply for Electricity BSES Rajdhani Power Limited cae a ae Opttr Eb
+
+574 | Electricity_Bill | conf=0.7 | 4153804_4153804_20260619100934.jpg
+   text: BSES°* WHATSAPP Moone Simply say “Hi & ovonsston send to +91-88009 19128, Bill of Supply for Electricity BSES Rajdhani Power Limited cae a ae Opttr Eb
+
+575 | Electricity_Bill | conf=0.7 | 4153804_4153804_20260619100946.jpg
+   text: BSES°* WHATSAPP Moone Simply say “Hi & ovonsston send to +91-88009 19128, Bill of Supply for Electricity BSES Rajdhani Power Limited cae a ae Opttr Eb
+
+576 | Electricity_Bill | conf=0.286 | 4153835_4153835_20260619090855.jpg
+   text: ‘ Hapby Hain Veer +. nage. ed a Hdwooen doll) Dab2s + Her Tlectricity Bil 6s N:ZOAADOM 702911124 val Sayort Sob Division NITTE iWeb Modes IMR Code Ano
+
+577 | Electricity_Bill | conf=0.286 | 4153835_4153835_20260619090912.jpg
+   text: ‘ Hapby Hain Veer +. nage. ed a Hdwooen doll) Dab2s + Her Tlectricity Bil 6s N:ZOAADOM 702911124 val Sayort Sob Division NITTE iWeb Modes IMR Code Ano
+
+578 | Electricity_Bill | conf=0.286 | 4153835_4153835_20260619090926.jpg
+   text: ‘ Hapby Hain Veer +. nage. ed a Hdwooen doll) Dab2s + Her Tlectricity Bil 6s N:ZOAADOM 702911124 val Sayort Sob Division NITTE iWeb Modes IMR Code Ano
+
+579 | Electricity_Bill | conf=0.286 | 4153835_4153835_20260619090940.jpg
+   text: ‘ Hapby Hain Veer +. nage. ed a Hdwooen doll) Dab2s + Her Tlectricity Bil 6s N:ZOAADOM 702911124 val Sayort Sob Division NITTE iWeb Modes IMR Code Ano
+
+580 | Electricity_Bill | conf=0.286 | 4153890_4153890_20260619094203.jpg
+   text: subab Detd/C Asats/p; oats/Pres Rg 6539/NOR (09 10 331 s10 4/Energy Charges Present 0.00 172.78 al Charges 20.8. ioc MDP asbyinterest @T a¥d/others Ba
+
+581 | Aadhaar | conf=0.303 | 4153912_4153912_20260619090731.jpg
+   text: દી ળી. मोते gery 11101 ik 11૫૭5૫61 ப்பா STATECODE 16 ಹಳೆ! வ 43848 તી હીત 1૧1૫) ౧ఉద 1111619601 + ೫4 Detail 1 সো ও Nasr 1.९ ನಂ ౪ பதவ দা, 3 wrt விய (3 ಕ 
+
+582 | Telecom_Bill | conf=0.7 | 4153912_4153912_lms_20260619132637283.pdf
+   text: Original for recipient / Duplicate for supplier 22 www.MyVi.in Every 3000 sheets of paper cost us a tree. Let's conserve.SMS ACTGOGREEN TO 199 (toll f
+
+583 | Gas_Bill | conf=0.7 | 4153917_4153917_20260619092347.jpg
+   text: 9:22 M2 4G aul § 73% fm) 26 Ipgapps.hpcl.co.in/LPG. + (3) : SRINIVASA UTILITY GAS TRADERS DISTRIBUTOR CODE : 41011686 Address 17-422, VIDYANAGAR COLON
+
+584 | Gas_Bill | conf=0.7 | 4153917_4153917_20260619092356.jpg
+   text: 9:22 M2 4G aul § 73% fm) 26 Ipgapps.hpcl.co.in/LPG. + (3) : SRINIVASA UTILITY GAS TRADERS DISTRIBUTOR CODE : 41011686 Address 17-422, VIDYANAGAR COLON
+
+585 | Unclassified | conf=0.0 | 4153937_4153937_20260619091317.jpg
+   text: ¢ ARE 24 o" Noting J PRY Code 2014) GSTIN- 97Aag CK227 7MG7 ’ U2 Talia rin an Bection 6675, 0492 92 42028 i PAM ad cry, DOM d/ Dis conn e¢ ti (As pret
+
+586 | Unclassified | conf=0.0 | 4153963_4153963_20260619091148.jpg
+   text: tr 9 mM 3 ie
+
+587 | Electricity_Bill | conf=0.286 | 4153995_4153995_20260619091521.jpg
+   text: BN RP-SanjlviGoenka YOU ELECTRICITY BILL FOR FEBRUARY 2026, Pits eter our waste wns. cxac.con forrovsns coh OTT ] S Group Bil No. 75062024051 / 02267 
+
+588 | Electricity_Bill | conf=0.286 | 4154050_4154050_20260619091842.jpg
+   text: | न 277 জন सारांश ஆ । नाप /पता IVRS क्रमांक १ (1111 ರಗ 777775 লা वाई भेयालाल गळी ने. २ बजरंग कालोनी గ सर्वित क्रमांक 301 11९9-78) सर्सिंहपुरा ண்‌ எனா?
+
+589 | Aadhaar | conf=0.303 | 4154087_4154087_lms_20260619131228623.pdf
+   text: नॉथ(cid:330) िबहार पावर िड(cid:720)(cid:332)ी(cid:623)ूशन कंपनी िलिमटेड (cid:733)ाट(cid:330) (cid:366)ीपेड िवधुत िबल (cid:366)मंडल : HAZIPUR अवर- (cid
+
+590 | Unclassified | conf=0.0 | 4154088_4154088_20260619092313.jpg
+   text: 7» ee 8 © @& &€ @ @ ‘“ paren IE Ws Axe ot 7 grea. Se fast pita IA A—012 ery Tet, UG 01308 (3.4 fra 713 Way 14: aiest GSTIN ; O9AFGFS4590C1ZT ial URNOS
+
+591 | Unclassified | conf=0.0 | 4154095_4154095_20260619092222.png
+   text: 5:57 eal) > (21 SLOANG NE = Loan Application Status Thank you for your application! It’s currently under review by our team. We'll notify you once a d
+
+592 | PAN | conf=0.55 | 4154105_4154105_20260619110222.jpg
+   text: STAHL INCOME TAX DEPARTMENT Nae * SC eral Atal WCal Ais Permanent Account Number Card DAHPP9525H PULLUR! DAMODAR Crat ai Atal Father's Name DEVENDER P
+
+593 | Receipt | conf=0.247 | 4154111_4154111_20260619111032.jpg
+   text: 8 “til @o Just now v AD-KWING-P Youvehicle [Cash Bridge]We received yo... Secured by | Tas enee NISHTHA LEASING PRIVATE LIMITED Payment Success! Thank
+
+594 | Unclassified | conf=0.0 | 4154116_4154116_20260619092539.jpg
+   text: 
+
+595 | Cheque | conf=0.467 | 4154125_4154125_20260619093009.jpg
+   text: 9:08 & Vox SRS NR € Account Statement.pdf Arn situa waeiin dos oS Indian Overseas Bank Report Generation Date & Time : 12-05-2026 21:06:14 STATEMENT O
+
+596 | Unclassified | conf=0.0 | 4154133_4154133_20260619093700.jpg
+   text: 
+
+597 | Unclassified | conf=0.0 | 4154144_4154144_20260619092748.jpg
+   text: 
+
+598 | Bank_Statement | conf=0.7 | 4154155_4154155_20260619093238.jpg
+   text: Creat BILLIREPORT mec >< ym MAIN LICENSEE FOR ELECTRICITY (GRID SUPPLY) NEO TOWN MAINTENANCE SERVICE PROVIDER PAN No: GSTIN: O9AALFP7744D1ZX UNIT DETA
+
+599 | Unclassified | conf=0.0 | 4154159_4154159_20260619092933.jpg
+   text: 
+
+600 | Voter_ID | conf=0.296 | 4154183_4154183_20260619093155.jpg
+   text: ? airtel Prepac Recue Super Sat case or super Sa eu Super 570 NUD oraancazenacize Pace on or omen Pena 2 cue ve ‘ables ae pores) e amour ®) rae Anau a
+
+601 | Electricity_Bill | conf=0.286 | 4154209_4154209_20260619102938.jpg
+   text: ELECTRICITY BILL WIS BILL SHALL NOT BE A ROOF OF LAWFUL ICCUPATION OF PREMISES SE_1-BOND. MENTIONED HERE UNDER ED, DHENKANAL 11000 FOR: 1. OMONTHS 1५ 
+
+602 | Unclassified | conf=0.0 | 4154217_4154217_20260619094054.jpg
+   text: potas asoass/Pra potas etsoates/ Prev Ai 14992.0 shoals 4,000) 1 sovdiconsumplions its) 48.000 como Od 1.000KW aaot agar row F 1.0 433 ob Das* le 1.0x
+
+603 | Electricity_Bill | conf=0.286 | 4154275_4154275_20260619094324.jpg
+   text: faae # aftada aaeht arftrere DATA REGARDING CHANGE OF SUPPLYING DISTRIBUTOR Anon! CO mae f NA qe ahaa ahr oad oa. Ic i ies i FIRST CHANGE SECOND CHANG
+
+604 | Unclassified | conf=0.0 | 4154275_4154275_lms_20260619120415153.pdf
+   text: - + iL t ah > See . | Pes 4. aA, = Ms 1 ps Fi (2.90 fy | a n=! a ri taal “| cal tl yu r | = “a | i 4 ae hoe Pe
+
+605 | Gas_Bill | conf=0.7 | 4154314_4154314_20260619094738.jpg
+   text: ae GRUHALAKSHMI ENTERPRISES (0000125505) SP indiangil D-45 PHASE Il, IDA JEEDIMETLA HYDERABAD, eu MEDCHAL MALKAJGIRI, HYDERABAD, DIST. MEDCHAL MALKAJG
+
+606 | Gas_Bill | conf=0.7 | 4154314_4154314_20260619094753.jpg
+   text: ae GRUHALAKSHMI ENTERPRISES (0000125505) SP indiangil D-45 PHASE Il, IDA JEEDIMETLA HYDERABAD, eu MEDCHAL MALKAJGIRI, HYDERABAD, DIST. MEDCHAL MALKAJG
+
+607 | Unclassified | conf=0.0 | 4154324_4154324_20260619103950.jpg
+   text: re ee ed ee Aipealis AiGals ao or
+
+608 | Electricity_Bill | conf=0.519 | 4154333_4154333_20260619112559.jpg
+   text: BN ( Consumer: VIDYA SAGAR MANJU DV x AP-Saniiv Goenka © Group. . Sontear | Billing Address: zi} : i | fea Hor at gai Geer au PRRHAN AS, DHANAS, Mobil
+
+609 | Unclassified | conf=0.0 | 4154383_4154383_20260619095416.jpg
+   text: 
+
+610 | Unclassified | conf=0.0 | 4154414_4154414_20260619095424.jpg
+   text: 
+
+611 | PAN | conf=0.55 | 4154462_4154462_20260619100126.jpg
+   text: 11340 €§@@e © Noy Me al S64 sul QO @ Offline |content://con + +] DESH KE HUM HAT RAKSHAK a Directorate General Central Reserve Police Force Print Pay 
+
+612 | Unclassified | conf=0.0 | 4154478_4154478_20260619110131.jpg
+   text: 
+
+613 | Electricity_Bill | conf=0.286 | 4154481_4154481_20260619101616.jpg
+   text: rz RP- Sanjiv Goenka YOUR ELECTRICITY p: ‘ Group Please refer to our we! 9 Legacies o.: 48208012010 / 05265 ASHOK SIL. omer ID. 48909981463 3-FR;FL-12
+
+614 | Gas_Bill | conf=0.7 | 4154484_4154484_20260619100428.jpg
+   text: e Wad fee ) i (190221)... osm Q3AMXPKOO7T3G122 or SH INDANE SERVICES OS a | a ROUAID af ’ — i a po te — ei ineliar ee * 7 aif i Igoe Kot hairan Ro ARS
+
+615 | Unclassified | conf=0.0 | 4154491_4154491_20260619100300.jpg
+   text: ELECTRIC EDGE 16, 2024 | Address 1243 French St, Metropois: a Thank you for your business! Electric Edge 7890 Anyroed, Motropolis | electricedge.com p
+
+616 | Unclassified | conf=0.0 | 4154544_4154544_20260619100600.jpg
+   text: 
+
+617 | Electricity_Bill | conf=0.286 | 4154545_4154545_20260619101122.jpg
+   text: Boriwed Ich ws aaTom 8030 Dads Icha dex / ELECTRICITY BILL GSTN No; 22AACCB14126 129 0/0. AEE(Ela.) W6-B YATARA YANAPURA Account Details e90* e90* Goa
+
+618 | Gas_Bill | conf=0.7 | 4154557_4154557_20260619105220.jpg
+   text: esti -ctitcaicensccccccccntateaa: -SHREEJI GAS SERVICE (Dealer Code ; 41054002) 13-Sea View Building, Plot No. 6, Sector No. 8, Charkop, Kandivali (W)
+
+619 | Electricity_Bill | conf=0.519 | 4154559_4154559_20260619101730.jpg
+   text: 1:38 @M 338 - OF & 4 OHs6% - Paytin Electricity Bill Paid Successfully @ 27 Mar, 9:24 PM View details Dakshin Haryana Bijli Vitran (DHBVN) 8334301000 
+
+620 | Unclassified | conf=0.0 | 4154577_4154577_20260619101206.jpg
+   text: 
+
+621 | Electricity_Bill | conf=0.286 | 4154586_4154586_20260619100940.jpg
+   text: ae Bava Dare Dale mii Tt ’ WA wih) & GOWUSeD A ' y edtdy, cat Oev/ CLEOTRIGITY Bit SINN Oe AEE 1a.) C2JALAMALL Acorn! Delails erot anes* woak / AA No 
+
+622 | Invoice | conf=0.7 | 4154601_4154601_lms_20260619132924889.pdf
+   text: Domestic PNG Connection VAT RETAIL INVOICE C ustomer details ID 1000796115 Type Domestic UPI-Scan & Pay Name TUSHAR SURYAKANT KANSARA Address K-104, S
+
+623 | Electricity_Bill | conf=0.519 | 4154623_4154623_20260619101529.jpeg
+   text: Ora Whe if |4-|7 uoriwed du,st idwoem dod Adabas ch,at Def / ELECTRICITY BILL GSTN No: 29AACCB14126125 0/0.AEE(El0,) E11-RAMMURTHY NAGAR Account Detai
+
+624 | Aadhaar | conf=0.7 | 4154642_4154642_20260619101529.jpg
+   text: jens ont HATUyre sree Went gedseobd dda rod : Unique Identification Authority of India Nacoded Roa Enrolment No.: 0013/28006/10109 To daca S Mohammed 
+
+625 | Unclassified | conf=0.0 | 4154644_4154644_20260619101401.jpg
+   text: 10:13 @& € Earnings Day 30D 2 all “iil GD ¥ @ Share May v £44678.77 May 2026 rae oe 1-3 4-10 639 Orders Order earning Incentive 4° e) % oy 4 x is 0 11
+
+626 | Aadhaar | conf=0.303 | 4154646_4154646_20260619101853.jpeg
+   text: नर खा ख्या 450260508000790 ता संख्या 40219683911 દૂ જ सख्या 72/૮/ર/22 77064૭ az 12057714 विप्लाई प्रकार RTS-1/10.7 4.0KW 31-03-2026 90-04-2026 30 दिन 
+
+627 | Electricity_Bill | conf=0.7 | 4154660_4154660_lms_20260619110709504.pdf
+   text: DAKSHIN HARYANA BIJLI VITRAN NIGAM (A Government of Haryana Undertaking) Website:www.dhbvn.org.in Electricity Bill *36855500007799180620267912* 3 6 8 
+
+628 | Receipt | conf=0.481 | 4154684_4154684_20260619101826.jpg
+   text: 4:17 @0248) @ 8 ull < You 12 minutes ago 4 > 27 Tamil Nadu Power (TNPDCL) °1,811 @ Completed 11 Jan 2026, 3:57 pm Bill date Due date Jan1 Bill number 
+
+629 | Receipt | conf=0.481 | 4154684_4154684_20260619101841.jpg
+   text: 4:17 @0248) @ 8 ull < You 12 minutes ago 4 > 27 Tamil Nadu Power (TNPDCL) °1,811 @ Completed 11 Jan 2026, 3:57 pm Bill date Due date Jan1 Bill number 
+
+630 | Receipt | conf=0.481 | 4154684_4154684_20260619101901.jpg
+   text: 4:17 @0248) @ 8 ull < You 12 minutes ago 4 > 27 Tamil Nadu Power (TNPDCL) °1,811 @ Completed 11 Jan 2026, 3:57 pm Bill date Due date Jan1 Bill number 
+
+631 | Receipt | conf=0.481 | 4154684_4154684_20260619101933.jpg
+   text: 4:17 @0248) @ 8 ull < You 12 minutes ago 4 > 27 Tamil Nadu Power (TNPDCL) °1,811 @ Completed 11 Jan 2026, 3:57 pm Bill date Due date Jan1 Bill number 
+
+632 | Unclassified | conf=0.0 | 4154796_4154796_lms_20260619120959609.jpeg
+   text: 614 voy SG+! all [| Kas NR «4 7540 WM # & e 13 Jun > € 7:49 am w @) Back up now 12/2027 mpleted : Completed < 23 + W Share Edit Add to Bin
+
+633 | Electricity_Bill | conf=0.7 | 4154796_4154796_lms_20260619122157491.pdf
+   text: www.tpcentralodisha.com Bill of Supply of Electricity Consumer Name : Ishanki Mishra Rebate Date : 01/06/2026 Due Date : 01/06/2026 Address Details : 
+
+634 | Unclassified | conf=0.0 | 4154806_4154806_20260619102135.jpg
+   text: 
+
+635 | Unclassified | conf=0.0 | 4154900_4154900_20260619103228.jpg
+   text: 
+
+636 | Telecom_Bill | conf=0.7 | 4154957_4154957_20260619103142.jpg
+   text: 31 BOLwMMO Oh fH Mull € VIL_bill_9930... < Every 3000 sheets of paper cost usa tree Let's conserve. SMS ACTGOGREEN TO 199 (toll free) to get your bill
+
+637 | Aadhaar | conf=0.55 | 4154959_4154959_20260619134713.jpg
+   text: Call 1972 CUNTOMLK ( (RE 247 APSPI) ' Vemand / Disconnection wolice \ I\ 1 [db GARGL A WILL DAT AVE RE Mune Ni) hy (| | NEL LORE 02 03-26 10:56 BILL N
+
+638 | Electricity_Bill | conf=0.286 | 4154989_4154989_20260619102727.jpg
+   text: porrart asl ‘ Tia rent, Hard “80° = ua. iy for Month of March 2026 o_o oar :_ ar ses i n> | ook Fate No.4 399277 ae yn navn ZANE! cea = GAN 1939707 | 
+
+639 | Electricity_Bill | conf=0.286 | 4155006_4155006_20260619105754.jpg
+   text: PAVAKAPLR Pb425V0- 100) 31142 1530040 10640683 0 SL-IrDA XW XW 0 DOMESTIC <A SUB CAT :1 PH :1 a PRESENT PREVIOUS _ WER STATUS 01 01 we 17 163 16918 AV
+
+640 | Unclassified | conf=0.0 | 4155011_4155011_20260619103109.jpg
+   text: io
+
+641 | Electricity_Bill | conf=0.286 | 4155012_4155012_20260619105320.jpg
+   text: 221934. 9 st ક. 2 CARO SERIAL NO. quien ೫. 7 121618 724212 | CONSUMER NO 6 me. ೫. एवं ஸ்‌ ૬.૪ NO. & DATE: me. ೫. एवं दिनांक G48)" உ ౧2౯) sv. ರಾ 245೧58
+
+642 | Unclassified | conf=0.0 | 4155017_4155017_20260619103437.jpg
+   text: i tRibs gins Ge smsaY 7715012345 SRO 7743012345 seed o& wag aT HVATE INVMo? DORN SOP Rees | 797 RIASECODE <6 GSTIN©O6OF IF DEC MGs Tee eto ANIL KUMOBA
+
+643 | Receipt | conf=0.481 | 4155051_4155051_20260619103014.png
+   text: 9:34 9 eeeee. oe Mr. Manish Mishra. 9/4 9/4,9 Hsr Sector 6 1st Cross Road Ayya Matha Temple 560102 Bangalore South Bangalore Karnataka India Registere
+
+644 | Telecom_Bill | conf=0.7 | 4155051_4155051_lms_20260619111503500.pdf
+   text: Jio Number : 918031699585 Scan & Pay Mr. Manish Mishra Account Number : 410638871687 9/4 9/4,9 Statement Number : 430011743741 Hsr Sector 6 1st Cross 
+
+645 | Electricity_Bill | conf=0.7 | 4155051_4155051_lms_20260619111600259.pdf
+   text: BESCOM GSTN No: 29AACCB1412G1Z5 Office of the Asst. Executive Engineer (Ele.), C, O&M Sub-division - S20 AGARA RR No. Account ID Bill No. Billing Peri
+
+646 | Unclassified | conf=0.0 | 4155054_4155054_20260619104041.jpg
+   text: Gun
+
+647 | Unclassified | conf=0.0 | 4155063_4155063_20260619103212.jpg
+   text: 
+
+648 | Unclassified | conf=0.0 | 4155066_4155066_lms_20260619133119379.png
+   text: Dot wJIf/Bi Beorr Bs08/R Oe Bou, /Biii No rina 40908) we sConsumplin(l fU0u Wh movey 10 BS/Reci Ber *ay i OF Pawel Facto
+
+649 | Gas_Bill | conf=0.7 | 4155092_4155092_20260619104751.jpg
+   text: 10:47 S©O&G° eee < DOC-20260311-WA0001... & TRIVENI GAS SERVICE (0000123852) TRIVENI GAS SERVICE Address:: PLOT NO. 93, KRISHNA NAGAR,, PATRKAR COLONY
+
+650 | Unclassified | conf=0.0 | 4155109_4155109_20260619103735.jpg
+   text: 
+
+651 | Electricity_Bill | conf=0.286 | 4155154_4155154_lms_20260619132718538.jpeg
+   text: KSZEB 2 -geminw! geste 1912 CUSTOMER CARE 2447 Deeianrd Dt tern mention Hotlre (An pat 200-122 of Gupply Cade ana) Kote OBTIN JIAAROKI777HATT Velleotk
+
+652 | Electricity_Bill | conf=0.286 | 4155181_4155181_20260619103836.jpg
+   text: కై ॥ OF SUPPLY FOR THE 1 . 8625 ಹೂ అల कार అ बॉल BILL O ౬ MONTH OF - ऑक्टोबर-2025 6 ఇర 80 గ్రోల 717003 £/€ 0 76] हक क्रमांक :170144028182 ட்ட પે :09%44
+
+653 | Unclassified | conf=0.0 | 4155246_4155246_20260619110627.jpg
+   text: 400 6048 t4ne is whe 0 3, CURA Be] Faarverciengs Ca a ed te teed cere i a 2 : 5 : z : z Z z 5 > z 3 $ 3 rs # BONO 40ie vent eens $68 bee 498 mmr ese ‘
+
+654 | Unclassified | conf=0.0 | 4155246_4155246_20260619110649.jpg
+   text: 400 6048 t4ne is whe 0 3, CURA Be] Faarverciengs Ca a ed te teed cere i a 2 : 5 : z : z Z z 5 > z 3 $ 3 rs # BONO 40ie vent eens $68 bee 498 mmr ese ‘
+
+655 | Gas_Bill | conf=0.7 | 4155250_4155250_20260619105258.jpg
+   text: Order Type | Cons No/ID Name Address | Landmark | Category/Area Equipment/Qty | Quota NO.23, PERIYANAYAKI STREET LAK IVRS : 7718955555 Ph: 04424967621
+
+656 | Gas_Bill | conf=0.7 | 4155254_4155254_20260619104414.jpg
+   text: 10:43 €@8O™ - € +91 78369 65176 17 June, 15:12 DISTRIBUTOR CODE : 41016397 Address 772, DADABARI BEHIND ALKA CINEMA p SIKAR ROAD.JAIPUR.JAIPUR 1 = GAS
+
+657 | Receipt | conf=0.481 | 4155276_4155276_20260619104348.jpeg
+   text: d.) ION (Reg ASSOCIAT MPLEX RESIDENTS We ecg ee 5 oida,Ur. Sf N HOME O° Builder's AreaGreater Gate :0120-4544611 / ENIOR CITIZE scHe, P-4 Secretary :0
+
+658 | Unclassified | conf=0.0 | 4155276_4155276_lms_20260619113300690.pdf
+   text: 
+
+659 | Aadhaar | conf=0.55 | 4155290_4155290_20260619115752.jpg
+   text: Completed Order Type Cons No/ID Name |, Address 4 Category/Area } Equipment/Oty, * Quota Sa Sri Lakshmi Narayana Indane Gas Agencies SStMisserHeRszis 
+
+660 | Unclassified | conf=0.0 | 4155298_4155298_20260619105203.jpg
+   text: 
+
+661 | Electricity_Bill | conf=0.7 | 4155300_4155300_20260619110034.png
+   text: i BVN 4501822000774010 DAKSHIN HARYANA BIJLI VITRAN NIGAM (A Govt. of Haryana Undertaking) ‘Website: www.dhbvn.org.in Electricity Bill 42026796 a> Dup
+
+662 | Bank_Statement | conf=0.526 | 4155313_4155313_20260619110105.jpg
+   text: 8:23 all all @) Postpaid Consumer Virtual A/C no.(NEFT/RTGS) Sub Division * CHANDANKIYARI v Enter Consumer/Account No * SMTDO055 Consumer Name PRAHLAD
+
+663 | Invoice | conf=0.495 | 4155373_4155373_20260619105124.jpg
+   text: CIN No. L4oz00GJ20125GC069118 GST TAX INVOICE/ VAT RETAIL INVOICE (SUS OMER DETAILS aaa el CUSTOMER HO: Sonnous70601 . HANS: SHCTIANDIA Dalya ial PANG
+
+664 | Electricity_Bill | conf=0.7 | 4155454_4155454_20260619111441.jpg
+   text: Ye en wen -«@ e FRO WALK A \rewas ay Ser VASANTHAM™ fie Arere ?7e0411 SC No. 2804 21591 “26 7 - SOO 4: 455 USC No. 101987250 Nerme: T SHANKAR Ador: 10
+
+665 | Salary_Slip | conf=0.523 | 4155467_4155467_20260619105854.jpg
+   text: GKH GKH INDUSTRIES YOLVUVES ig BUILDING PERFORMANCE. DELIVERING TRUST. TO, PAY SLIP FOR THE MONTH OF MAY 2025 YASH KUMAR GUPTA EMPLOYEE CODE SENIOR MA
+
+666 | Unclassified | conf=0.0 | 4155502_4155502_20260619110400.jpg
+   text: 
+
+667 | Gas_Bill | conf=0.519 | 4155550_4155550_20260619110536.jpg
+   text: ரவ न... y ப GAS(YOUR FRIENDLY GAS YOUR FRIENDLY GAS YOUR FRIENDLY GAS YOUR FRIENDLY G JOUR FRIENDLY GAS YOUR FRIENDLY GAS YOUR FRIENDLY GAS YOUR FRIEN
+
+668 | Unclassified | conf=0.0 | 4155551_4155551_20260619111639.jpg
+   text: 
+
+669 | Unclassified | conf=0.0 | 4155552_4155552_20260619110717.jpg
+   text: 
+
+670 | Unclassified | conf=0.0 | 4155559_4155559_20260619112503.jpg
+   text: 
+
+671 | Unclassified | conf=0.0 | 4155561_4155561_20260619111238.jpg
+   text: 16:37 M@ & « x @ Bil ED f 26 ankofbaroda.bank.in + ; ik atredipic/Acknowledgement : wider # wa rag & afte fa ay cape Kindly note the Tracker ID m ure 
+
+672 | Bank_Statement | conf=0.526 | 4155578_4155578_20260619110834.jpg
+   text: Shege aearne reer enn as cag Sennen a rare 9 eo..ea8 # Ser coat hoe Setacrr Baooaiminy Dike beter: petite ser 143.000 91040 1 peserpdisencerpi 39,000 
+
+673 | Bank_Statement | conf=0.526 | 4155578_4155578_20260619112457.jpg
+   text: Shege aearne reer enn as cag Sennen a rare 9 eo..ea8 # Ser coat hoe Setacrr Baooaiminy Dike beter: petite ser 143.000 91040 1 peserpdisencerpi 39,000 
+
+674 | Unclassified | conf=0.0 | 4155622_4155622_20260619111349.jpg
+   text: 
+
+675 | Insurance | conf=0.282 | 4155626_4155626_20260619110820.jpg
+   text: My s ode Py Cat KY Roney \ 4 a8 13 os = G Q" Ly SHERKOTTI PAINTS PVT. LTD. PREMIUM MULSION f ipaints.com sherkott www
+
+676 | Unclassified | conf=0.0 | 4155699_4155699_20260619111620.jpg
+   text: 4105 - a < ACT Fibernet [AX INVOICE (Original for the Recipient) Papannagari Jagadish . Registered 6300553764 Mobile Email Id mavulurimallik@gmail.com
+
+677 | Electricity_Bill | conf=0.7 | 4155728_4155728_20260619112159.jpg
+   text: 21 0 @@@e M2 4G Rall Rall KsebBill_. : old.kseb.in < OQ ° x Vv KERALA STATE ELECTRICITY BOARD LIMITED DEMAND CUM DISCONNECTION NOTICE (As por Regulati
+
+678 | Electricity_Bill | conf=0.7 | 4155728_4155728_lms_20260619130007564.pdf
+   text: KERALA STATE ELECTRICITY BOARD LIMITED DEMAND CUM DISCONNECTION NOTICE (As per Regulation 122 & 123 of Kerala Electricity Supply Code 2014) Section [5
+
+679 | Bank_Statement | conf=0.293 | 4155732_4155732_20260619111707.jpg
+   text: F Payslip @SBI State Bank of India oe July 2025 PERNR/Emp. No. | - | PF Index No. Name | Probationary Officer _ Date of Birth | Position/Desig, LEARNI
+
+680 | Unclassified | conf=0.0 | 4155734_4155734_20260619111610.png
+   text: \ Mail Notice / x Successfully 2026-06-11 02:33:09 bad submitting 06-11 02:26 Bi Withdrawal N... 06-11 02:26 5000Rs credited to your A/C 046710083939 
+
+681 | Electricity_Bill | conf=0.519 | 4155752_4155752_20260619112455.png
+   text: Kerala Electricity (KSEB) %1,848 © Completed 19 Oct 2024, 4:24pm Bill date Due date Oct 14, 2024 Oct 24, 2024 Bill number Bill period 4502241008736 NA
+
+682 | Gas_Bill | conf=0.7 | 4155774_4155774_lms_20260619123928642.jpeg
+   text: NYTIME BBBBB23456 | Whatsare, 9222201122 | Bookngno. 9493602222 Tax Invoice STOMER DETAILS ORDER DETAILS »G ID: 2910 5212 0006 4678 Order No: 991214 o
+
+683 | Property_Document | conf=0.467 | 4155778_4155778_lms_20260619123710311.jpeg
+   text: Guntur Municipal Corporation PROPERTY MUTATION FEE RECEIPT Receipt No: 02/2021-22/263117 Receipt Date: 23-02-2022 12:27:06. Name: REDDY NIMMANAGARI MA
+
+684 | Aadhaar | conf=0.537 | 4155782_4155782_20260619112002.jpg
+   text: Lalgjer alletveupmpstt Pavithran Viswanathan Sheng. ciitvegnged Father : VISWANATHAN Obs prevDOB: 26/11/1995 agdnune » Male ~ eae Acti % NN. ‘Unique I
+
+685 | Gas_Bill | conf=0.7 | 4155783_4155783_20260619111826.jpg
+   text: 2:56 Qs ies ul Tl & <  elnvoice_2-005578116535 [| « GSTIN:: (4ADBFS9975LIZE. Phone No :: 2605270,2664971 SUNSHINE GAS AGENCY (0000107107) ‘Address:: I
+
+686 | Unclassified | conf=0.0 | 4155784_4155784_20260619112033.jpg
+   text: 
+
+687 | Unclassified | conf=0.0 | 4155804_4155804_lms_20260619132801401.pdf
+   text: Scanned with CamScanner Scanned with CamScanner Scanned with CamScanner
+
+688 | Electricity_Bill | conf=0.7 | 4155804_4155804_lms_20260619132921248.pdf
+   text: TGNPDCL GRUHA JYOTHI "0" BILL Dt 11/06/2026 Time 08:50 Bill No: 3538 MRID 9573332869 ERO ERO/KAZIPET(2136) Sec KAZIPET SC No. 22 02 51661 USC No. 1578
+
+689 | Electricity_Bill | conf=0.286 | 4155824_4155824_20260619112000.jpeg
+   text: gs 905 60 di8 02 40°" yeni yo/Gsi<¥* qiind wigs (MM) working 12181012911 MWHI/ALSI aril rod « Wa 092.00 ngyndeel osa0md 69.20 MuYyAsl j i adlawr nS al
+
+690 | Unclassified | conf=0.0 | 4155825_4155825_20260619113722.jpg
+   text: 
+
+691 | Electricity_Bill | conf=0.7 | 4155826_4155826_20260619112847.jpg
+   text: | 511 2026 042 = np-taneanena YQUR ELECTRICITY BILL FOR APRIL 2026-5 uae a2 », CESC < Siease refer to our website www.cesc.co.in for revised cash offi
+
+692 | Unclassified | conf=0.0 | 4155845_4155845_20260619112407.jpg
+   text: all good here! your bill is already paid Understood va) ul 46+ sul § 91% Bharat Connect
+
+693 | Unclassified | conf=0.0 | 4155845_4155845_20260619112515.jpg
+   text: all good here! your bill is already paid Understood va) ul 46+ sul § 91% Bharat Connect
+
+694 | Unclassified | conf=0.0 | 4155851_4155851_20260619112108.jpg
+   text: 
+
+695 | Receipt | conf=0.481 | 4155890_4155890_20260619112326.jpg
+   text: 11:17¢se8m Wine ioe sl vl < Paid Successfully Share Help Amount 11,979.80 @ Rupees Eleven Thousand Nine Hundred Seventy Nine and Eighty Paise Only SUB
+
+696 | Udyam_Certificate | conf=0.7 | 4155907_4155907_20260619112954.jpg
+   text: UDYAM REGISTRATION CERTIFICATE UDYAM REGISTRATION " np NAME OF ENTERPRISE SRELAKSHMIBRANTH POWER LOOMS Zi [SNo. |” Classiticntion Year | Enterprise Ty
+
+697 | Unclassified | conf=0.0 | 4155915_4155915_20260619112420.jpg
+   text: 
+
+698 | Telecom_Bill | conf=0.7 | 4155919_4155919_lms_20260619120239803.pdf
+   text: Jio Number : 914035655098 Scan & Pay Mr. Nallapareddy Satish Reddy Account Number : 410579624092 Flat No B 1022 Flat No B 1022,raghavendra Mirra State
+
+699 | Electricity_Bill | conf=0.7 | 4155920_4155920_20260619112549.jpeg
+   text: 3119988 ~ Done Nz19 /NZ190748 / 0578S poz wise TORRENT ="... Sage To sooroas2rs cu Beal: POWER Dingmage ons Dietribution date 24/05/26 = YOUR DETAILS 
+
+700 | Unclassified | conf=0.0 | 4155963_4155963_20260619112623.jpg
+   text: 
+
+701 | Electricity_Bill | conf=0.7 | 4155990_4155990_20260619113042.jpeg
+   text: ಅ 13 ந Meter Status: Normal 48 Bill Period: 0.93/ | ર E E દ E fe E శ్‌ ન ટ E woud बिलींग युनिट : 4540 वीज पुरवठा देयक BILL OF SUPPLY FOR THE MONTH OF 
+
+702 | Electricity_Bill | conf=0.7 | 4156017_4156017_20260619113159.jpg
+   text: LTE+ wt 1:34 OAD = 26 bps.dgvcl.co.in/Bill DAKSHIN GUJARAT VIJ COMPANY LIMITED ADDRESS : "Urja Sadan’ Nana WeesiTe _ [| Varachha Road, Kepodea, SURAT-
+
+703 | Gas_Bill | conf=0.7 | 4156019_4156019_20260619113136.jpg
+   text: = _~Indianoil vim ht Sergey OF Se, pe uf Doddakalasandra Uttarahalli, BAN IVRS :8454955555 Ph:08026322355 Order Type Cons No/ID Name Address | Landmar
+
+704 | Food_Bill | conf=0.233 | 4156021_4156021_20260619113258.jpg
+   text: zomato I
+
+705 | Bank_Statement | conf=0.526 | 4156021_4156021_lms_20260619132749753.jpeg
+   text: KARI GOPI Credit Card No, AG32O02XXXKKKBSZS "4:3 30-4: NANOIRAIUTHGTA NANDIAASUTHOTA: Alternate Account Number 001016230016498522 JBRPATLA BAPATLA EAS
+
+706 | Bank_Statement | conf=0.293 | 4156053_4156053_20260619113656.jpg
+   text: BOARD GHAR, BODAL IL DEV SIKART SAT RD.KADAM T: PGS (N) CALL € in - 700111 sumer Ed 22.697. a8 41222 No Pr Reading {5348.00 14400. 00 West Bengal Stat
+
+707 | PAN | conf=0.55 | 4156057_4156057_lms_20260619123831481.pdf
+   text: BBllaacckk MMoonntthhllyy SSttaatteemmeenntt Bhavyashree P Total Amount Payable: Due Date: Registered Email: ₹1,772.12 28 Jun 2026 bhavyamane1417@gmai
+
+708 | Electricity_Bill | conf=0.286 | 4156060_4156060_20260619113907.jpg
+   text: te “ral Gs) G APEPDCL Q Nani . 115654G351000077 My Consumption (units) @ 70 ie) Jul AugSep Oct NovDec Jan Feb Mar Apr MayJun Payment History @ 2400 13
+
+709 | Electricity_Bill | conf=0.286 | 4156060_4156060_20260619114224.jpg
+   text: te “ral Gs) G APEPDCL Q Nani . 115654G351000077 My Consumption (units) @ 70 ie) Jul AugSep Oct NovDec Jan Feb Mar Apr MayJun Payment History @ 2400 13
+
+710 | Receipt | conf=0.481 | 4156078_4156078_20260619114120.jpg
+   text: Paid to Zepto Marketplace Private %210 Limited zepto.payu@axisbank Transfer Details “A PhonePe Transaction ID T2606161740036072445828 ih Debited from 
+
+711 | Aadhaar | conf=0.303 | 4156096_4156096_20260619113801.jpg
+   text: OM: Bi 26 H.C Te 2.32, care Hes, Tae, mrerere - 416115 : Address: W.No.20,H.No.867,Gat No,132, Swaml Mala, Ichalkaran|l, Hatkanangale, PO: tchalkaranj
+
+712 | Electricity_Bill | conf=0.286 | 4156099_4156099_20260619114518.jpg
+   text: 7:15 @ tea villa € Pay connect adany ~Adani Electricity M... 154117312 Bill Details HIDE Customer > SAMEER MAHTAB Name SHAIKH Bill Number > 1004918832
+
+713 | Electricity_Bill | conf=0.286 | 4156119_4156119_20260619113202.jpg
+   text: LMV | SANC.LOAU: |! i MAX.DMD: 1.0U READINGS “PREVIOUS PRESENT 1405.00 Vi » 12? 00 NACE KWH: 1362.0 04-12-2025 DT: 04-11-2025 KWH UNi}c. 43.00 BILLED 
+
+714 | Electricity_Bill | conf=0.7 | 4156167_4156167_20260619114338.jpg
+   text: | NE YOUR ELECTRICITY BILL FOR *Mantce 2026° AS8 RP- Sanity Goenka Se ice our monte worwzorecoinfor revised conn tice operating timid < aK Seo saa Bll
+
+715 | Electricity_Bill | conf=0.286 | 4156184_4156184_20260619134142.jpg
+   text: { 4 SO a) EL Ec TRICITY Butt SIN No: 294ACCH14 126 1)5 2upleata:t WARE.) Ka-nA LAY Account Deteli “4R8 Your or, >a 00" oak / AA Ny Nowras6s 28 ao. ld 
+
+716 | Unclassified | conf=0.0 | 4156227_4156227_20260619113909.jpg
+   text: 
+
+717 | Unclassified | conf=0.0 | 4156232_4156232_20260619114118.jpeg
+   text: Oe, ACASHCREDIT BILLY x" 905/202 T IRUMALA XEROX Bus Stand Road, SVG Enclave, Shop. 2, VIJAYAWADA. CELL : 9885123911 Sri / Smt. / M/s. BAAS. WEHAT AAT
+
+718 | Electricity_Bill | conf=0.286 | 4156233_4156233_20260619115228.jpg
+   text: dyast Dex ELECTRICITY BILL 0.0 Ace (Ela ) HASAN RURAL-2 visso11 C416047149 1412129 Nets Persanal Details i Name and Address TTAYYA ULUVARE, SHANTHIGRA
+
+719 | Bank_Statement | conf=0.526 | 4156238_4156238_20260619114603.jpg
+   text: 1 f™ @ pay.inetwireless.co.in + i plus networks 1:42 @ private limited Original Copy INVOICE 341 Date 18 Jun 2026 FRANCHISEE : INET COMMUNICATION INTE
+
+720 | Receipt | conf=0.7 | 4156253_4156253_20260619114441.png
+   text: TRANSACTION DETAILS Account Number: XXXXXXX3187 Amount: = 120.00 Mode of Transfer: UPI Transaction Date: 11/04/2026 Narration TRANSFER TO XXXXXXXXX209
+
+721 | Electricity_Bill | conf=0.286 | 4156266_4156266_20260619114147.jpg
+   text: fer Teng 18a PR. ge MRO/2023, 1 ig 32925 1 ater Fre / AY: DEC25/06/12/2025 13:03:30 2. SUS ay ANY; AEN ~OM_GUDHAGORJI 3.Sat Gey - 17610104 4%. te - 12
+
+722 | Unclassified | conf=0.0 | 4156329_4156329_20260619115652.jpg
+   text: 
+
+723 | Electricity_Bill | conf=0.286 | 4156335_4156335_20260619114807.jpg
+   text: AEN_OM_ _ 4030290 210501030028 am SITA RAM SEN S.Snsitem am oat HANUNA 10090/REGULAR 6/1000KA VaR ats DOMESTIC/1000 ahaa me( 4/@i.01.): 0. rears ay) «
+
+724 | Electricity_Bill | conf=0.286 | 4156358_4156358_20260619114643.jpg
+   text: DHOLKAK Baraumer Nol? AONOOOHT 4 MU AETIAT ME ALIANE mM AK WANA VANTIN \ ) JALAL EU 1A HULA TEE ANIME DAN Al) Wi) NOY UU Tart We a Were Har iat WAN AR
+
+725 | Receipt | conf=0.481 | 4156391_4156391_20260619114734.jpg
+   text: 16:16 OAC a x y P482009414... <e ml : ‘tal.wbsedcl.in Transaction Receipt WEST BENGAL STATE ELECTRICITY DISTRIBUTION COMPANY LIMITED (A GOVERNMENT OF 
+
+726 | Unclassified | conf=0.0 | 4156426_4156426_20260619115725.jpg
+   text: | \ ' 3 in Oe = AY RS LL, 12 d } ‘\ = m~ 2 SG) CO) /_ SSP > (4 ¢ ] 4 First choice of e Shot by DEVIL BOY
+
+727 | Unclassified | conf=0.0 | 4156427_4156427_20260619121305.jpg
+   text: 
+
+728 | Bank_Statement | conf=0.526 | 4156428_4156428_20260619121102.jpg
+   text: —_— IndusInd Bank NK LEGEND CREDIT CARD STATEMENT NOUSIND Bs Provious Balance % 70,936.05 0 +) Purchases & Other Chargas Your Momo Moment Awaits. Pay 
+
+729 | Unclassified | conf=0.0 | 4156436_4156436_20260619115002.jpg
+   text: ie PURE K Meter Ste Ba Penoc 064 2290403 BILL OF SUPF SACHIN VILAS N WSR Ber ara 1 O3/interes SN 6/1, TUKAI DARSHAN. 4123 412308 SUB-DN /BUNDGARDEN 0/
+
+730 | Unclassified | conf=0.0 | 4156436_4156436_20260619115015.jpg
+   text: ie PURE K Meter Ste Ba Penoc 064 2290403 BILL OF SUPF SACHIN VILAS N WSR Ber ara 1 O3/interes SN 6/1, TUKAI DARSHAN. 4123 412308 SUB-DN /BUNDGARDEN 0/
+
+731 | Unclassified | conf=0.0 | 4156438_4156438_20260619121254.jpg
+   text: 
+
+732 | Unclassified | conf=0.0 | 4156482_4156482_20260619115520.jpg
+   text: ZO'ETT 2 aiqedeg puewag un /seece ge fe 00'0 pesg 40 1980, £78 8 10 se9Cag2 ; 00°0 sia/oee ; 00°0 jsoruy/&ce SN 00'0 AYBURd 14/f2052 gic? EB sellieya 
+
+733 | Invoice | conf=0.7 | 4156494_4156494_20260619115601.jpg
+   text: Invoice A00001 Invoice No Invoice Date May 27, 2026 Due Date Jun 11, 2026 Billed By *Dhananjay Bharti Bihar, India Phone: +91 89697 18564 Country of S
+
+734 | Driving_License | conf=0.3 | 4156539_4156539_20260619120001.jpg
+   text: 1:57 G&D @ NE 1248 lB ull B5%B BEST - Brihan Mumbai Electricity %3,830 Bill date Due date Jun 1, 2026 Jun 24, 2026 Bill number Bill period 01062026324
+
+735 | Unclassified | conf=0.0 | 4156564_4156564_20260619120207.jpg
+   text: 
+
+736 | Telecom_Bill | conf=0.7 | 4156564_4156564_lms_20260619132622490.pdf
+   text: POSTPAID Wi-Fi MONTHLY STATEMENT Mr. Aniket Shankar Gunjal Total Amount Payable: Due Date: Flat No 303 Aishwaryam niawara,More Vasti, Chikhali, Pimpri
+
+737 | Aadhaar | conf=0.303 | 4156579_4156579_20260619121543.png
+   text: नॉर्थ बिहार पावर डिस्ट्रीब्यूशन कंपनी लिमिटेड विधुत बिल ಷ್‌ বলে টেনে ত্র अवर प्रमंठल : MUUAFARPURGN) प्रशाखा பயல নাম RAMA SHANKAR SINGH खाता सख्या MUZ
+
+738 | Unclassified | conf=0.0 | 4156580_4156580_20260619121108.jpg
+   text: 
+
+739 | PAN | conf=0.55 | 4156584_4156584_20260619115926.jpg
+   text: - W08/Due Detw 26/05/2026 wedwodes 6 Ach st SUWOVeED AMD Oc, WF er / ELECTRICITY BILL GSTN No: 29AACCC6636P 121 PAN : AACCC6636P BO: BGS § HI Pf a 0/0
+
+740 | Electricity_Bill | conf=0.519 | 4156675_4156675_20260619121158.jpg
+   text: SON Yorn a rnd 0h 8p A th er po i a lo a ee en te rer ed nt (,9) \JIJABAI ANANDA YADAV KAILASH NOR SOC CHL 5 A-25 PARKSITE CLY AD} [ANANOGADH VIKHROLI
+
+741 | Electricity_Bill | conf=0.286 | 4156680_4156680_20260619133707.jpg
+   text: N Addins PRiL NO 4160/2 SAL BABA NAGAR obit No: 9010904489 Email ID: STR CODE: 1507097518 SD AVAILABLE: 200 Cat:1B(11) DOMESTIC Contracted Load 1.00 K
+
+742 | Telecom_Bill | conf=0.233 | 4156696_4156696_20260619123051.png
+   text: ME2729100364529... 18 Etat! Ms. Sumathi S NO 25 2ND CROSS.VINAYAKA NAGAR Extension,Bangolor a North Bangalore VINAYAKA NAGAR Extension Bongaluru Urban
+
+743 | Unclassified | conf=0.0 | 4156698_4156698_20260619122109.jpg
+   text: 
+
+744 | Unclassified | conf=0.0 | 4156738_4156738_20260619121044.jpg
+   text: CAN) : LOO 99 d f ), ¢, F, f . DOEPOMIO’S BD: 09.0895, 096 23.05 Moe) 95 69°45 TPoo wot soe) . &eo~'58) oNOGWAXUWD : a ITC 7 WIYL OCD NOD ' A. | 3 & S
+
+745 | Unclassified | conf=0.0 | 4156762_4156762_20260619121526.jpg
+   text: 
+
+746 | Receipt | conf=0.481 | 4156763_4156763_20260619122216.png
+   text: 2/18/22, 5:16 PM DHBVN Dear DHBVN Customer,Please register your Mobile Number for availing following Services. 1. Bill and Payment Alerts 2. Bill Enqu
+
+747 | Unclassified | conf=0.0 | 4156774_4156774_20260619121738.jpg
+   text: 
+
+748 | Electricity_Bill | conf=0.286 | 4156776_4156776_20260619121207.jpg
+   text: * * &. ‘dd, ye ek | ELECTRICITY BILL ie STN No 29AACCHI4126 125 Ov AEE (Ele ) W7-AAJARAJESNIVAAINAGABA Accaunl Datails 30% 08 doal/ BA No W7EH20776 | 
+
+749 | Electricity_Bill | conf=0.286 | 4156784_4156784_20260619121320.jpg
+   text: orivedy ack 2 OGY. Aduoem dodo dobbs a) cha der ELECTRICITY BILL STN No: 29aacce14126125 0/0. AEE(Ela,) N4-PEENYA Account Details CCS: #oa§/AR No es =
+
+750 | Electricity_Bill | conf=0.519 | 4156802_4156802_20260619122332.jpg
+   text: Consumer Number (CA NO.): 9000 0009 5587 Name: ASK CORPO YOU CAN REACH OUTTO US AT: Ser? : RATION TOLL FREE NO.: 18002095161 ey (3 Ue Bm ere ST A WHAT
+
+751 | Salary_Slip | conf=0.523 | 4156812_4156812_20260619122252.jpg
+   text: 2016 % @ T On ERney 189BN CRPF, COMMD.189 BN CRPF, GAUSHALA, SHANTIPADA, BALANGIR, ORISSA-767002 PAY SLIP - NGO - MAY- 2026 PAY & AGCOLNTS OFFICE, NEW
+
+752 | Telecom_Bill | conf=0.467 | 4156849_4156849_20260619121623.jpg
+   text: 11:13 O& Kj Bul & € ¢ 8 Ww @& VI +) % © Download Print Share Mr. Manickam M Here is your Vi™ Ef] for 97XXXXXX38 7824.82 01 Sep - 30 Sep 2022 Connectio
+
+753 | Unclassified | conf=0.0 | 4156855_4156855_20260619123022.jpg
+   text: 
+
+754 | Unclassified | conf=0.0 | 4156856_4156856_20260619121635.jpg
+   text: M, My, ‘J i Hy Pe “yy
+
+755 | Unclassified | conf=0.0 | 4156866_4156866_20260619122041.jpg
+   text: 
+
+756 | Gas_Bill | conf=0.7 | 4156867_4156867_20260619121932.jpg
+   text: Consumer Name Consumer No. i LPDID Address ] ° ! Mobile No. | Category } Product/ HSN !Connection/ Qty CTC Status Subsidy Consumed : Hose Expiry MI =-
+
+757 | Gas_Bill | conf=0.286 | 4156950_4156950_20260619122608.jpg
+   text: ny Ba a“ p> Py as gee ae ig : oi ¥ a. ‘eR : ow Sot a ie ae ai ¥ cy | GST INVOICE ORNo: 144032 03/12/25 INVNo; (4eife eee GSTIN: 33AAGFK1633F27R StateC
+
+758 | Electricity_Bill | conf=0.7 | 4156968_4156968_lms_20260619135150200.pdf
+   text: Date of Print Out: 10.03.2026 BSES Yamuna Power Ltd. Bill of Supply for Electricity ECS Customer GSTIN : 07AABCC8569N1Z0 Due Date: Name : Mr. SANJAY K
+
+759 | Rent_Agreement | conf=0.7 | 4156968_4156968_lms_20260619135344594.pdf
+   text: INDIA NON JUDICIAL GOvernment of NationalC apital Territory of Delhi 100 tSkSRSHCLSHGILSHOIUSHGIEsHGUSHGIUSHONIAKAHeIEEAETCIEGIHReTHGTaIAIUAHeISHCISHO
+
+760 | Electricity_Bill | conf=0.7 | 4156968_4156968_lms_20260619135443181.pdf
+   text: Date of Print Out: 10.03.2026 BSES Yamuna Power Ltd. Bill of Supply for Electricity ECS Customer GSTIN : 07AABCC8569N1Z0 Due Date: Name : Mr. SANJAY K
+
+761 | Aadhaar | conf=0.303 | 4157002_4157002_20260619123842.png
+   text: 1a é x area Ralftrrs ateieera Fae eetvetaty - 01 r (sre ere ST) ‘SV/TVITA- FORM ad 4c 6, hate i, eu wer, x¥ 400001 — x BHARAT PETROLEUM CORPORATION LI
+
+762 | Unclassified | conf=0.0 | 4157005_4157005_20260619122908.jpeg
+   text: i ie ea at oo OS (ese fy en 2S | AGT eS ege sere N3643006055. fra 9423522,UV270-S-N3543908996 Sag» 4231214000 0.33 KW, Ra), 100 SINGLE Domestic fohtan
+
+763 | Train_Ticket | conf=0.272 | 4157022_4157022_20260619123259.jpg
+   text: KORE SECURITY SERVICES 105-106, Express Arcade, H-10, Netaji Subhash Palace, Pitam Pura, Delhi-110034 Telefax: 011-49145493, 41254493 Mob: 9311198308,
+
+764 | Train_Ticket | conf=0.272 | 4157022_4157022_20260619123355.jpg
+   text: KORE SECURITY SERVICES 105-106, Express Arcade, H-10, Netaji Subhash Palace, Pitam Pura, Delhi-110034 Telefax: 011-49145493, 41254493 Mob: 9311198308,
+
+765 | Train_Ticket | conf=0.272 | 4157022_4157022_20260619123449.jpg
+   text: KORE SECURITY SERVICES 105-106, Express Arcade, H-10, Netaji Subhash Palace, Pitam Pura, Delhi-110034 Telefax: 011-49145493, 41254493 Mob: 9311198308,
+
+766 | Unclassified | conf=0.0 | 4157030_4157030_20260619123204.jpg
+   text: 
+
+767 | Gas_Bill | conf=0.7 | 4157045_4157045_20260619123648.jpg
+   text: SUNSHINE INDANE SERVICES (0000151135) Address:: Ct Complex, Main Road, Kanhangad, (i Kanhangad, Kasaragod, Kerala(32)-671315 y GSTIN:: 32AEGPJ6239N1Z9
+
+768 | Unclassified | conf=0.0 | 4157106_4157106_20260619123229.jpg
+   text: 
+
+769 | Unclassified | conf=0.0 | 4157142_4157142_20260619125050.jpg
+   text: 12:33 5 @@ > ee all re ll 58% we Pooja Katke V Ss 23 April, 4:03 pm a Oe 0
+
+770 | Unclassified | conf=0.0 | 4157153_4157153_20260619123903.jpg
+   text: Foods? A 23/24 NIG dx fais afiz — : 4614/WARGE SUB-ON /KOTHRUD DIVISION qeaat f Ev uaa ** =; SLT I Res 1-Phase HOR HN ua ate ~—-: oog0000k aa Su fh, e
+
+771 | Unclassified | conf=0.0 | 4157168_4157168_20260619124100.jpg
+   text: Sozevisozeyll-LOUWI60 (quawyedeg reysvewi0g jo 08n 103) zozeo0z : ai 11a 06+ | (ial 26260, | 9z/ro1o; | aa INUIT LU m0 7 7 Tamm come Svuooi sind 9599 
+
+772 | Electricity_Bill | conf=0.286 | 4157245_4157245_20260619125538.jpg
+   text: KSHIN HARAYANA BIJLI VITRAN NIGAM DA sna: 07-02-2026 14:19:33 Yate & Time: 07 02 mil Month/Year : FEB26 Rill Basis: OK \VIN/SUB DIVISION: $001 2542 \R
+
+773 | Electricity_Bill | conf=0.7 | 4157254_4157254_20260619125129.jpg
+   text: Wea =»: BSES Rajdhani Power Limi Pa ae Fe Sia . Opt or E-il eam 100 Reward Point. Call 10123 Eomal at Electricity WHATSAPP Simply say “Hi” & send it t
+
+774 | Unclassified | conf=0.0 | 4157289_4157289_20260619125504.jpg
+   text: P2085 BHAGHAN GUN HYDERABAD Mobile NUo B1Zt boty STR Code: 1606044 taail 1D: SO AVATL ABE Gals 181 foie tricity oh hiterest f ui Chat Ot PSA/EUA thar 
+
+775 | Unclassified | conf=0.0 | 4157315_4157315_20260619124637.jpg
+   text: 
+
+776 | Aadhaar | conf=0.7 | 4157352_4157352_20260619124745.jpg
+   text: 16:27 RAR ull < 25/29 @ WTS ATT Shrutika Avinash Pawar wen artte / DOB: 29/07 aftar/ FEM. Mobile N 5 9348 5658 1899 5087 O W Select Delete
+
+777 | Receipt | conf=0.481 | 4157353_4157353_20260619124953.jpg
+   text: honePe business DK LAPZONE 421,1st main road,S-kolathur, KANCHIPURAM Sale TC : PI3CF7756A6DE335 APPL LABEL:DOQMEST IC DATE/TIME:17/06/2026 11 29 32 PM
+
+778 | Unclassified | conf=0.0 | 4157356_4157356_20260619130018.jpg
+   text: ad Os x WN ~< A SS + wa AON . * A. _ ‘ SA x SAAS Se, MAN Ae itorzy a7 a LTTE TT l = Ww Ya ; emai pro & HAL emry-r042 Res, y 5 “ies ; ail ; pe IMc@gmai
+
+779 | Unclassified | conf=0.0 | 4157365_4157365_20260619125131.jpg
+   text: DHUNI POLYMERS PRIVATE LIMITED SY.NO:- 84 SY.NO:- 64 & 85, THIMMAPURIVL KOTHURIM) - RANGAREDDY DIST ,TELENGANA STATE ,PIN 509325 | onf6/2¢ THIMMAPUR(V
+
+780 | Aadhaar | conf=0.7 | 4157391_4157391_20260619125751.jpg
+   text: AADHAAR cAs TAN. ore $6010 | INFORMATION WAPI) cog SemLunesSdaren oneDTS, Sxusfleno 260g) Opis Cesare meno. Ibs C58 cous) tT x ROG UUCITO, | swadieat 
+
+781 | Electricity_Bill | conf=0.7 | 4157475_4157475_20260619125641.heic
+   text: Rp. Son Allvg OUR Group peitka Ve r Bill No.: ¢2077029005 / 04267 CustomerID: 62000135092 ORTY ELECTRICITY BILL FOR APRIL 2026 i i i h office operati 
+
+782 | Receipt | conf=0.481 | 4157507_4157507_20260619130338.png
+   text: 12:58 @ © 54 4 Ag Pay Jio Prepaid Repeat recharge @ Completed 28 May 2026, 9:50 pm @ 39.00 paid 10} A 28 May 2026 at 9:50pm o) Payment started 28 May 
+
+783 | Receipt | conf=0.481 | 4157507_4157507_20260619130502.png
+   text: 12:58 @ © 54 4 Ag Pay Jio Prepaid Repeat recharge @ Completed 28 May 2026, 9:50 pm @ 39.00 paid 10} A 28 May 2026 at 9:50pm o) Payment started 28 May 
+
+784 | Unclassified | conf=0.0 | 4157527_4157527_20260619130838.jpg
+   text: Al E-mail ID VISHNUVIJAYAN956@G... CELE Mobile Number 9562099605 Residence Address VISHNU BHAVAN KARAKKA TV KAI LISSERY PO ALAPPUZHA 689124 Kerala
+
+785 | Unclassified | conf=0.0 | 4157546_4157546_20260619131215.jpg
+   text: aia: 3 sath 8
+
+786 | Unclassified | conf=0.0 | 4157546_4157546_20260619131231.jpg
+   text: aia: 3 sath 8
+
+787 | Electricity_Bill | conf=0.7 | 4157549_4157549_20260619130124.jpg
+   text: KERALA STATE ELECTRICITY BOARD LIMITED DEMAND CUM DISCONNECTION NOTICE (As per Regulation 122 & 123 of Kerala Electricity Supply Code 2014) [Section ]
+
+788 | Electricity_Bill | conf=0.7 | 4157621_4157621_20260619130554.jpg
+   text: 1065¢«)E ° © we 56* all wil @ f @ tatapower-ddl.coms + CV) TATA POWER DELHI DISTRIBUTION LIMITED ‘TATAPOWER-DDL A Tala Power i Bill of Supply for Elec
+
+789 | Unclassified | conf=0.0 | 4157684_4157684_20260619130700.jpg
+   text: 
+
+790 | Telecom_Bill | conf=0.7 | 4157718_4157718_20260619131802.jpg
+   text: 1:17 @OC « 8 @ Ball all € 192814609-2026.. Q & Original for recipient / Duplicate for sup —_— /s, Every 3000 sheets of paper cost us a tree. — () Oo L
+
+791 | Electricity_Bill | conf=0.7 | 4157729_4157729_20260619131539.jpg
+   text: g KSEBL-BillView -... Ga: PDF reader KERALA STATE ELECTRICITY BOARD LIMITED DEMAND CUM DISCONNECTION NOTICE (As per Regulation 122 & 123 of Kerala Ele
+
+792 | Voter_ID | conf=0.53 | 4157737_4157737_20260619131019.jpg
+   text: . BPSed NANASO Vospaiy LP i, ELECTION COMMISSION OF {NDIA oe tonne GOD Ne Qo exh + Elector Photo ldgotlty-Gard YOJ9501792 Sm: ehfdadd wo Name: Abhinay
+
+793 | Unclassified | conf=0.0 | 4157741_4157741_20260619131019.jpeg
+   text: MOHAM
+
+794 | Electricity_Bill | conf=0.7 | 4157744_4157744_20260619132319.jpg
+   text: 1/ @ PASHCHIMANCHAL VIDYUT VITRAN NIGAM LIMITED  acsere aig Re Pree ats / Electricity Bill Aaaree / Website www.uppcl.org ‘Sars ¥./Account No.: 2701-4
+
+795 | Gas_Bill | conf=0.7 | 4157752_4157752_20260619132928.15
+   text: INDANE 9) ASHIRWAD GAS AGENCY HALEPETE ROAD Date: 29 Apr 2026 : CHICKAMAGALUR 577134 d | LPGDistributor Time: 12:28 PM CUSTOMER DELIVERY DETAILS NIKIL
+
+796 | Electricity_Bill | conf=0.519 | 4157782_4157782_20260619131834.jpg
+   text: ’ of) Ab PENA OND “ei ARREARS AMOUNT. CURR MONTH DEMAND: A.C.0 AMOUNT: nie FEE: AGL one ANK 1 13-04-2028
+
+797 | Unclassified | conf=0.0 | 4157784_4157784_20260619132447.jpg
+   text: lal PIHEIMIE Rua dale ate AA Heo ea © El hataa. ce) 5 . crane st ie Caner ae fe eet) g of) tee to wo BP] seve ven eet eli ae an rig S/P BHAVESHBHAI BA
+
+798 | PAN | conf=0.55 | 4157828_4157828_20260619131524.jpg
+   text: PURAN SINGH 16/11/1986 Permanent Account Number AFNPU9718D ES > Aes ’ Ao 4 i e m 4,
+
+799 | Unclassified | conf=0.0 | 4157841_4157841_20260619132143.jpg
+   text: 9:09 < NIFTY 23,984.85? 361.95 (1.53%) Custom | ot | VOL Greeks Analyze 116JUN26v CALL OI (Lakhs) CALL LTP 26.83L 384.45 -53.97% 331.54% 10.22L 341.30
+
+800 | Insurance | conf=0.282 | 4157865_4157865_20260619132112.jpg
+   text: SeenON CENTRE DG USAGE REPORT FORM Center Name.. 1, Center Code... Sn | Date _DG Power (KVA) Duration of Usage (Hours) 1 02/06/26 04/06/26 to Gitee/Lo
+
+801 | Unclassified | conf=0.0 | 4157883_4157883_20260619131911.jpg
+   text: 
+
+802 | Unclassified | conf=0.0 | 4157931_4157931_20260619132738.jpg
+   text: 63059433" peste gone ho %,. | wa : ea BE mole — TARE (aac!) + yee a 0A) i. oo ge
+
+803 | Unclassified | conf=0.0 | 4157941_4157941_20260619132614.jpg
+   text: 
+
+804 | Unclassified | conf=0.0 | 4157965_4157965_20260619134209.jpg
+   text: 
+
+805 | Unclassified | conf=0.0 | 4158036_4158036_20260619133157.jpg
+   text: Bil. CN MONG Ab ‘i Ai * * UMANDMAL (BA Ser . sagaty hon emenene or ee agi, ae A ical 3 sil eae : ee gee ue ai: w # oN B} Fer my IR READING MONTH Prese
+
+806 | Salary_Slip | conf=0.55 | 4158044_4158044_20260619133617.jpg
+   text: 13:54 @ SS lg Ss VA-CBSSBI-S 13:25 Your A/C XXXXX923676 has credit for BY SALARY of Rs 17,000.00 on 18/06/26. Avl Bal Rs 17,021.56.-SBI 13:25 Sender c
+
+807 | Salary_Slip | conf=0.55 | 4158054_4158054_20260619133421.png
+   text: Account Number: Amount: Mode of Transfer: Transaction Date: Narration BY SALARY TRANSACTION DETAILS XXXXXXKX4246 = 26/767.00 OTHER 06/02/2026
+
+808 | Bank_Statement | conf=0.293 | 4158055_4158055_20260619133320.png
+   text: 1:31 <4 Files € Electricity Bills SG-224 v oe GD 1 of 1 TAX INVOICE SKYFULL MAINTENANCE SERVICES PRIVATE LIMITED Signature Global SG-Prime 63A, Sector
+
+809 | Unclassified | conf=0.0 | 4158058_4158058_20260619134111.jpg
+   text: cata 2 2. roll mak in beol) Ny 3) TE we RTT wy Tea. unite aey Riss WZ, Bia eds ony S bo pe ¥ FP} @T2 Stan a
+
+810 | PAN | conf=0.303 | 4158085_4158085_20260619133728.jpg
+   text: PLEASE PROVIDE THIS Di MOENTS ADHAR CARD & PAN CARD (6)M H BANK STATEMENT (TILL DATE) (3) MONTH SALARY SLIP EMPLOYEE ID CARD SELFIE 8 PHOTO SELF CURRE
+
+811 | PAN | conf=0.303 | 4158085_4158085_20260619133808.jpg
+   text: PLEASE PROVIDE THIS Di MOENTS ADHAR CARD & PAN CARD (6)M H BANK STATEMENT (TILL DATE) (3) MONTH SALARY SLIP EMPLOYEE ID CARD SELFIE 8 PHOTO SELF CURRE
+
+812 | Electricity_Bill | conf=0.7 | 4158089_4158089_20260619134134.jpg
+   text: Vere ill wll @ 66% IMITED IANA A BILL OF SUPPLY FOR ELECTRICITY 521351021350 Consumer Name : Mr SATYABHUSAN DEY Rebate Date : 13/05/2026 4 ee ood Due 
+
+813 | Unclassified | conf=0.0 | 4158099_4158099_20260619134117.jpg
+   text: 
+
+814 | Unclassified | conf=0.0 | 4158105_4158105_20260619133940.jpg
+   text: 12M ON 1800 22 44344 245 q? nie * P as j mpeg try irarerned} 3 HY Hyy vy 771 6012734% {7718012 9 7 : wth 94 tech 6 CT) -401 209 Obharatgas.in ” emer I
+
+815 | Unclassified | conf=0.0 | 4158116_4158116_20260619134137.jpg
+   text: é
+
+816 | Electricity_Bill | conf=0.519 | 4158134_4158134_20260619133828.jpg
+   text: IbEATEN AY MEANT EE SRULEEES Ee olerisice Mount PHoOreGHarn TORRENT 2" Wore, POWER) igen an” Distribution dare a/osiot = your betais A GAYATRI InenAn 
+
+817 | Aadhaar | conf=0.303 | 4158136_4158136_20260619135040.jpg
+   text: बिल संख्या 492260608000911 खाता संख्या 40116446415 कनेक्शन संख्या AR26222406760 मीटर संख्या 42003130: श्रेणी/सप्लाईप्रकार रा 81 /10.1 4.0KW 30-04-2026
+
+818 | Unclassified | conf=0.0 | 4158151_4158151_20260619134111.jpg
+   text: 
+
+819 | Electricity_Bill | conf=0.286 | 4158194_4158194_20260619135620.jpg
+   text: 28 Vong Pat ELAN ysv21d alow sudil (4. 2H. AWA Hulaz Wala : Go Mert, ALL ait ALS, SM\AL, BRA - BZ WOOK amaud2 : www.dgvel.com §-Ada : dgvcl@gebmail.co
+
+820 | Electricity_Bill | conf=0.286 | 4158197_4158197_20260619134828.jpg
+   text: pene QUAR TERI y ELECTRIC! iy spol Witt pEvARE OF FRADULLWE SHS/CALLS: asks Ube aul SHS /Mhulaaei La « aulacl nes Ligie Uber UNSFOCL sends SBS. please
+
+821 | Electricity_Bill | conf=0.519 | 4158227_4158227_20260619135129.jpg
+   text: | } | ey ; ih : | #) VAR SEOUL igi EE QUARTERLY ELECTRICITY SPOT BILL i i BEWARE OF FRADULENT SHS/CALLS: : Me " SHS/Wial Sopp to contact i i (y@setc n
+
+822 | Electricity_Bill | conf=0.519 | 4158240_4158240_20260619134837.png
+   text: 1:48 €  PGVCL-Bill (5).pdf PGVCL e-mail: info.pgvcl@gebmail.com Laxminagar,Rajkot - 360004. SDO Name : MAHILA COLLEGE BS @ °° 4 68% Qa & Paschim Gujar
+
+823 | Unclassified | conf=0.0 | 4158305_4158305_20260619135049.png
+   text: 11:00 38 OG MQ PTE dd 73% < ) 7039524263@naviaxis Q © Today Enter Amount
+
+824 | Electricity_Bill | conf=0.519 | 4158326_4158326_20260619135308.jpg
+   text: TAMILNADU POWER DISTRIBUTION CORPORATION LIMITED Registered Office : No:144, NPKRR Maaligai, Anna Salai, Chennai - 600 002 ‘Section KEELADY Circle SIV
+
+825 | Receipt | conf=0.7 | 4158334_4158334_20260619135715.jpg
+   text: 1:56 ¥ Til GD < & GO O of @: Payment Receipt Thank you for choosing Jio services Name: Sandeep joshi Account Number : 710180354448 Mobile Number : 769
+
+826 | Unclassified | conf=0.0 | 4158352_4158352_20260619135506.jpg
+   text: 
+
+827 | Unclassified | conf=0.0 | 4158421_4158421_20260619140104.pdf
+   text: 
+
+828 | Unclassified | conf=0.0 | 4158434_4158434_20260619135942.jpg
+   text: 
+
+829 | Rent_Agreement | conf=0.7 | Unclassified_4155804_4155804_lms_20260619132801401.pdf
+   text: BISA NON JUSTIA Bo Aer TELANGANA ‘We KAZIPET ‘CONPLEX BALASAMUDRAM BESIDE MANGALYA SHOPPING MALL HANAMONDs oe LEASE AGREEMENT ‘This Lease agreement Ex
+
+830 | Bank_Statement | conf=0.293 | Unclassified_4056687_4056687_lms_20260618160438305.jpeg
+   text: ೫080105 CODE 187164 [ওক FOR 24 HOURS REFILL! : ; & 551 ర દા न cs ಛು ) BOOKING TY any ಇ ಇ. 656 110 है. # ও | అం. TYB RATS: ১5 5 Env ive ] 968655 ನಿನ 7 
+
+831 | Gas_Bill | conf=0.286 | gasbill_test.jpeg
+   text: » 400612. AY HOLIDAY IAS BEEN DONE hane m. SUND: ail mumbra,T _ - 6.00 P- or your $a Mobile App : ’ - j o — ri ppsrmimuToR COPE ans r\ FOR 24 fours RE
+
+832 | Rent_Agreement | conf=0.7 | lease_test.pdf
+   text: BISA NON JUSTIA Bo Aer TELANGANA ‘We KAZIPET ‘CONPLEX BALASAMUDRAM BESIDE MANGALYA SHOPPING MALL HANAMONDs oe LEASE AGREEMENT ‘This Lease agreement Ex
+
+833 | Gas_Bill | conf=0.286 | Unclassified_4142131_4142131_lms_20260618173434452.jpeg
+   text: DECC ITER Tami BLUE IRS, BOOKING Ho. : No, 17150 02845 1 ! 778 {2045 ane: oe Cant whey Nau! wnlige oy eee tntergninainare weed ebharalopy COM - bie Ga
+
+834 | Electricity_Bill | conf=0.286 | Unclassified_4157741_4157741_20260619131019.jpeg
+   text: MOHAM MOHAMED FIAZ AHMED SYSTEM ' ) | U.MOHAMED FIAZ AHMED 02053006110 BHARAT BILL PAYMENT SYSTEM PGIBP246315837 23/08/2024 13:39:44 — | ee SY A 360.0
+
+835 | Unclassified | conf=0.0 | Unclassified_3778135_3778135_20260618224839.jpg
+   text: StOl* Dano apt Ajaya Kumar R foo 25/05/1998 MALE : 4 § 3 2k ee a= , Bi > q JES itl ga es ue ea ; ghie tS Fe de® ¥ a . 5 i. | 3a istue Cato: 27/04/2013
+

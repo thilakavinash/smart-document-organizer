@@ -1,0 +1,57 @@
+﻿
+> NAME_RE = re.compile(
+      r"(?:Name|Customer\s*Name|Account\s*Holder(?:\s*Name)?|"
+      r"Cardholder|Card\s*Holder|Holder\s*Name)\s*[:\-]\s*"
+      r"[^A-Z]{0,10}"  # skip up to 10 noise chars like Ã‚Â» 7
+      r"(?:(?:Mr|Mrs|Ms|Dr|Shri|Smt)\.?[ \t]+)?"
+      r"([A-Z][A-Za-z]+(?:[ \t]+[A-Z][A-Za-z]+){1,3})",
+      re.MULTILINE | re.IGNORECASE
+> MR_NAME_RE = re.compile(
+      r"(?:^|\n)\s*(?:Mr\.?|Mrs\.?|Ms\.?|Dr\.?)[ \t]+"
+      r"([A-Z][A-Za-z]+(?:[ \t]+[A-Z][A-Za-z]+){1,3})",
+      re.MULTILINE
+  )
+  
+  MR_NAME_CAPS_RE = re.compile(
+> AADHAAR_NAME_RE = re.compile(
+      r"(?:\|\s*)?([A-Z][a-z]+(?:\s+[A-Z][a-z]+){1,2})\s*"
+      r"(?:P\s*D\s*)?(?:Unbs\s*hirer\s*)?[\/\|]\s*DOB",
+      re.IGNORECASE
+  )
+  
+> LOOSE_NAME_RE = re.compile(
+      r"\bName\s*[:\-]\s*(?:(?:Mr|Mrs|Ms|Dr|Shri|Smt)\.?\s+)?"
+      r"([A-Z][a-zA-Z]+(?:\s+[A-Z][a-zA-Z]*){1,3})",
+      re.IGNORECASE
+  )
+  
+  AADHAAR_RE = re.compile(r"\b(\d{4}[\s\-]?\d{4}[\s\-]?\d{4})\b")
+>     m = NAME_RE.search(text)
+      if m:
+          result["person_name"] = _clean_name(m.group(1))
+  
+      # 2. Labeled "Name: THILAK AVINASH" (all caps)
+      if not result["person_name"]:
+          m = NAME_CAPS_RE.search(text)
+>         m = MR_NAME_RE.search(text)
+          if m:
+              result["person_name"] = _clean_name(m.group(1))
+  
+      # 4. "Mr. THILAK AVINASH" (all caps)
+      if not result["person_name"]:
+          m = MR_NAME_CAPS_RE.search(text)
+>         m = AADHAAR_NAME_RE.search(text)
+          if m:
+              result["person_name"] = _clean_name(m.group(1))
+  
+      # 6. Last resort: loose "Name : X"
+      if not result["person_name"]:
+>         m = LOOSE_NAME_RE.search(text)
+          if m:
+              result["person_name"] = _clean_name(m.group(1))
+  
+      # Aadhaar number
+      text_lower = text.lower()
+      if any(w in text_lower for w in ["aadhaar", "aadhar", "uid"]):
+
+

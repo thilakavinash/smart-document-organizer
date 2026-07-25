@@ -1,0 +1,1 @@
+{'document_type': 'Unclassified', 'confidence': 0.0, 'bank_name': None}

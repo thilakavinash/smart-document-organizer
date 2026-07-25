@@ -1,0 +1,7 @@
+_REGEX_MATCH_BOOST: 0.45
+
+_REGEX_LABEL_TO_CATEGORY:
+  Passport -> Passport
+  Driving_License -> Driving_License
+  IFSC -> Bank_Statement
+  GST -> GST_Document

@@ -1,0 +1,1088 @@
+PYTHON: 3.13.12 (tags/v3.13.12:1cbe481, Feb  3 2026, 18:22:25) [MSC v.1944 64 bit (AMD64)]
+CPU COUNT: 12
+TORCH: not installed
+EASYOCR: not installed (pytesseract only?)
+
+================================================================================
+
+================================================================================
+FILE: app/ai_engine/ocr/ocr_service.py
+================================================================================
+"""
+OCR Service
+-----------
+Extracts text from PDFs, images, and DOCX files.
+
+PDF strategy:
+  1. Try pdfplumber (fast, works for text-based PDFs)
+  2. If little/no text found -> rasterize pages with PyMuPDF and run OCR (scanned PDFs)
+  3. Fallback: pdfplumber page.to_image at 300 DPI
+  4. Last resort: raw JPEG extraction from PDF bytes
+
+Image strategy:
+  1. Tesseract by default (lightweight, no extra setup beyond the Tesseract binary)
+  2. EasyOCR if USE_EASYOCR=true in .env (heavier, more accurate on noisy scans)
+
+DOCX strategy:
+  python-docx paragraph + table text extraction (no OCR needed)
+"""
+import io
+from pathlib import Path
+
+import pdfplumber
+import fitz  # PyMuPDF
+import pytesseract
+pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+from PIL import Image, ImageOps, ImageEnhance, ImageFilter
+from docx import Document as DocxDocument
+import re
+from app.config import settings
+
+_easyocr_reader = None
+try:
+    from pillow_heif import register_heif_opener
+    register_heif_opener()
+except ImportError:
+    pass
+
+
+def _get_easyocr_reader():
+    """Lazily load EasyOCR only if enabled and installed."""
+    global _easyocr_reader
+    if _easyocr_reader is None:
+        try:
+            import easyocr
+            _easyocr_reader = easyocr.Reader(["en"], gpu=False)
+        except ImportError:
+            return None
+    return _easyocr_reader
+
+
+def _ocr_pass(image: Image.Image, lang: str, psm: int = 3) -> tuple[list[str], list[int], float]:
+    """Run one Tesseract pass; return (words, confs, avg_conf)."""
+    data = pytesseract.image_to_data(
+        image,
+        config=f"--psm {psm} --oem 3 -l {lang}",
+        output_type=pytesseract.Output.DICT,
+    )
+    words = [t for t in data["text"] if t.strip()]
+    confs = [int(c) for c, t in zip(data["conf"], data["text"])
+             if t.strip() and int(c) >= 0]
+    avg_conf = (sum(confs) / len(confs) / 100.0) if confs else 0.0
+    return words, confs, avg_conf
+
+
+def _ocr_image(image: Image.Image, lang: str = "eng") -> tuple[str, float]:
+    """
+    Extract text from a PIL image.
+
+    Pipeline:
+    1. EasyOCR path (if USE_EASYOCR=true)
+    2. Preprocess: exif_transpose, resize/sharpen if small
+    3. PSM 3 baseline
+    4. Rotation correction (only when baseline confidence is poor):
+         - Brute-force all three non-identity angles (90, 180, 270°)
+         - Keep whichever gives best OCR confidence, but only if it beats
+           the baseline by > 0.25 — avoids flipping correctly-oriented but
+           genuinely low-quality images
+         - Why not OSD? OSD's orientation_conf is systematically < 2 on
+           sparse-text documents (ID cards, receipts with large blank margins)
+           — exactly the documents that most need rotation correction. The old
+           5.0 threshold silently rejected correct answers on real Aadhaar
+           cards and insurance forms confirmed in the manual audit.
+    5. PSM 6 fallback if final word count still near-zero:
+         - Recovers legible documents on busy/textured backgrounds where PSM 3's
+           layout segmenter gives up entirely (confirmed on Bharat Gas, UPPCL,
+           HESCOM, Mathru Indane receipts in manual audit)
+         - Gated on "found strictly more words" so blank images stay empty
+    """
+    if settings.USE_EASYOCR:
+        reader = _get_easyocr_reader()
+        if reader is not None:
+            import numpy as np
+            results = reader.readtext(np.array(image))
+            if not results:
+                return "", 0.0
+            texts = [r[1] for r in results]
+            confidences = [r[2] for r in results]
+            return "\n".join(texts), sum(confidences) / len(confidences)
+
+    if image.mode != "RGB":
+        image = image.convert("RGB")
+
+    image = ImageOps.exif_transpose(image)
+
+    w, h = image.size
+    if w < 800:
+        image = ImageEnhance.Contrast(image).enhance(1.5)
+        image = image.filter(ImageFilter.SHARPEN)
+        scale = 1000 / w
+        image = image.resize((int(w * scale), int(h * scale)), Image.LANCZOS)
+
+    # --- Step 3: PSM 3 baseline ---
+    words, confs, avg_conf = _ocr_pass(image, lang, psm=3)
+    best_image = image
+    best_words = words
+    best_confs = confs
+    best_conf = avg_conf
+
+    # --- Step 4: Rotation correction ---
+    ROTATION_TRIGGER = 0.35   # only try rotation when baseline confidence is this poor
+    ROTATION_MARGIN  = 0.25   # candidate must beat baseline by this margin to be applied
+
+    if best_conf < ROTATION_TRIGGER:
+        for angle in (90, 180, 270):
+            candidate = image.rotate(angle, expand=True)
+            c_words, c_confs, c_conf = _ocr_pass(candidate, lang, psm=3)
+            if c_conf > best_conf + ROTATION_MARGIN:
+                best_conf = c_conf
+                best_image = candidate
+                best_words = c_words
+                best_confs = c_confs
+
+    words = best_words
+    confs = best_confs
+# --- Step 5: Run fallback passes and COMBINE their text ---
+    # Confidence/word-count are unreliable gates here: a busy-background photo
+    # can produce a SHORT, high-confidence word list (large isolated background
+    # fragments) while completely missing the dense, small, faded receipt text
+    # that has the actual keywords. Picking "one best pass" by confidence can
+    # silently discard the pass that caught the real content. Instead, always
+    # run both PSM 6 variants and merge everything — keyword search downstream
+    # benefits from any pass that got it right, and noise is filtered by
+    # classifier-level guards (structural-context checks, negative keywords).
+    fb_words, fb_confs, fb_conf = _ocr_pass(best_image, lang, psm=6)
+
+    enhanced = ImageEnhance.Contrast(best_image).enhance(1.5)
+    enhanced = enhanced.filter(ImageFilter.SHARPEN)
+    enh_words, enh_confs, enh_conf = _ocr_pass(enhanced, lang, psm=6)
+
+    words = words + fb_words + enh_words
+    confs = confs + fb_confs + enh_confs
+    best_conf = max(best_conf, fb_conf, enh_conf)
+
+    text = " ".join(words)
+    avg_conf_final = (sum(confs) / len(confs) / 100.0) if confs else 0.0
+    return text, avg_conf_final
+
+
+def _extract_pdf(path: Path, lang: str = "eng") -> tuple[str, float]:
+    """Extract text from PDF: native text first, OCR fallback for scanned pages."""
+    text_parts = []
+    try:
+        with pdfplumber.open(path) as pdf:
+            for page in pdf.pages:
+                page_text = page.extract_text() or ""
+                text_parts.append(page_text)
+    except Exception:
+        pass
+
+    combined = "\n".join(text_parts).strip()
+
+    # Some PDFs (CamScanner, Adobe Scan, etc.) embed a text layer containing
+    # only a watermark — "Scanned with CamScanner", "Created with Adobe Scan",
+    # etc. — while the real content is purely image-based. pdfplumber extracts
+    # the watermark text with 100% confidence and the early-exit fires, so OCR
+    # never runs and the document gets classified as Unclassified.
+    # Fix: treat the native text as usable only if it contains at least one
+    # word longer than 4 chars that isn't a known watermark token.
+    _WATERMARK_TOKENS = {
+        "scanned", "camscanner", "scanner", "adobe", "created",
+        "with", "using", "free", "version", "app", "page",
+    }
+    def _is_useful_text(text: str) -> bool:
+        words = text.lower().split()
+        real_words = [w for w in words if len(w) > 4 and w not in _WATERMARK_TOKENS]
+        return len(real_words) >= 3
+
+    if len(combined) >= 50 and _is_useful_text(combined):
+        return combined, 1.0
+
+    ocr_text_parts = []
+    confidences = []
+
+    try:
+        doc = fitz.open(path)
+        for page in doc:
+            # Try low-res first; if it yields nothing, retry at higher DPI
+            pix = page.get_pixmap(dpi=100)
+            img = Image.open(io.BytesIO(pix.tobytes("png")))
+            page_text, conf = _ocr_image(img, lang=lang)
+            if page_text.strip():
+                ocr_text_parts.append(page_text)
+                confidences.append(conf)
+            else:
+                pix2 = page.get_pixmap(dpi=400)
+                img2 = Image.open(io.BytesIO(pix2.tobytes("png")))
+                page_text2, conf2 = _ocr_image(img2, lang=lang)
+                ocr_text_parts.append(page_text2)
+                confidences.append(conf2)
+        doc.close()
+    except Exception:
+        pass
+
+    # Fallback: pdfplumber page rasterization at 300 DPI
+    if not any(t.strip() for t in ocr_text_parts):
+        try:
+            with pdfplumber.open(path) as pdf:
+                for page in pdf.pages:
+                    img = page.to_image(resolution=300).original
+                    page_text, conf = _ocr_image(img, lang=lang)
+                    ocr_text_parts.append(page_text)
+                    confidences.append(conf)
+        except Exception:
+            pass
+
+    # Last resort: try to extract an embedded JPEG directly from the raw PDF bytes
+    if not any(t.strip() for t in ocr_text_parts):
+        try:
+            raw = path.read_bytes()
+            start = raw.find(b'\xff\xd8\xff')
+            if start != -1:
+                end = raw.rfind(b'\xff\xd9')
+                if end != -1:
+                    jpeg_bytes = raw[start:end + 2]
+                    img = Image.open(io.BytesIO(jpeg_bytes))
+                    page_text, conf = _ocr_image(img, lang=lang)
+                    ocr_text_parts.append(page_text)
+                    confidences.append(conf)
+        except Exception:
+            pass
+
+    final_text = "\n".join(ocr_text_parts).strip()
+    avg_conf = sum(confidences) / len(confidences) if confidences else 0.0
+    return final_text or combined, avg_conf
+
+
+def _extract_image(path: Path, lang: str = "eng") -> tuple[str, float]:
+    try:
+        image = Image.open(path)
+        image = ImageOps.exif_transpose(image)
+        if image.mode not in ("RGB", "L"):
+            image = image.convert("RGB")
+        return _ocr_image(image, lang=lang)
+    except Exception:
+        return "", 0.0
+
+
+def _extract_docx(path: Path) -> tuple[str, float]:
+    doc = DocxDocument(str(path))
+    parts = [p.text for p in doc.paragraphs if p.text.strip()]
+    for table in doc.tables:
+        for row in table.rows:
+            for cell in row.cells:
+                if cell.text.strip():
+                    parts.append(cell.text)
+    return "\n".join(parts), 1.0
+
+
+def extract_text(file_path: str, lang: str = "eng") -> dict:
+    path = Path(file_path)
+    suffix = path.suffix.lower()
+
+    try:
+        if suffix == ".pdf":
+            text, confidence = _extract_pdf(path, lang=lang)
+        elif suffix in (".jpg", ".jpeg", ".png", ".tiff", ".tif",
+                        ".bmp", ".webp", ".heic", ".heif", ".gif"):
+            text, confidence = _extract_image(path, lang=lang)
+        elif suffix == ".docx":
+            text, confidence = _extract_docx(path)
+        else:
+            try:
+                text, confidence = _extract_image(path, lang=lang)
+            except Exception:
+                return {"text": "", "confidence": 0.0, "error": f"Unsupported: {suffix}"}
+
+        return {"text": text.strip(), "confidence": round(float(confidence), 3)}
+    except Exception as exc:
+        return {"text": "", "confidence": 0.0, "error": str(exc)}
+
+
+def extract_with_fallback(file_path: str, confidence_threshold: float = 0.35) -> dict:
+    from app.ai_engine.classification.classifier import classify
+    from app.ai_engine.ner.extractor import extract_metadata
+
+    result_eng = extract_text(file_path, lang="eng")
+    text_eng = result_eng.get("text", "")
+    conf_eng = result_eng.get("confidence", 0.0)
+
+    classification_eng = classify(text_eng)
+    metadata_eng = extract_metadata(text_eng)
+
+    needs_fallback = (
+        classification_eng["document_type"] == "Unclassified"
+        or classification_eng["confidence"] < confidence_threshold
+        or conf_eng < 0.30
+        or not any(metadata_eng.values())
+    )
+
+    if not needs_fallback:
+        return {
+            "ocr_result": result_eng,
+            "classification": classification_eng,
+            "metadata": metadata_eng,
+        }
+
+    result_multi = extract_text(file_path, lang="eng+hin+mar+tam+tel+kan+guj+ben")
+    text_multi = result_multi.get("text", "")
+
+    classification_multi = classify(text_multi)
+    metadata_multi = extract_metadata(text_multi)
+
+    if classification_multi["confidence"] > classification_eng["confidence"]:
+        return {
+            "ocr_result": result_multi,
+            "classification": classification_multi,
+            "metadata": metadata_multi,
+        }
+
+    return {
+        "ocr_result": result_eng,
+        "classification": classification_eng,
+        "metadata": metadata_eng,
+    }
+
+================================================================================
+FILE: app/api/process.py
+================================================================================
+"""
+Process endpoint - background processing with parallel OCR workers.
+"""
+from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor, as_completed
+import threading
+
+from fastapi import APIRouter, HTTPException, Depends
+from sqlalchemy.orm import Session
+
+from app.config import settings
+from app.database.session import get_db, SessionLocal
+from app.models.document import Document
+from app.api.export import write_master_index_to_disk
+from app.ai_engine.ocr.ocr_service import extract_with_fallback
+from app.ai_engine.classification.classifier import classify
+from app.ai_engine.ner.extractor import extract_metadata
+from app.ai_engine.duplicates.duplicate_detector import compute_file_hash, find_duplicate
+from app.ai_engine.renaming.renamer import build_filename, ensure_unique
+from app.ai_engine.folder_manager.folder_manager import place_file, list_existing_filenames, resolve_folder
+from app.jobs import create_job, update_job, finish_job, fail_job, get_job
+
+router = APIRouter()
+_db_lock = threading.Lock()
+
+
+def _process_single_file(file_path: Path, existing_docs: list, batch_id: str, index: int, total: int) -> dict:
+    """Process one file in a thread — OCR, classify, extract, rename, file."""
+    db = SessionLocal()
+    try:
+        update_job(batch_id,
+            current_file=file_path.name,
+            message=f"Processing {index} of {total}: {file_path.name}"
+        )
+
+        result = extract_with_fallback(str(file_path))
+        ocr_result = result["ocr_result"]
+        text = ocr_result.get("text", "")
+        ocr_confidence = ocr_result.get("confidence", 0.0)
+
+        classification = result["classification"]
+        metadata = result["metadata"]
+        file_hash = compute_file_hash(str(file_path))
+
+        with _db_lock:
+            duplicate_match = find_duplicate(file_hash, text, existing_docs)
+
+        is_duplicate = duplicate_match is not None
+
+        new_filename = build_filename(
+            document_type=classification["document_type"],
+            person_name=metadata["person_name"],
+            bank_name=classification.get("bank_name"),
+            dates_found=metadata.get("dates_found", []),
+            original_filename=file_path.name,
+        )
+
+        target_folder = resolve_folder(
+            classification["document_type"],
+            classification.get("bank_name"),
+            is_duplicate
+        )
+
+        with _db_lock:
+            existing_names = list_existing_filenames(target_folder)
+            new_filename = ensure_unique(new_filename, existing_names)
+
+        final_path = place_file(
+            str(file_path),
+            classification["document_type"],
+            classification.get("bank_name"),
+            new_filename,
+            is_duplicate=is_duplicate,
+        )
+
+        doc = Document(
+            original_filename=file_path.name,
+            new_filename=new_filename,
+            document_type=classification["document_type"],
+            person_name=metadata["person_name"],
+            aadhaar_number=metadata["aadhaar_number"],
+            pan_number=metadata["pan_number"],
+            passport_number=metadata["passport_number"],
+            account_number=metadata["account_number"],
+            bill_number=metadata["bill_number"],
+            bank_name=classification.get("bank_name"),
+            due_date=metadata["due_date"],
+            folder_location=final_path,
+            extracted_text=text,
+            sha256_hash=file_hash,
+            is_duplicate=is_duplicate,
+            duplicate_of_id=duplicate_match["id"] if duplicate_match else None,
+            confidence_score=classification["confidence"],
+            ocr_confidence=ocr_confidence,
+        )
+
+        with _db_lock:
+            db.add(doc)
+            db.commit()
+            db.refresh(doc)
+            existing_docs.append({
+                "id": doc.id,
+                "sha256_hash": file_hash,
+                "extracted_text": text
+            })
+
+        return {"success": True, "duplicate": is_duplicate}
+
+    except Exception as e:
+        try:
+            db.rollback()
+        except Exception:
+            pass
+        return {"success": False, "error": str(e)}
+    finally:
+        db.close()
+
+
+def _process_worker(batch_id: str, files: list[Path]):
+    """Background thread — sequential processing with fast OCR."""
+    db = SessionLocal()
+    processed = duplicates_found = failed = 0
+
+    try:
+        existing_docs = [
+            {"id": d.id, "sha256_hash": d.sha256_hash, "extracted_text": d.extracted_text}
+            for d in db.query(Document).all()
+        ]
+
+        total = len(files)
+        update_job(batch_id, total=total, status="running")
+
+        for i, file_path in enumerate(files):
+            update_job(batch_id,
+                current_file=file_path.name,
+                processed=processed,
+                message=f"Processing {i+1} of {total}: {file_path.name}"
+            )
+
+            try:
+                result = extract_with_fallback(str(file_path))
+                ocr_result = result["ocr_result"]
+                text = ocr_result.get("text", "")
+                ocr_confidence = ocr_result.get("confidence", 0.0)
+
+                classification = result["classification"]
+                metadata = result["metadata"]
+                file_hash = compute_file_hash(str(file_path))
+
+                duplicate_match = find_duplicate(file_hash, text, existing_docs)
+                is_duplicate = duplicate_match is not None
+
+                new_filename = build_filename(
+                    document_type=classification["document_type"],
+                    person_name=metadata["person_name"],
+                    bank_name=classification.get("bank_name"),
+                    dates_found=metadata.get("dates_found", []),
+                    original_filename=file_path.name,
+                )
+
+                target_folder = resolve_folder(
+                    classification["document_type"],
+                    classification.get("bank_name"),
+                    is_duplicate
+                )
+                existing_names = list_existing_filenames(target_folder)
+                new_filename = ensure_unique(new_filename, existing_names)
+
+                final_path = place_file(
+                    str(file_path),
+                    classification["document_type"],
+                    classification.get("bank_name"),
+                    new_filename,
+                    is_duplicate=is_duplicate,
+                )
+
+                doc = Document(
+                    original_filename=file_path.name,
+                    new_filename=new_filename,
+                    document_type=classification["document_type"],
+                    person_name=metadata["person_name"],
+                    aadhaar_number=metadata["aadhaar_number"],
+                    pan_number=metadata["pan_number"],
+                    passport_number=metadata["passport_number"],
+                    account_number=metadata["account_number"],
+                    bill_number=metadata["bill_number"],
+                    bank_name=classification.get("bank_name"),
+                    due_date=metadata["due_date"],
+                    folder_location=final_path,
+                    extracted_text=text,
+                    sha256_hash=file_hash,
+                    is_duplicate=is_duplicate,
+                    duplicate_of_id=duplicate_match["id"] if duplicate_match else None,
+                    confidence_score=classification["confidence"],
+                    ocr_confidence=ocr_confidence,
+                )
+                db.add(doc)
+                db.commit()
+                db.refresh(doc)
+
+                existing_docs.append({
+                    "id": doc.id,
+                    "sha256_hash": file_hash,
+                    "extracted_text": text
+                })
+
+                if is_duplicate:
+                    duplicates_found += 1
+                processed += 1
+
+            except Exception as e:
+                failed += 1
+                try:
+                    db.rollback()
+                except Exception:
+                    pass
+                continue
+
+        write_master_index_to_disk(db)
+        finish_job(batch_id, processed, duplicates_found, failed)
+
+    except Exception as e:
+        fail_job(batch_id, str(e))
+    finally:
+        db.close()
+
+@router.post("/process/{batch_id}")
+def process_batch(batch_id: str, db: Session = Depends(get_db)):
+    batch_dir = Path(settings.UPLOAD_DIR) / batch_id
+
+    if not batch_dir.exists():
+        raise HTTPException(404, "Batch not found — did you upload it first?")
+
+    files = [p for p in batch_dir.rglob("*") if p.is_file()]
+    if not files:
+        raise HTTPException(400, "Batch directory is empty")
+
+    # Create job and start background thread — returns immediately
+    create_job(batch_id, len(files))
+
+    thread = threading.Thread(
+        target=_process_worker,
+        args=(batch_id, files),
+        daemon=True
+    )
+    thread.start()
+
+    return {
+        "batch_id": batch_id,
+        "status": "started",
+        "total_files": len(files),
+        "message": f"Processing {len(files)} files in background.",
+    }
+
+
+@router.get("/job/{batch_id}/status")
+def get_job_status(batch_id: str):
+    job = get_job(batch_id)
+    if not job:
+        raise HTTPException(404, "Job not found")
+    return job
+
+================================================================================
+FILE: app/ai_engine/classification/classifier.py
+================================================================================
+"""
+Document Classifier
+--------------------
+Hybrid approach:
+  1. Rule-based keyword scoring (always on, fast, no dependencies)
+  2. Optional semantic scoring via sentence-transformers (USE_SENTENCE_TRANSFORMERS=true)
+
+The rule-based score and semantic score are combined; rule-based wins ties since
+keyword matches on official document text (e.g. "UIDAI", "Permanent Account Number")
+are highly reliable signals.
+"""
+from app.ai_engine.classification.keywords import DOCUMENT_KEYWORDS, detect_bank
+from app.config import settings
+import re
+from app.ai_engine.classification.keywords import (
+    DOCUMENT_KEYWORDS, NEGATIVE_KEYWORDS, CATEGORY_PRIORITY, REGEX_PATTERNS
+)
+
+# Strong structural ID patterns. A regex-format match (e.g. a valid PAN number
+# shape) is a far more reliable signal than fragile keyword text, since these
+# formats are very unlikely to appear by coincidence in unrelated documents.
+_PAN_PATTERN = re.compile(r"\b[A-Z]{5}[0-9]{4}[A-Z]\b")
+_AADHAAR_PATTERN = re.compile(r"\b\d{4}\s?\d{4}\s?\d{4}\b")
+
+# Maps each REGEX_PATTERNS key to the real classification category it should
+# boost. Not a straight 1:1 pass-through: IFSC is a feature of Bank_Statement
+# (not its own folder), and GST is a feature of GST_Document/Invoice — both
+# are absent from DOCUMENT_KEYWORDS as top-level keys, so a naive loop would
+# silently create phantom labels that could win max() and produce a
+# document_type with no real folder behind it.
+_REGEX_LABEL_TO_CATEGORY = {
+    "Passport":        "Passport",
+    "Driving_License": "Driving_License",
+    "IFSC":            "Bank_Statement",
+    "GST":             "GST_Document",
+}
+
+# Confidence boost applied when a structural ID regex matches.
+_REGEX_MATCH_BOOST = 0.45
+
+# Compile every entry in REGEX_PATTERNS once at import time. PAN/Aadhaar are
+# skipped here — they have hand-written equivalents above with extra proximity
+# checks (_PAN_PATTERN / _AADHAAR_PATTERN + "aadha" guard).
+_COMPILED_REGEX_PATTERNS = {
+    label: re.compile(pattern) for label, pattern in REGEX_PATTERNS.items()
+    if label in _REGEX_LABEL_TO_CATEGORY
+}
+# Bank names alone (e.g. matched from a landmark like "Opp. Indian Bank")
+# are too weak a signal on their own — require statement-specific context
+# or multiple independent bank-related hits before trusting Bank_Statement.
+_BANK_STATEMENT_STRUCTURAL_KEYWORDS = {
+    "statement of account", "account statement", "ifsc", "bank statement",
+    "credit card statement", "previous balance", "minimum amount due",
+    "total amount due", "current outstanding", "linked cards",
+    "opening balance", "closing balance",
+}
+_embedder = None
+_label_embeddings = None
+
+LABELS = list(DOCUMENT_KEYWORDS.keys()) + ["Unclassified"]
+
+
+def _get_embedder():
+    """Lazily load sentence-transformers only if enabled and installed."""
+    global _embedder, _label_embeddings
+    if _embedder is None and settings.USE_SENTENCE_TRANSFORMERS:
+        try:
+            from sentence_transformers import SentenceTransformer
+            _embedder = SentenceTransformer("all-MiniLM-L6-v2")
+            label_texts = [f"This is a {label.replace('_', ' ')} document" for label in LABELS]
+            _label_embeddings = _embedder.encode(label_texts, normalize_embeddings=True)
+        except ImportError:
+            return None
+    return _embedder
+
+
+def _rule_based_scores(text: str) -> dict[str, float]:
+    lowered = text.lower()
+    scores: dict[str, float] = {}
+    for label, keywords in DOCUMENT_KEYWORDS.items():
+        # Negative keyword check — block entire category if a disqualifier is found
+        if any(neg in lowered for neg in NEGATIVE_KEYWORDS.get(label, [])):
+            scores[label] = 0.0
+            continue
+        hits = 0
+        structural_hits = 0
+        for kw in keywords:
+            # Word-boundary match - prevents short keywords like "lic" from matching
+            # inside unrelated words like "applications"
+            prefix = r"\b" if kw[0].isalnum() else ""
+            suffix = r"\b" if kw[-1].isalnum() else ""
+            pattern = prefix + re.escape(kw) + suffix
+            if re.search(pattern, lowered):
+                hits += 1
+                if kw in _BANK_STATEMENT_STRUCTURAL_KEYWORDS:
+                    structural_hits += 1
+        # A bank-statement match needs either real statement context
+        # (IFSC, opening/closing balance, etc.) or 2+ independent hits —
+        # a single bare bank-name mention is too easily a landmark/address
+        # reference (e.g. "Opp. Indian Bank") rather than the document itself.
+        if label == "Bank_Statement" and structural_hits == 0 and hits < 2:
+            hits = 0
+        if hits:
+            # Priority boost: scaled to 0.0–0.10 so it only breaks ties,
+            # never overrides a genuinely stronger keyword match
+            priority_boost = CATEGORY_PRIORITY.get(label, 0) / 1000.0
+            scores[label] = min(1.0, (hits / 3) + priority_boost)
+    return scores
+
+
+def _semantic_scores(text: str) -> dict[str, float]:
+    embedder = _get_embedder()
+    if embedder is None or not text.strip():
+        return {}
+    import numpy as np
+    doc_embedding = embedder.encode([text[:2000]], normalize_embeddings=True)[0]
+    sims = np.dot(_label_embeddings, doc_embedding)
+    return {label: float(sim) for label, sim in zip(LABELS, sims)}
+
+
+def classify(text: str) -> dict:
+    """
+    Returns:
+        {
+            "document_type": "Aadhaar",
+            "confidence": 0.87,
+            "bank_name": "HDFC" | None   (only set for Bank_Statement)
+        }
+    """
+    if not text or not text.strip():
+        return {"document_type": "Unclassified", "confidence": 0.0, "bank_name": None}
+
+    rule_scores = _rule_based_scores(text)
+    semantic_scores = _semantic_scores(text) if settings.USE_SENTENCE_TRANSFORMERS else {}
+
+    combined: dict[str, float] = {}
+    for label in LABELS:
+        rule = rule_scores.get(label, 0.0)
+        semantic = semantic_scores.get(label, 0.0)
+        # Rule-based carries more weight — keyword matches on official docs are very reliable
+        combined[label] = (rule * 0.7) + (semantic * 0.3)
+
+    # Strong structural ID patterns override weak/garbled keyword text.
+    if _PAN_PATTERN.search(text):
+        combined["PAN"] = max(combined.get("PAN", 0.0), 0.55)
+    if _AADHAAR_PATTERN.search(text) and "aadha" in text.lower():
+        # Require "aadha..." nearby too — a bare 12-digit number is too common
+        # (phone numbers, account numbers) to be a safe signal on its own.
+        combined["Aadhaar"] = max(combined.get("Aadhaar", 0.0), 0.55)
+    if "by salary" in text.lower():
+        combined["Salary_Slip"] = max(combined.get("Salary_Slip", 0.0), 0.55)
+
+    # Generic structural-ID boost for GST, Passport, Driving_License, IFSC.
+    # Applied to the REAL category name via _REGEX_LABEL_TO_CATEGORY, not the
+    # raw regex key, to avoid phantom labels.
+    for regex_label, pattern in _COMPILED_REGEX_PATTERNS.items():
+        if pattern.search(text):
+            target_category = _REGEX_LABEL_TO_CATEGORY[regex_label]
+            if regex_label == "GST" and rule_scores.get(target_category, 0.0) <= 0.0:
+                # A bare GSTIN-format match is too weak on its own — it's the
+                # issuer's tax ID printed on countless bills/invoices/receipts,
+                # not proof the document itself is a GST registration/return.
+                # Only trust the boost when a real GST_Document keyword also hit.
+                continue
+            combined[target_category] = max(combined.get(target_category, 0.0), _REGEX_MATCH_BOOST)
+
+    best_label = max(combined, key=combined.get) if combined else "Unclassified"
+    best_score = combined.get(best_label, 0.0)
+
+    if best_score < 0.15:
+        return {"document_type": "Unclassified", "confidence": round(best_score, 3), "bank_name": None}
+
+    bank_name = detect_bank(text) if best_label == "Bank_Statement" else None
+
+    return {
+        "document_type": best_label,
+        "confidence": round(min(best_score, 1.0), 3),
+        "bank_name": bank_name,
+    }
+
+================================================================================
+FILE: app/ai_engine/folder_manager/folder_manager.py
+================================================================================
+"""
+Folder Manager
+--------------
+Decides the destination folder for a processed document and physically moves/copies
+the file there. Folder structure:
+
+  processed_documents/
+    Aadhaar/
+    PAN/
+    Bank_Statement/HDFC/
+    Bank_Statement/Others/
+    Electricity_Bill/
+    Duplicates/          <- flagged duplicates go here instead, never overwritten
+    Unclassified/
+"""
+import shutil
+from pathlib import Path
+
+from app.config import settings
+
+
+def resolve_folder(document_type: str, bank_name: str | None, is_duplicate: bool) -> Path:
+    base = Path(settings.PROCESSED_DIR)
+
+    if is_duplicate:
+        return base / "Duplicates"
+
+    if document_type == "Bank_Statement":
+        sub = bank_name if bank_name else "Others"
+        return base / "Bank_Statement" / sub
+
+    return base / document_type
+
+
+def list_existing_filenames(folder: Path) -> set[str]:
+    if not folder.exists():
+        return set()
+    return {p.name for p in folder.iterdir() if p.is_file()}
+
+
+def place_file(source_path: str, document_type: str, bank_name: str | None,
+                new_filename: str, is_duplicate: bool = False) -> str:
+    """
+    Moves the file from source_path into the resolved folder under new_filename.
+    Returns the final absolute path as a string.
+    """
+    folder = resolve_folder(document_type, bank_name, is_duplicate)
+    folder.mkdir(parents=True, exist_ok=True)
+
+    destination = folder / new_filename
+
+    # Use copy then remove rather than os.rename to safely handle cross-drive moves on Windows
+    shutil.copy2(source_path, destination)
+    Path(source_path).unlink(missing_ok=True)
+
+    return str(destination.resolve())
+
+================================================================================
+FILE: app/ai_engine/ner/extractor.py
+================================================================================
+from typing import Optional
+import re
+
+
+NAME_RE = re.compile(
+    r"(?:Name|Customer\s*Name|Account\s*Holder(?:\s*Name)?|"
+    r"Cardholder|Card\s*Holder|Holder\s*Name)\s*[:\-]\s*"
+    r"[^A-Z]{0,10}"  # skip up to 10 noise chars like » 7
+    r"([A-Z][A-Za-z]+(?:\s+[A-Z][A-Za-z]+){1,3})",
+    re.MULTILINE
+)
+
+NAME_CAPS_RE = re.compile(
+    r"(?:Name|Customer\s*Name|Account\s*Holder(?:\s*Name)?)\s*[:\-]\s*"
+    r"([A-Z]{2,}(?:\s+[A-Z]{2,}){1,3})",
+    re.MULTILINE
+)
+
+MR_NAME_RE = re.compile(
+    r"(?:^|\n)\s*(?:Mr\.?|Mrs\.?|Ms\.?|Dr\.?)\s+"
+    r"([A-Z][A-Za-z]+(?:\s+[A-Z][A-Za-z]+){1,3})",
+    re.MULTILINE
+)
+
+MR_NAME_CAPS_RE = re.compile(
+    r"(?:^|\n)\s*(?:Mr\.?|Mrs\.?|Ms\.?|Dr\.?)\s+"
+    r"([A-Z]{2,}(?:\s+[A-Z]{2,}){1,3})",
+    re.MULTILINE
+)
+
+AADHAAR_NAME_RE = re.compile(
+    r"(?:\|\s*)?([A-Z][a-z]+(?:\s+[A-Z][a-z]+){1,2})\s*"
+    r"(?:P\s*D\s*)?(?:Unbs\s*hirer\s*)?[\/\|]\s*DOB",
+    re.IGNORECASE
+)
+
+LOOSE_NAME_RE = re.compile(
+    r"\bName\s*[:\-]\s*([A-Z][a-zA-Z]+(?:\s+[A-Z][a-zA-Z]*){0,3})",
+    re.IGNORECASE
+)
+
+AADHAAR_RE = re.compile(r"\b(\d{4}[\s\-]?\d{4}[\s\-]?\d{4})\b")
+PAN_RE = re.compile(r"\b([A-Z]{5}[0-9]{4}[A-Z])\b")
+PASSPORT_RE = re.compile(r"\b([A-Z][0-9]{7})\b")
+ACCOUNT_RE = re.compile(r"(?:Account\s*(?:No\.?|Number))\s*[:\-]?\s*(\d{9,18})", re.IGNORECASE)
+BILL_RE = re.compile(r"\b(?:Bill|Invoice|Receipt)[ \t]*(?:No\.?|Number)[ \t]*[:\-]?[ \t]*([A-Z0-9\-/]{4,20})\b", re.IGNORECASE)
+DUE_DATE_RE = re.compile(r"(?:Due\s*Date|Payment\s*Due|Pay\s*By)\s*[:\-]?\s*(\d{1,2}[\/\-\.]\d{1,2}[\/\-\.]\d{2,4})", re.IGNORECASE)
+
+NAME_BLOCKLIST = {
+    "professional", "summary", "account", "statement", "date", "branch",
+    "address", "subject", "opening", "closing", "balance", "period",
+    "customer", "holder", "number", "details", "transactions", "of",
+    "the", "and", "for", "by", "issued", "authority", "licensing",
+    "government", "india", "union", "validity", "vehicle", "category",
+    "contact", "emergency", "badge", "pozhichalur", "chennai", "welcome",
+    "savings", "current", "ifsc", "micr", "nominee", "currency",
+    "acc", "a/c", "ac", "ltd", "pvt", "corp", "bank", "sbi", "hdfc",
+    "icici", "axis", "kotak", "yes", "pnb", "bob", "canara",
+}
+
+def _title_case(name: str) -> str:
+    return " ".join(w.capitalize() for w in name.strip().split())
+
+
+def _clean_name(raw: str) -> Optional[str]:
+    if not raw:
+        return None
+    parts = raw.strip().split()
+    filtered = [p for p in parts if p.lower() not in NAME_BLOCKLIST and len(p) >= 1]
+    if len(filtered) < 1:
+        return None
+    if any(len(p) > 20 for p in filtered):
+        return None
+    result = " ".join(filtered[:3])
+    if result == result.upper():
+        result = _title_case(result)
+    return result
+
+
+def extract_metadata(text: str) -> dict:
+    result = {
+        "person_name": None,
+        "aadhaar_number": None,
+        "pan_number": None,
+        "passport_number": None,
+        "account_number": None,
+        "bill_number": None,
+        "due_date": None,
+        "dates_found": [],
+    }
+
+    # 1. Labeled "Name: Thilak" (mixed case)
+    m = NAME_RE.search(text)
+    if m:
+        result["person_name"] = _clean_name(m.group(1))
+
+    # 2. Labeled "Name: THILAK AVINASH" (all caps)
+    if not result["person_name"]:
+        m = NAME_CAPS_RE.search(text)
+        if m:
+            result["person_name"] = _clean_name(m.group(1))
+
+    # 3. "Mr. Thilak Avinash" (mixed case)
+    if not result["person_name"]:
+        m = MR_NAME_RE.search(text)
+        if m:
+            result["person_name"] = _clean_name(m.group(1))
+
+    # 4. "Mr. THILAK AVINASH" (all caps)
+    if not result["person_name"]:
+        m = MR_NAME_CAPS_RE.search(text)
+        if m:
+            result["person_name"] = _clean_name(m.group(1))
+
+    # 5. Aadhaar card: name before DOB marker
+    if not result["person_name"]:
+        m = AADHAAR_NAME_RE.search(text)
+        if m:
+            result["person_name"] = _clean_name(m.group(1))
+
+    # 6. Last resort: loose "Name : X"
+    if not result["person_name"]:
+        m = LOOSE_NAME_RE.search(text)
+        if m:
+            result["person_name"] = _clean_name(m.group(1))
+
+    # Aadhaar number
+    text_lower = text.lower()
+    if any(w in text_lower for w in ["aadhaar", "aadhar", "uid"]):
+        m = AADHAAR_RE.search(text)
+        if m:
+            raw = m.group(1).replace(" ", "").replace("-", "")
+            if len(raw) == 12:
+                result["aadhaar_number"] = raw
+
+    # PAN
+    m = PAN_RE.search(text)
+    if m:
+        result["pan_number"] = m.group(1)
+
+    # Passport
+    m = PASSPORT_RE.search(text)
+    if m:
+        result["passport_number"] = m.group(1)
+
+    # Account number
+    m = ACCOUNT_RE.search(text)
+    if m:
+        result["account_number"] = m.group(1)
+
+    # Bill number
+    m = BILL_RE.search(text)
+    if m:
+        result["bill_number"] = m.group(1)
+
+    # Due date
+    m = DUE_DATE_RE.search(text)
+    if m:
+        result["due_date"] = m.group(1)
+
+    # Dates for filename
+    result["dates_found"] = re.findall(
+        r"\d{1,2}[\/\-\.]\d{1,2}[\/\-\.]\d{2,4}", text
+    )
+
+    return result
+
+================================================================================
+FILE: app/config.py
+================================================================================
+"""Centralized configuration loaded from environment variables (.env)."""
+from pydantic_settings import BaseSettings
+from pathlib import Path
+
+
+class Settings(BaseSettings):
+    APP_NAME: str = "Smart Document Organizer"
+    ENVIRONMENT: str = "local"
+    DEBUG: bool = True
+
+    DATABASE_URL: str = "sqlite:///./storage/app.db"
+
+    UPLOAD_DIR: str = "./uploads"
+    PROCESSED_DIR: str = "./processed_documents"
+    STORAGE_DIR: str = "./storage"
+
+    MAX_UPLOAD_SIZE_MB: int = 500
+    MAX_ZIP_UNCOMPRESSED_MB: int = 2000
+    MAX_FILES_PER_ZIP: int = 20000
+
+    ALLOWED_EXTENSIONS: str = ".pdf,.jpg,.jpeg,.png,.tiff,.tif,.bmp,.webp,.heic,.heif,.gif,.jpeg"
+    
+    DUPLICATE_TEXT_SIMILARITY_THRESHOLD: float = 0.95
+
+    CORS_ORIGINS: str = "http://localhost:5173,http://localhost:3000"
+
+    USE_EASYOCR: bool = False
+    USE_SENTENCE_TRANSFORMERS: bool = False
+    USE_SPACY: bool = False
+
+    class Config:
+        env_file = ".env"
+        case_sensitive = True
+
+    @property
+    def allowed_extensions_list(self) -> list[str]:
+        return [e.strip().lower() for e in self.ALLOWED_EXTENSIONS.split(",")]
+
+    @property
+    def cors_origins_list(self) -> list[str]:
+        return [o.strip() for o in self.CORS_ORIGINS.split(",")]
+
+    def ensure_dirs(self):
+        for d in (self.UPLOAD_DIR, self.PROCESSED_DIR, self.STORAGE_DIR):
+            Path(d).mkdir(parents=True, exist_ok=True)
+
+
+settings = Settings()
+settings.ensure_dirs()
+
+================================================================================
+FILE: app/core/config.py
+================================================================================
+(not found at this path)
+
+
+================================================================================
+FILE: app/settings.py
+================================================================================
+(not found at this path)
+
+

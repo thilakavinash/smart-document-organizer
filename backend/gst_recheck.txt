@@ -1,0 +1,5 @@
+id=7 | 3703331_3703331_lms_20260618154015687.pdf -> {'document_type': 'Electricity_Bill', 'confidence': 0.286, 'bank_name': None}
+id=207 | 4145240_4145240_20260618145827.jpeg -> {'document_type': 'Electricity_Bill', 'confidence': 0.519, 'bank_name': None}
+id=225 | 4145741_4145741_20260618154034.jpg -> {'document_type': 'Electricity_Bill', 'confidence': 0.286, 'bank_name': None}
+id=589 | 4154087_4154087_lms_20260619131228623.pdf -> {'document_type': 'Electricity_Bill', 'confidence': 0.286, 'bank_name': None}
+id=737 | 4156579_4156579_20260619121543.png -> {'document_type': 'Electricity_Bill', 'confidence': 0.286, 'bank_name': None}

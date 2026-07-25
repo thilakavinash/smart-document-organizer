@@ -1,0 +1,41 @@
+# Virtual environments
+.venv/
+.venv-paddle/
+venv/
+backend/venv311/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+
+# Archives
+*.zip
+
+# Databases
+*.db
+*.sqlite3
+
+# Generated files
+processed_documents/
+uploads/
+storage/
+
+# Backups
+backend_backup/
